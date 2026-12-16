@@ -1,0 +1,23 @@
+{
+  "name": "The HR Insider",
+  "tagline": "How the corporate world really works, decoded.",
+  "handle": "@hrinsider.official",
+  "youtube_label": "YouTube: @fluentin15",
+  "youtube_url": "https://www.youtube.com/@fluentin15",
+  "facebook_label": "Facebook: The HR Insider",
+  "facebook_url": "https://www.facebook.com/profile.php?id=61597733575741",
+  "colors": {
+    "bg": "#1B35D6",
+    "accent": "#FFD23F",
+    "navy": "#0B1A6B",
+    "soft": "#C9D2FF",
+    "white": "#FFFFFF"
+  },
+  "pillars": [
+    "Interviews",
+    "CTC & Payslips",
+    "Appraisals",
+    "Workplace Policies"
+  ],
+  "instagram_url": "https://www.instagram.com/hrinsider.official/"
+}

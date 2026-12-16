@@ -1,0 +1,250 @@
+"""Render one day's HR Insider content (JSON) into Instagram-ready PNGs and an MP4 reel.
+
+Usage: python render.py <brand_config.json> <day_content.json> <out_dir>
+"""
+import json, sys, os, subprocess, shutil, tempfile
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+
+FONT_DIR = Path(__file__).resolve().parent.parent / "fonts"
+
+
+def css(c):
+    return f"""
+@font-face{{font-family:'Space Grotesk';src:url('file://{FONT_DIR}/SpaceGrotesk.ttf');font-weight:300 700}}
+@font-face{{font-family:'Inter';src:url('file://{FONT_DIR}/Inter.ttf');font-weight:100 900}}
+*{{box-sizing:border-box}}
+body{{margin:0;font-family:Inter,system-ui,sans-serif;color:#fff}}
+.frame{{position:relative;overflow:hidden;background:{c['bg']}}}
+.dots{{position:absolute;background-image:radial-gradient(rgba(255,255,255,0.22) 2.5px,transparent 2.5px);background-size:30px 30px}}
+.circ{{position:absolute;border-radius:50%}}
+h1,h2,h3{{font-family:'Space Grotesk',sans-serif;font-weight:700;margin:0;letter-spacing:-2px}}
+em{{font-style:normal;color:{c['accent']}}}
+.pill{{display:inline-block;padding:12px 24px;border-radius:999px;border:2px solid rgba(255,255,255,.6);font-size:22px;font-weight:600;letter-spacing:2px;text-transform:uppercase}}
+.logo{{display:flex;align-items:center;gap:18px}}
+.mark{{border-radius:22px;background:{c['accent']};display:flex;align-items:center;justify-content:center;box-shadow:0 12px 30px rgba(5,12,60,.35)}}
+.brand{{font-family:'Space Grotesk';font-weight:700;letter-spacing:-1px}}
+.foot{{display:flex;justify-content:space-between;align-items:center;font-size:22px;font-weight:600;color:{c['soft']}}}
+.yt{{display:inline-flex;align-items:center;gap:10px}}
+"""
+
+
+def keyhole(size, navy):
+    return (f'<svg viewBox="0 0 100 100" style="width:{size}px;height:{size}px">'
+            f'<circle cx="50" cy="36" r="18" fill="{navy}"/><path d="M42 48 L37 84 H63 L58 48 Z" fill="{navy}"/></svg>')
+
+
+def logo(c, box=84, text=40):
+    return (f'<div class="logo"><div class="mark" style="width:{box}px;height:{box}px">{keyhole(int(box*.65), c["navy"])}</div>'
+            f'<span class="brand" style="font-size:{text}px">The HR <em>Insider</em></span></div>')
+
+
+YT_ICON = '<svg viewBox="0 0 24 24" style="width:30px;height:30px"><rect x="1" y="4" width="22" height="16" rx="5" fill="#FF0000"/><path d="M10 8.5v7l6-3.5z" fill="#fff"/></svg>'
+FB_ICON = '<svg viewBox="0 0 24 24" style="width:30px;height:30px"><circle cx="12" cy="12" r="11" fill="#1877F2"/><path d="M13.2 19v-6h2l.3-2.4h-2.3V9.2c0-.7.2-1.1 1.2-1.1h1.2V6c-.2 0-1-.1-1.8-.1-1.8 0-3 1.1-3 3.1v1.6H8.8V13h2v6z" fill="#fff"/></svg>'
+
+
+def footer(b):
+    return (f'<div class="foot"><span>{b["handle"]}</span>'
+            f'<span style="display:flex;gap:28px"><span class="yt">{YT_ICON}{b["youtube_label"].split(": ",1)[-1]}</span>'
+            f'<span class="yt">{FB_ICON}{b["facebook_label"].split(": ",1)[-1]}</span></span></div>')
+
+
+def deco(c, w, h):
+    return (f'<div class="circ" style="right:-220px;top:-240px;width:620px;height:620px;background:{c["accent"]}"></div>'
+            f'<div class="circ" style="right:-200px;top:{h-520}px;width:420px;height:420px;background:{c["navy"]}"></div>'
+            f'<div class="dots" style="left:60px;top:70px;width:300px;height:160px"></div>')
+
+
+def page(c, w, h, inner, bg=None):
+    return (f'<html><head><meta charset="utf-8"><style>{css(c)}</style></head><body>'
+            f'<div class="frame" style="width:{w}px;height:{h}px;{"background:"+bg if bg else ""}">{inner}</div></body></html>')
+
+
+# ---------- formats ----------
+
+def feed_post(b, p):
+    c = b["colors"]
+    pts = "".join(
+        f'<div style="display:flex;gap:26px;align-items:flex-start"><span style="flex:none;width:56px;height:56px;border-radius:16px;background:{c["accent"]};color:{c["navy"]};font-family:Space Grotesk;font-weight:700;font-size:32px;display:flex;align-items:center;justify-content:center">{i+1}</span>'
+        f'<span style="font-size:36px;line-height:1.35;font-weight:500">{t}</span></div>' for i, t in enumerate(p["points"]))
+    inner = deco(c, 1080, 1350) + f'''
+<div style="position:relative;height:1350px;padding:90px 90px 70px;display:flex;flex-direction:column;justify-content:space-between">
+  <div style="display:flex;flex-direction:column;gap:34px">
+    {logo(c)}
+    <div><span class="pill">{p["pillar"]}</span></div>
+    <p style="margin:0;font-size:28px;font-weight:600;letter-spacing:4px;text-transform:uppercase;color:{c["soft"]}">{p["kicker"]}</p>
+    <h1 style="font-size:104px;line-height:.98;margin-top:-14px;max-width:880px">{p["title"]}</h1>
+  </div>
+  <div style="display:flex;flex-direction:column;gap:30px;background:rgba(11,26,107,.55);border-radius:28px;padding:44px 44px">{pts}</div>
+  {footer(b)}
+</div>'''
+    return [(page(c, 1080, 1350, inner), 1080, 1350, "post.png")]
+
+
+def carousel(b, k):
+    c = b["colors"]
+    n = len(k["slides"]) + 2
+    out = []
+    cover = deco(c, 1080, 1350) + f'''
+<div style="position:relative;height:1350px;padding:90px;display:flex;flex-direction:column;justify-content:space-between">
+  {logo(c)}
+  <div style="display:flex;flex-direction:column;gap:30px"><div><span class="pill">{k["pillar"]}</span></div>
+  <h1 style="font-size:116px;line-height:.98">{k["title"]}</h1></div>
+  <div style="display:flex;justify-content:space-between;align-items:center;padding:26px 34px;border-radius:22px;background:{c["accent"]};color:{c["navy"]};font-size:32px;font-weight:700"><span>Swipe to read</span><span>→</span></div>
+</div>'''
+    out.append((page(c, 1080, 1350, cover), 1080, 1350, "carousel_01.png"))
+    for i, s in enumerate(k["slides"]):
+        inner = f'''<div class="dots" style="right:60px;top:70px;width:240px;height:130px"></div>
+<div class="circ" style="left:-260px;bottom:-300px;width:600px;height:600px;background:{c["navy"]}"></div>
+<div style="position:relative;height:1350px;padding:90px;display:flex;flex-direction:column;justify-content:space-between">
+  {logo(c, 64, 30)}
+  <div style="display:flex;flex-direction:column;gap:40px">
+    <span style="font-family:Space Grotesk;font-weight:700;font-size:200px;line-height:.8;color:{c["accent"]}">{i+1:02d}</span>
+    <h2 style="font-size:84px;line-height:1">{s["h"]}</h2>
+    <p style="margin:0;font-size:42px;line-height:1.4;font-weight:500;max-width:860px">{s["b"]}</p>
+  </div>
+  <div class="foot"><span>{b["handle"]}</span><span>{i+2} / {n}</span></div>
+</div>'''
+        out.append((page(c, 1080, 1350, inner), 1080, 1350, f"carousel_{i+2:02d}.png"))
+    end = deco(c, 1080, 1350) + f'''
+<div style="position:relative;height:1350px;padding:90px;display:flex;flex-direction:column;justify-content:center;gap:50px">
+  {logo(c, 110, 56)}
+  <h2 style="font-size:88px;line-height:1">Want the full breakdown?</h2>
+  <div style="display:flex;flex-direction:column;gap:24px;font-size:40px;font-weight:600">
+    <div style="display:flex;align-items:center;gap:20px;background:#fff;color:{c["navy"]};border-radius:22px;padding:28px 34px">{YT_ICON.replace("30px","54px")}Watch on YouTube: {b["youtube_label"].split(": ",1)[-1]}</div>
+    <div style="display:flex;align-items:center;gap:20px;background:#fff;color:{c["navy"]};border-radius:22px;padding:28px 34px">{FB_ICON.replace("30px","54px")}Like our Facebook page</div>
+  </div>
+  <p style="margin:0;font-size:34px;color:{c["soft"]}">Save this post and follow {b["handle"]} for daily HR tips</p>
+</div>'''
+    out.append((page(c, 1080, 1350, end), 1080, 1350, f"carousel_{n:02d}.png"))
+    return out
+
+
+def story(b, s):
+    c = b["colors"]
+    opts = "".join(f'<div style="background:#fff;color:{c["navy"]};border-radius:26px;padding:34px;font-size:44px;font-weight:700;text-align:center">{o}</div>' for o in s["options"])
+    inner = deco(c, 1080, 1920) + f'''
+<div style="position:relative;height:1920px;padding:220px 90px 260px;display:flex;flex-direction:column;justify-content:space-between">
+  {logo(c, 96, 46)}
+  <div style="display:flex;flex-direction:column;gap:40px">
+    <p style="margin:0;font-size:32px;font-weight:600;letter-spacing:5px;text-transform:uppercase;color:{c["soft"]}">{s["kicker"]}</p>
+    <h1 style="font-size:112px;line-height:1">{s["question"]}</h1>
+    <div style="display:flex;flex-direction:column;gap:22px;margin-top:20px">{opts}</div>
+    <p style="margin:0;font-size:28px;color:{c["soft"]};text-align:center">Reply to this story and tell us 👇</p>
+  </div>
+  <div style="display:flex;align-items:center;justify-content:center;gap:18px;padding:30px;border-radius:22px;background:{c["accent"]};color:{c["navy"]};font-size:36px;font-weight:700">{YT_ICON.replace("30px","48px")}{s["cta"]}</div>
+</div>'''
+    return [(page(c, 1080, 1920, inner), 1080, 1920, "story.png")]
+
+
+def reel_scenes(b, r):
+    c = b["colors"]
+    out = []
+    hook = deco(c, 1080, 1920) + f'''
+<div style="position:relative;height:1920px;padding:260px 90px 320px;display:flex;flex-direction:column;justify-content:space-between">
+  {logo(c, 96, 46)}
+  <div style="display:flex;flex-direction:column;gap:34px"><div><span class="pill">{r["pillar"]}</span></div>
+  <h1 style="font-size:130px;line-height:.98">{r["hook"]}</h1></div>
+  <div style="font-size:34px;font-weight:600;color:{c["soft"]}">{b["handle"]}</div>
+</div>'''
+    out.append((page(c, 1080, 1920, hook), 1080, 1920, "reel_00.png"))
+    for i, s in enumerate(r["scenes"]):
+        inner = f'''<div class="circ" style="left:-280px;bottom:-280px;width:700px;height:700px;background:{c["navy"]}"></div>
+<div class="dots" style="right:60px;top:200px;width:260px;height:140px"></div>
+<div style="position:relative;height:1920px;padding:260px 90px 320px;display:flex;flex-direction:column;justify-content:center;gap:44px">
+  <span style="font-family:Space Grotesk;font-weight:700;font-size:260px;line-height:.8;color:{c["accent"]}">{s["n"]}</span>
+  <h2 style="font-size:96px;line-height:1">{s["h"]}</h2>
+  <p style="margin:0;font-size:52px;line-height:1.35;font-weight:500">{s["b"]}</p>
+</div>'''
+        out.append((page(c, 1080, 1920, inner), 1080, 1920, f"reel_{i+1:02d}.png"))
+    outro = deco(c, 1080, 1920) + f'''
+<div style="position:relative;height:1920px;padding:260px 90px 320px;display:flex;flex-direction:column;justify-content:center;gap:56px">
+  {logo(c, 120, 60)}
+  <h2 style="font-size:100px;line-height:1">{r["outro"]}</h2>
+  <div style="display:flex;flex-direction:column;gap:24px;font-size:42px;font-weight:600">
+    <div style="display:flex;align-items:center;gap:20px;background:#fff;color:{c["navy"]};border-radius:22px;padding:30px 34px">{YT_ICON.replace("30px","56px")}Full videos on YouTube</div>
+    <div style="display:flex;align-items:center;gap:20px;background:#fff;color:{c["navy"]};border-radius:22px;padding:30px 34px">{FB_ICON.replace("30px","56px")}Join us on Facebook</div>
+  </div>
+</div>'''
+    out.append((page(c, 1080, 1920, outro), 1080, 1920, f"reel_{len(r['scenes'])+1:02d}.png"))
+    return out
+
+
+def shoot(jobs, out_dir):
+    with sync_playwright() as pw:
+        br = pw.chromium.launch(executable_path=shutil.which("google-chrome"), args=["--no-sandbox"])
+        for html, w, h, name in jobs:
+            pg = br.new_page(viewport={"width": w, "height": h})
+            pg.set_content(html, wait_until="load")
+            pg.evaluate("document.fonts.ready")
+            pg.screenshot(path=str(out_dir / name), clip={"x": 0, "y": 0, "width": w, "height": h})
+            if not name.startswith("reel_"):
+                jpg = (out_dir / name).with_suffix(".jpg")
+                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(out_dir / name), "-q:v", "2", str(jpg)], check=True)
+                (out_dir / name).unlink()
+            pg.close()
+        br.close()
+
+
+def build_reel(frames, out, durations, music_seed=0):
+    """Ken-Burns zoom on each scene + crossfades, H.264/AAC 30fps (Instagram Reels spec)."""
+    inputs, filters = [], []
+    fps, xf = 30, 0.5
+    for i, (f, d) in enumerate(zip(frames, durations)):
+        inputs += ["-loop", "1", "-t", str(d), "-i", str(f)]
+        filters.append(f"[{i}:v]scale=2160:3840,zoompan=z='min(zoom+0.0006,1.06)':d={int(d*fps)}:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s=1080x1920:fps={fps},format=yuv420p,setsar=1[v{i}]")
+    last, t = "v0", durations[0]
+    for i in range(1, len(frames)):
+        filters.append(f"[{last}][v{i}]xfade=transition=slideup:duration={xf}:offset={t - xf}[x{i}]")
+        last, t = f"x{i}", t + durations[i] - xf
+    total = t
+    # original royalty-free background track, synthesised fresh for each reel
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import music
+    wav = Path(out).with_suffix(".music.wav")
+    music.save(str(wav), music.make(total, music_seed))
+    inputs += ["-i", str(wav)]
+    cmd = ["ffmpeg", "-y", "-loglevel", "error", *inputs, "-filter_complex", ";".join(filters),
+           "-map", f"[{last}]", "-map", f"{len(frames)}:a", "-c:v", "libx264", "-preset", "medium", "-crf", "20",
+           "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-af", "volume=0.6", "-shortest", "-movflags", "+faststart", str(out)]
+    subprocess.run(cmd, check=True)
+
+
+def write_captions(b, d, out_dir):
+    lines = []
+    for key, label in [("post", "FEED POST"), ("carousel", "CAROUSEL"), ("reel", "REEL")]:
+        lines += [f"===== {label} =====", d[key]["caption"], "", d[key]["hashtags"], ""]
+    (out_dir / "captions.txt").write_text("\n".join(lines), encoding="utf-8")
+
+
+def write_manifest(b, d, out_dir):
+    tag = lambda k: d[k]["caption"] + "\n\n" + d[k]["hashtags"]
+    m = {
+        "date": d["date"],
+        "post": {"image": "post.jpg", "caption": tag("post")},
+        "carousel": {"images": sorted(p.name for p in out_dir.glob("carousel_*.jpg")), "caption": tag("carousel")},
+        "story": {"image": "story.jpg"},
+        "reel": {"video": "reel.mp4", "caption": tag("reel")},
+    }
+    (out_dir / "manifest.json").write_text(json.dumps(m, ensure_ascii=False, indent=2), encoding="utf-8")
+
+
+def main():
+    b = json.load(open(sys.argv[1])); d = json.load(open(sys.argv[2])); out = Path(sys.argv[3])
+    out.mkdir(parents=True, exist_ok=True)
+    rs = reel_scenes(b, d["reel"])
+    shoot(feed_post(b, d["post"]) + carousel(b, d["carousel"]) + story(b, d["story"]) + rs, out)
+    frames = [out / n for *_, n in rs]
+    durs = [3.0] + [4.5] * len(d["reel"]["scenes"]) + [3.0]
+    seed = int(d["date"].replace("-", "")) % 997
+    build_reel(frames, out / "reel.mp4", durs, seed)
+    (out / "reel.music.wav").unlink(missing_ok=True)
+    for f in frames:
+        f.unlink()
+    write_captions(b, d, out)
+    write_manifest(b, d, out)
+    print("rendered to", out)
+
+
+if __name__ == "__main__":
+    main()

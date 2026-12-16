@@ -1,0 +1,41 @@
+name: Render daily content
+on:
+  push:
+    branches: [main]
+    paths: ["content/*/content.json"]
+  workflow_dispatch:
+    inputs:
+      date: {description: "YYYY-MM-DD", required: true}
+permissions: {contents: write, issues: write}
+concurrency: {group: repo-write, cancel-in-progress: false}
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 2}
+      - name: Work out which days changed
+        id: days
+        run: |
+          if [ -n "${{ inputs.date }}" ]; then echo "list=${{ inputs.date }}" >> $GITHUB_OUTPUT; exit 0; fi
+          echo "list=$(git diff --name-only HEAD~1 HEAD -- 'content/*/content.json' | cut -d/ -f2 | sort -u | tr '\n' ' ')" >> $GITHUB_OUTPUT
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q playwright numpy
+      - name: Render
+        run: |
+          for d in ${{ steps.days.outputs.list }}; do
+            python scripts/render.py brand/config.json content/$d/content.json content/$d
+          done
+      - name: Commit renders
+        run: |
+          git config user.name "hr-insider-bot"; git config user.email "actions@users.noreply.github.com"
+          git add content && git commit -m "Render ${{ steps.days.outputs.list }}" && git pull --rebase && git push || echo "nothing to commit"
+      - name: Open review issues
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RAW_BASE: https://raw.githubusercontent.com/${{ github.repository }}/main
+        run: |
+          gh label create daily-review --color FFD23F --force || true
+          for d in ${{ steps.days.outputs.list }}; do python scripts/review_issue.py $d; done
