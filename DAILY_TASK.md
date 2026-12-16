@@ -1,14 +1,18 @@
 # Daily task: make and schedule tomorrow's HR Insider posts
 
-Runs every evening (scheduled Claude task). Posts go live only after Rajat approves them in Supermetrics.
+Runs every evening (scheduled Claude task). Nothing is scheduled until Rajat replies "ready", and then each post still needs his approval in Supermetrics.
 
 0. **Already done?** If `content/<TOMORROW>/manifest.json` exists, that day is already made and scheduled: don't schedule it again. Just report that and stop.
 1. **Setup:** `pip install -q playwright numpy` (Chrome and ffmpeg are already on the machine). Copy `fonts/*.ttf` to `~/.fonts/` and run `fc-cache -f`.
 2. **Write** `content/<TOMORROW>/content.json` (tomorrow's date in IST), following the exact schema of `content/2026-12-17/content.json`, with the content rules below.
 3. **Render:** `python scripts/render.py brand/config.json content/<TOMORROW>/content.json content/<TOMORROW>`. Look at post.jpg, story.jpg and two carousel slides to check nothing overflows; shorten text and re-render if it does.
 4. **Log** the 4 topics in `topics_log.md`, then commit and push to `main`. Note the commit SHA.
-5. **Schedule:** `python scripts/schedule_plan.py <TOMORROW> <SHA>` prints three manage_social_media calls (Supermetrics). Make each call exactly as printed. Each returns an approval link; nothing posts until Rajat approves it.
-6. **Report:** end with the three approval links, the four topics, and anything that failed. Keep it short; this summary is what Rajat receives.
+5. **Preview, don't schedule yet:** post the previews and captions to Rajat in the thread and ask him to reply **ready** whenever he's free, any time until 8:30 AM IST. Nothing is sent to Supermetrics at this step.
+
+## When Rajat replies "ready" (or "approve")
+- Run `python scripts/schedule_plan.py <DATE> <SHA>` and make each printed manage_social_media call (Supermetrics). Leave out any piece whose time is less than 15 minutes away or already past, and say which.
+- Send him the approval links exactly as returned; they last about 30 minutes. If he misses them, he replies "ready" again and you make fresh calls for whatever is still unapproved (check with `status` on each approval_ref first, so nothing is scheduled twice).
+- If he asks for changes first, edit `content.json`, re-render, push, and show the new previews.
 
 ## Content rules
 - Audience: Indian working professionals, job seekers and freshers. Plain, friendly, confident English. Explain any jargon in one line.
