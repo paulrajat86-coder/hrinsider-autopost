@@ -1,6 +1,6 @@
 # Daily task: make and schedule tomorrow's HR Insider posts
 
-Runs every evening (scheduled Claude task). Nothing is scheduled until Rajat replies "ready", and then each post still needs his approval in Supermetrics.
+Runs every evening (scheduled Claude task). Nothing is scheduled until Rajat replies "ready", and then each post still needs their approval in Supermetrics.
 
 0. **Already done?** If `content/<TOMORROW>/manifest.json` exists, that day is already made and scheduled: don't schedule it again. Just report that and stop.
 1. **Setup:** `pip install -q playwright numpy` (Chrome and ffmpeg are already on the machine). Copy `fonts/*.ttf` to `~/.fonts/` and run `fc-cache -f`.
