@@ -1,12 +1,10 @@
 # HR Insider auto-poster
 
-Daily Instagram content for @hrinsider.official: feed post (9:00 AM IST), story (12:30 PM), carousel (5:00 PM), reel (8:00 PM).
+Daily Instagram content for @hrinsider.official: feed post 9:00 AM, story 12:30 PM, carousel 5:00 PM, reel 8:00 PM (IST).
 
-1. A scheduled Claude task writes `content/<date>/content.json` each morning (see `GENERATE.md`).
-2. **Render daily content** turns it into branded images and a reel with original music, then opens a *Review* issue.
-3. Comment **approve** on the issue (or `approve post reel`, `skip story`). Nothing posts without approval.
-4. **Publish to Instagram** posts each approved piece at its time and comments the live link on the issue.
-5. **Refresh Instagram token** keeps the access token alive (stored encrypted in `token.enc`).
+Each evening a scheduled Claude task follows `DAILY_TASK.md`: it writes the next day's content, renders branded
+images and a reel with original music (`scripts/render.py`, `scripts/music.py`), pushes them here, and schedules them
+on Instagram through Supermetrics. Every post waits for Rajat's approval in Supermetrics before it goes live.
 
-Secrets: `IG_TOKEN` (Instagram access token), `TOKEN_KEY` (random key for token.enc).
+This repository is public because Instagram downloads media from public links (served via jsDelivr).
 Fonts: Space Grotesk and Inter, SIL Open Font License (see `fonts/`).
