@@ -207,7 +207,7 @@ def story_html(b, s):
     return page(c, html, lot, [], total, with_bar=False), total
 
 
-def capture(html, total, out_mp4, music_seed=None):
+def capture(html, total, out_mp4, music_seed=None, sfx_events=None):
     from playwright.sync_api import sync_playwright
     out_mp4 = Path(out_mp4).resolve()
     tmp = out_mp4.with_suffix(".html")
@@ -231,8 +231,13 @@ def capture(html, total, out_mp4, music_seed=None):
     sys.path.insert(0, str(Path(__file__).resolve().parent))
     import music
     wav = Path(out_mp4).with_suffix(".music.wav")
-    music.save(str(wav), music.make(total, music_seed or 0))
+    track = music.make(total, music_seed or 0) * (0.5 if sfx_events else 1.0)
+    if sfx_events:
+        import sfx, numpy as np
+        fx = sfx.mix(sfx_events, total)
+        track = np.tanh((track + 0.7 * fx[: len(track)]) * 1.2)
+    music.save(str(wav), track)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(vid), "-i", str(wav), "-map", "0:v", "-map", "1:a", "-c:v", "copy",
-                    "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-af", "volume=0.6", "-shortest", "-movflags", "+faststart", str(out_mp4)], check=True)
+                    "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-shortest", "-movflags", "+faststart", str(out_mp4)], check=True)
     for f in (tmp, vid, wav):
         f.unlink(missing_ok=True)

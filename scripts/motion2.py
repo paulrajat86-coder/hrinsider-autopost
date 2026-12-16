@@ -158,7 +158,9 @@ MOCKS = {"chat": mock_chat, "offer": mock_offer, "email": mock_email}
 
 def build(b, r, durations=(3.8, 5.2, 5.2, 5.2, 3.8)):
     scenes, t = [], 0.0
+    ev = []
     hd = durations[0]
+    ev += [(.25, "swish"), (.95, "swish"), (1.3, "pop")]
     # HOOK: masked type over a floating offer card in depth
     scenes.append(f'''<div class="scene" data-s="{t}" data-e="{t+hd}">
       <div class="persp" style="position:absolute;right:-200px;top:1420px;width:760px;opacity:.5;filter:blur(4px)"><div class="card" data-m="float:1.3" style="height:520px">
@@ -174,6 +176,18 @@ def build(b, r, durations=(3.8, 5.2, 5.2, 5.2, 3.8)):
     t += hd
     for i, sc in enumerate(r["scenes"]):
         d = durations[1 + i]
+        t0 = t + .9
+        ev += [(t + .3, "thud"), (t + .5, "swish"), (t + 1.1, "pop"), (t0, "swish"), (t + d - 1.6, "ding")]
+        m = sc["mock"]
+        if m["type"] == "chat":
+            ev += [(t0 + .5, "pop"), (t0 + 1.3, "pop"), (t0 + 2.0, "typing", 1.25)]
+        elif m["type"] == "offer":
+            k = 0
+            for row in m["rows"]:
+                if row[2]:
+                    ev.append((t0 + 1.2 + k * .35, "pop")); k += 1
+        elif m["type"] == "email":
+            ev += [(t0 + 1.95, "click"), (t0 + 2.2, "swish"), (t0 + 2.3, "thud"), (t0 + 2.6, "typing", 1.15)]
         scenes.append(f'''<div class="scene" data-s="{t}" data-e="{t+d}">
           <div style="display:flex;align-items:flex-end;gap:30px" data-m="numin:0:.8"><div class="num">0{i+1}<span data-m="num:.3:.9">0{i+1}</span></div>
             <div class="kicker" style="padding-bottom:30px" data-m="fade:.6:.5">Mistake {i+1} of {len(r["scenes"])}</div></div>
@@ -187,6 +201,7 @@ def build(b, r, durations=(3.8, 5.2, 5.2, 5.2, 3.8)):
         seg.append([t, t + d])
         t += d
         wipes.append(t)
+    ev += [(w - .55, "whoosh") for w in wipes]
     od = durations[-1]
     seg[-1][1] = t
     scenes.append(f'''<div class="scene" data-s="{t}" data-e="{t+od+.5}" style="display:none;flex-direction:column;justify-content:center;align-items:center;text-align:center">
@@ -200,12 +215,13 @@ def build(b, r, durations=(3.8, 5.2, 5.2, 5.2, 3.8)):
         <div style="padding:26px 36px;border-radius:22px;background:#fff;color:#0B1A6B;font-size:36px;font-weight:800">▶ YouTube @fluentin15</div>
         <div style="padding:26px 36px;border-radius:22px;border:3px solid #fff;font-size:36px;font-weight:800">Follow {b["handle"]}</div></div>
       </div></div>''')
+    ev += [(t + .15, "thud"), (t + .8, "swish"), (t + 1.35, "pop"), (t + 1.5, "ding")]
     total = t + od
-    return scenes, wipes, seg, total
+    return scenes, wipes, seg, total, ev
 
 
 def reel_html(b, r):
-    scenes, wipes, seg, total = build(b, r)
+    scenes, wipes, seg, total, ev = build(b, r)
     css = CSS.replace("FONTS", str(FONTS))
     js = JS.replace("WIPES", json.dumps(wipes)).replace("SEG", json.dumps(seg))
     html = (f'<html><head><meta charset="utf-8"><style>{css}</style></head><body><div id="stage">'
@@ -216,4 +232,4 @@ def reel_html(b, r):
             f'{"".join(scenes)}'
             f'<div class="wipe" id="w1" style="background:#FFD23F"></div><div class="wipe" id="w2" style="background:#fff"></div><div class="wipe" id="w3" style="background:#0B1A6B"></div>'
             f'</div><script>function setup(){{}}{js}</script></body></html>')
-    return html, total
+    return html, total, ev
