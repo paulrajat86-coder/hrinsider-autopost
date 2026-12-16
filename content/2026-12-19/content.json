@@ -1,94 +1,153 @@
 {
   "date": "2026-12-19",
+  "style": "agency-motion-v2",
   "post": {
     "pillar": "Interviews",
-    "kicker": "Interview trap",
-    "title": "Never badmouth your <em>last</em> employer",
-    "points": [
-      "Interviewers hear it as how you'll talk about them",
-      "Say what you're moving towards, not away from",
-      "Keep it to one calm, honest sentence"
+    "title_lines": [
+      "Never",
+      "badmouth your",
+      "[[last]] employer"
     ],
-    "caption": "\"Why are you leaving your current job?\" is a test, not small talk. 🎯\n\nEven if your last manager was difficult, keep it positive: talk about the growth, role or learning you want next. One honest, calm sentence is enough.\n\n🎥 Practice answers on our YouTube channel: youtube.com/@fluentin15 (link in bio)\n👍 Daily HR tips on our Facebook page: The HR Insider (link in bio)\n\nSave this before your next interview.",
-    "hashtags": "#HRInsider #InterviewTips #JobInterview #CareerAdvice #HRTips #JobSearchIndia #JobSwitch #Freshers #CorporateLife",
-    "icon": "speech-balloon",
-    "sub": "Talk about where you're going, not what you're escaping."
+    "sub": "Talk about where you're going, not what you're escaping.",
+    "mock": {
+      "type": "chat",
+      "from": "Interviewer",
+      "q": "Why are you leaving your current job?",
+      "a": "I'm looking for a bigger role in product analytics."
+    },
+    "caption": "\"Why are you leaving your current job?\" is a test, not small talk.\n\nEven if your last manager was difficult, keep it positive: talk about the growth, role or learning you want next. One honest, calm sentence is enough.\n\nPractice answers on our YouTube channel: youtube.com/@fluentin15 (link in bio)\nDaily HR tips on our Facebook page: The HR Insider (link in bio)\n\nSave this before your next interview.",
+    "hashtags": "#HRInsider #InterviewTips #JobInterview #CareerAdvice #HRTips #JobSearchIndia #JobSwitch #Freshers #CorporateLife"
   },
   "carousel": {
-    "pillar": "CTC & Payslips",
-    "title": "Read your payslip like an <em>HR</em> pro",
+    "pillar": "CTC & payslips",
+    "title_lines": [
+      "Read your",
+      "payslip like",
+      "an [[HR]] pro"
+    ],
     "slides": [
       {
-        "h": "Basic pay",
-        "b": "The core of your salary. PF is usually based on it.",
-        "icon": "bank"
+        "h_lines": [
+          "[[Basic]] pay"
+        ],
+        "b": "The core of your salary. PF is usually calculated on it."
       },
       {
-        "h": "HRA and allowances",
-        "b": "Some allowances cut your tax if you submit proofs.",
-        "icon": "office-building"
+        "h_lines": [
+          "HRA and",
+          "[[allowances]]"
+        ],
+        "b": "Some allowances cut your tax if you submit proofs."
       },
       {
-        "h": "PF deduction",
-        "b": "Your savings. Your employer adds its share too.",
-        "icon": "money-bag"
+        "h_lines": [
+          "[[PF]] deduction"
+        ],
+        "b": "Your savings. Your employer adds its share too."
       },
       {
-        "h": "Professional tax and TDS",
-        "b": "Tax deducted at source. Match it to your declaration.",
-        "icon": "ledger"
+        "h_lines": [
+          "Professional",
+          "tax and [[TDS]]"
+        ],
+        "b": "Tax deducted at source. Match it to your declaration."
       },
       {
-        "h": "Net pay",
-        "b": "What hits your bank. Query errors early.",
-        "icon": "dollar-banknote"
+        "h_lines": [
+          "[[Net]] pay"
+        ],
+        "b": "What hits your bank. Query errors early."
       }
     ],
-    "caption": "Most people only look at one number on their payslip. 💰\n\nSwipe to understand every line, and catch payroll mistakes before they cost you.\n\n🎥 Payslip explained line by line on YouTube: youtube.com/@fluentin15 (link in bio)\n👍 Join the conversation on our Facebook page: The HR Insider (link in bio)\n\nSave this and check your next payslip.",
-    "hashtags": "#HRInsider #Payslip #Salary #CTC #PF #TDS #HRTips #PersonalFinance #JobSearchIndia #CorporateLife",
-    "icon": "receipt"
+    "caption": "Most people only look at one number on their payslip.\n\nSwipe to understand every line, and catch payroll mistakes before they cost you.\n\nPayslip explained line by line on YouTube: youtube.com/@fluentin15 (link in bio)\nJoin the conversation on our Facebook page: The HR Insider (link in bio)\n\nSave this and check your next payslip.",
+    "hashtags": "#HRInsider #Payslip #Salary #CTC #PF #TDS #HRTips #PersonalFinance #JobSearchIndia #CorporateLife"
   },
   "story": {
     "kicker": "Quick question",
-    "question": "Do you check your payslip every month?",
+    "q_lines": [
+      "Do you check",
+      "your [[payslip]]",
+      "every month?"
+    ],
     "options": [
       "Every single month",
       "Only when it looks low"
     ],
-    "cta": "Watch the payslip guide on YouTube",
-    "icon": "receipt",
-    "anim": "face-with-monocle"
+    "cta": "Payslip guide on YouTube"
   },
   "reel": {
     "pillar": "Leaves",
-    "hook": "3 leave rules most employees <em>miss</em>",
+    "hook_lines": [
+      "3 leave",
+      "rules most",
+      "people",
+      "[[miss]]"
+    ],
+    "hook_sub": "Check these before 31 December.",
+    "step_label": "Rule",
     "scenes": [
       {
-        "n": "1",
-        "h": "Leave can lapse",
-        "b": "Unused leave above the carry-forward cap can disappear.",
-        "icon": "hourglass-not-done",
-        "anim": "money-with-wings"
+        "h_lines": [
+          "Leave can",
+          "[[lapse]]"
+        ],
+        "fix": "Leave above your carry-forward cap can disappear. Check your policy.",
+        "mock": {
+          "type": "offer",
+          "title": "Leave balance",
+          "tag": "Lapses",
+          "rows": [
+            [
+              "Earned leave",
+              "18 days",
+              false
+            ],
+            [
+              "Carry-forward cap",
+              "12 days",
+              false
+            ],
+            [
+              "Above the cap",
+              "",
+              "Lapses"
+            ],
+            [
+              "Casual leave",
+              "",
+              "Lapses"
+            ]
+          ]
+        }
       },
       {
-        "n": "2",
-        "h": "Encashment isn't automatic",
-        "b": "Your policy decides what gets paid out.",
-        "icon": "money-bag",
-        "anim": "coin"
+        "h_lines": [
+          "Encashment",
+          "isn't [[automatic]]"
+        ],
+        "fix": "Your policy decides what gets paid out, and when.",
+        "mock": {
+          "type": "chat",
+          "from": "HR Helpdesk",
+          "q": "Will my unused leave be paid out?",
+          "a": "Only earned leave, up to 30 days, as per policy."
+        }
       },
       {
-        "n": "3",
-        "h": "Apply in writing",
-        "b": "Use the HR system so it's on record.",
-        "icon": "writing-hand",
-        "anim": "writing-hand"
+        "h_lines": [
+          "Apply in",
+          "[[writing]]"
+        ],
+        "fix": "Use the HR system so your leave is on record.",
+        "mock": {
+          "type": "email",
+          "subject": "Leave: 26 to 30 Dec",
+          "button": "Just tell manager",
+          "typed": "Applying via the HR portal so it's approved and on record."
+        }
       }
     ],
-    "outro": "Follow for daily HR insider tips",
-    "caption": "Year end is when unused leave quietly disappears. 🗓️\n\nHave you checked your leave balance this month? Tell us in the comments 👇\n\n🎥 Leave policies explained on YouTube: youtube.com/@fluentin15 (link in bio)\n👍 More tips on our Facebook page: The HR Insider (link in bio)\n\nSave this and check your leave policy today.",
-    "hashtags": "#HRInsider #LeavePolicy #LeaveEncashment #WorkplacePolicies #HRTips #EmployeeRights #CorporateLife #Reels #WorkLifeBalance",
-    "icon": "spiral-calendar",
-    "anim": "hourglass"
+    "caption": "Year end is when unused leave quietly disappears.\n\nHave you checked your leave balance this month? Tell us in the comments\n\nLeave policies explained on YouTube: youtube.com/@fluentin15 (link in bio)\nMore tips on our Facebook page: The HR Insider (link in bio)\n\nSave this and check your leave policy today.",
+    "hashtags": "#HRInsider #LeavePolicy #LeaveEncashment #WorkplacePolicies #HRTips #EmployeeRights #CorporateLife #Reels #WorkLifeBalance"
   }
 }

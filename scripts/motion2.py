@@ -130,7 +130,8 @@ def mock_chat(m, t0):
 def mock_offer(m, t0):
     rows = []
     for i, (k, v, neg) in enumerate(m["rows"]):
-        tag = f'<span class="tag" data-m="pop:{t0+1.2+i*.35:.2f}:.6">Negotiable</span>' if neg else f'<span class="muted">{v}</span>'
+        label = neg if isinstance(neg, str) else m.get("tag", "Negotiable")
+        tag = f'<span class="tag" data-m="pop:{t0+1.2+i*.35:.2f}:.6">{label}</span>' if neg else f'<span class="muted">{v}</span>'
         hl = f' data-m="rowhl:{t0+1.2+i*.35:.2f}:.5"' if neg else ""
         rows.append(f'<div class="row"{hl} style="border-radius:14px;padding-left:12px;padding-right:12px"><span>{k}</span>{tag}</div>')
     return (f'<div class="persp"><div class="card" data-m="tilt:{t0}:1.1">'
@@ -141,19 +142,48 @@ def mock_offer(m, t0):
 
 
 def mock_email(m, t0):
+    stamp = m.get("stamp", "WAIT")
+    strike = (f'<div style="position:absolute;left:50%;top:50%;height:6px;width:110%;margin-left:-55%;background:#FF4D4D;border-radius:3px;transform-origin:left" data-m="strike:{t0+2.2}:.4"></div>'
+              if stamp else "")
+    stamp_html = (f'<div data-m="stamp:{t0+2.25}:.5" style="position:absolute;right:30px;top:-40px;padding:14px 30px;border:6px solid {m.get("stamp_color", "#FF4D4D")};color:{m.get("stamp_color", "#FF4D4D")};font-family:SG;font-weight:700;font-size:54px;border-radius:14px;background:rgba(255,255,255,.92)">{stamp}</div>'
+                  if stamp else "")
     return (f'<div class="persp" style="position:relative"><div class="card" data-m="tilt:{t0}:1.1">'
-            f'<div class="muted" style="font-size:26px">To: hr@company.com</div>'
+            f'<div class="muted" style="font-size:26px">To: {m.get("to", "hr@company.com")}</div>'
             f'<div style="font-size:38px;font-weight:800;margin:14px 0 24px">{m["subject"]}</div>'
             f'<div style="font-size:34px;line-height:1.4;color:#29346f;min-height:150px"><span data-m="type:{t0+2.6}:1.2" data-text="{m["typed"]}"></span></div>'
             f'<div style="display:flex;gap:20px;margin-top:30px">'
             f'<div data-m="press:{t0+1.9}:.35" style="flex:1;text-align:center;padding:26px;border-radius:20px;background:#1B35D6;color:#fff;font-size:34px;font-weight:800;position:relative">'
-            f'{m["button"]}<div style="position:absolute;left:50%;top:50%;height:6px;width:110%;margin-left:-55%;background:#FF4D4D;border-radius:3px;transform-origin:left" data-m="strike:{t0+2.2}:.4"></div></div>'
+            f'{m["button"]}{strike}</div>'
             f'<div style="flex:1;text-align:center;padding:26px;border-radius:20px;border:3px solid #1B35D6;font-size:34px;font-weight:800">Reply</div></div></div>'
-            f'<div data-m="stamp:{t0+2.25}:.5" style="position:absolute;right:30px;top:-40px;padding:14px 30px;border:6px solid #FF4D4D;color:#FF4D4D;font-family:SG;font-weight:700;font-size:54px;border-radius:14px;background:rgba(255,255,255,.92)">WAIT</div>'
+            f'{stamp_html}'
             f'<div class="cursor" data-path=\'[[{t0+0.9},900,700],[{t0+1.8},300,470],[{t0+2.6},420,620]]\'>{CURSOR}</div></div>')
 
 
-MOCKS = {"chat": mock_chat, "offer": mock_offer, "email": mock_email}
+def mock_list(m, t0):
+    items = "".join(
+        f'<div class="row" style="justify-content:flex-start;gap:24px">'
+        f'<span data-m="pop:{t0+1.1+i*.4:.2f}:.5" style="flex:none;width:52px;height:52px;border-radius:14px;background:{"#E5484D" if m.get("cross") else "#1B35D6"};color:#fff;font-weight:900;font-size:30px;display:flex;align-items:center;justify-content:center">{"✕" if m.get("cross") else "✓"}</span>'
+        f'<span data-m="up:{t0+1.0+i*.4:.2f}:.5">{it}</span></div>' for i, it in enumerate(m["items"]))
+    return (f'<div class="persp"><div class="card" data-m="tilt:{t0}:1.1">'
+            f'<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px">'
+            f'<div style="font-family:SG;font-weight:700;font-size:44px;letter-spacing:-.02em">{m["title"]}</div>'
+            f'<div style="width:64px;height:64px;border-radius:18px;background:#FFD23F;display:flex;align-items:center;justify-content:center">{KEYHOLE.format(s=42)}</div></div>'
+            f'{items}</div></div>')
+
+
+MOCKS = {"chat": mock_chat, "offer": mock_offer, "email": mock_email, "list": mock_list}
+
+
+def mock_events(m, t0):
+    if m["type"] == "chat":
+        return [(t0 + .5, "pop"), (t0 + 1.3, "pop"), (t0 + 2.0, "typing", 1.25)]
+    if m["type"] == "offer":
+        return [(t0 + 1.2 + i * .35, "pop") for i, r in enumerate(m["rows"]) if r[2]]
+    if m["type"] == "email":
+        return [(t0 + 1.95, "click"), (t0 + 2.2, "swish"), (t0 + 2.3, "thud"), (t0 + 2.6, "typing", 1.15)]
+    if m["type"] == "list":
+        return [(t0 + 1.1 + i * .4, "pop") for i in range(len(m["items"]))]
+    return []
 
 
 def build(b, r, durations=(3.8, 5.2, 5.2, 5.2, 3.8)):
@@ -178,19 +208,10 @@ def build(b, r, durations=(3.8, 5.2, 5.2, 5.2, 3.8)):
         d = durations[1 + i]
         t0 = t + .9
         ev += [(t + .3, "thud"), (t + .5, "swish"), (t + 1.1, "pop"), (t0, "swish"), (t + d - 1.6, "ding")]
-        m = sc["mock"]
-        if m["type"] == "chat":
-            ev += [(t0 + .5, "pop"), (t0 + 1.3, "pop"), (t0 + 2.0, "typing", 1.25)]
-        elif m["type"] == "offer":
-            k = 0
-            for row in m["rows"]:
-                if row[2]:
-                    ev.append((t0 + 1.2 + k * .35, "pop")); k += 1
-        elif m["type"] == "email":
-            ev += [(t0 + 1.95, "click"), (t0 + 2.2, "swish"), (t0 + 2.3, "thud"), (t0 + 2.6, "typing", 1.15)]
+        ev += mock_events(sc["mock"], t0)
         scenes.append(f'''<div class="scene" data-s="{t}" data-e="{t+d}">
           <div style="display:flex;align-items:flex-end;gap:30px" data-m="numin:0:.8"><div class="num">0{i+1}<span data-m="num:.3:.9">0{i+1}</span></div>
-            <div class="kicker" style="padding-bottom:30px" data-m="fade:.6:.5">Mistake {i+1} of {len(r["scenes"])}</div></div>
+            <div class="kicker" style="padding-bottom:30px" data-m="fade:.6:.5">{r.get("step_label", "Tip")} {i+1} of {len(r["scenes"])}</div></div>
           <div style="height:40px"></div>
           {lines(sc["h_lines"], .45, 96)}
           <div style="height:70px"></div>
@@ -218,6 +239,67 @@ def build(b, r, durations=(3.8, 5.2, 5.2, 5.2, 3.8)):
     ev += [(t + .15, "thud"), (t + .8, "swish"), (t + 1.35, "pop"), (t + 1.5, "ding")]
     total = t + od
     return scenes, wipes, seg, total, ev
+
+
+def shell(w, h, inner, seg_n=0, wipes=(), segs=(), brand=True):
+    css = CSS.replace("FONTS", str(FONTS)).replace("width:1080px;height:1920px", f"width:{w}px;height:{h}px")
+    js = JS.replace("WIPES", json.dumps(list(wipes))).replace("SEG", json.dumps(list(segs)))
+    br = (f'<div id="brand"><div style="width:58px;height:58px;border-radius:16px;background:#FFD23F;display:flex;align-items:center;justify-content:center">{KEYHOLE.format(s=38)}</div>'
+          f'The HR <span style="color:#FFD23F">Insider</span></div>') if brand else ""
+    return (f'<html><head><meta charset="utf-8"><style>{css}</style></head><body><div id="stage">'
+            f'<div id="grid"></div><div class="glow" style="left:-200px;top:200px;width:700px;height:700px;background:rgba(255,210,63,.22)"></div>'
+            f'<div class="glow" style="right:-260px;top:{int(h*.55)}px;width:800px;height:800px;background:rgba(80,120,255,.45)"></div>'
+            f'{br}<div id="seg">{"".join("<div><i></i></div>" for _ in range(seg_n))}</div>{inner}'
+            f'<div class="wipe" id="w1" style="background:#FFD23F"></div><div class="wipe" id="w2" style="background:#fff"></div><div class="wipe" id="w3" style="background:#0B1A6B"></div>'
+            f'</div><script>function setup(){{}}{js}</script></body></html>')
+
+
+def story_html(b, s):
+    total = 8.0
+    t0 = 1.6
+    opts = "".join(
+        f'<div class="card" data-m="up:{t0+.3+i*.2:.2f}:.5" style="padding:46px;text-align:center;font-size:52px;font-weight:800;margin-top:30px">{o}</div>'
+        for i, o in enumerate(s["options"]))
+    inner = (f'<div class="scene" data-s="0" data-e="{total+1}" style="padding-top:420px">'
+             f'<div class="kicker" data-m="up:.1:.6">{s["kicker"]}</div><div style="height:34px"></div>'
+             f'{lines(s["q_lines"], .25, 118)}<div style="height:50px"></div>{opts}'
+             f'<div data-m="fade:{t0+1.2}:.6" style="margin-top:30px;font-size:40px;font-weight:600;color:#C9D2FF;text-align:center">Reply to this story and tell us</div>'
+             f'<div data-m="up:{t0+1.6}:.6" style="position:absolute;left:90px;right:90px;bottom:300px;padding:30px;border-radius:24px;background:#FFD23F;color:#0B1A6B;text-align:center;font-size:38px;font-weight:800">▶ {s["cta"]}</div></div>')
+    ev = [(.25, "swish"), (.9, "swish"), (t0 + .3, "pop"), (t0 + .5, "pop"), (t0 + 1.6, "ding")]
+    return shell(1080, 1920, inner), total, ev
+
+
+def still(w, h, inner):
+    """Static image page: same design system, every animation settled."""
+    return shell(w, h, f'<div class="scene" data-s="0" data-e="999" style="padding:0">{inner}</div>')
+
+
+def post_html(b, p):
+    inner = (f'<div style="position:absolute;inset:0;padding:230px 90px 80px;display:flex;flex-direction:column">'
+             f'<div class="kicker">{p["pillar"]}</div><div style="height:30px"></div>{lines(p["title_lines"], 0, 100)}'
+             f'<div style="margin-top:30px;font-size:40px;font-weight:600;color:#C9D2FF;max-width:880px">{p["sub"]}</div>'
+             f'<div style="margin-top:auto;padding-top:40px;zoom:.86">{MOCKS[p["mock"]["type"]](p["mock"], 0)}</div>'
+             f'<div style="display:flex;justify-content:space-between;margin-top:40px;font-size:26px;font-weight:600;color:#C9D2FF"><span>{b["handle"]}</span><span>▶ YouTube @fluentin15 · f The HR Insider</span></div></div>')
+    return still(1080, 1350, inner)
+
+
+def carousel_pages(b, k):
+    n = len(k["slides"]) + 2
+    pages = []
+    pages.append(still(1080, 1350, f'<div style="position:absolute;inset:0;padding:260px 90px 90px;display:flex;flex-direction:column">'
+        f'<div class="kicker">{k["pillar"]}</div><div style="height:30px"></div>{lines(k["title_lines"], 0, 124)}'
+        f'<div style="margin-top:auto;display:flex;justify-content:space-between;align-items:center;padding:30px 38px;border-radius:24px;background:#FFD23F;color:#0B1A6B;font-size:38px;font-weight:800"><span>Swipe to read</span><span>→</span></div></div>'))
+    for i, sl in enumerate(k["slides"]):
+        pages.append(still(1080, 1350, f'<div style="position:absolute;inset:0;padding:240px 90px 90px;display:flex;flex-direction:column">'
+            f'<div class="num" style="font-size:280px">0{i+1}<span style="clip-path:inset(0 0 0 0)">0{i+1}</span></div><div style="height:60px"></div>'
+            f'{lines(sl["h_lines"], 0, 104)}<div style="margin-top:44px;font-size:52px;font-weight:500;line-height:1.35;color:#DDE3FF;max-width:880px">{sl["b"]}</div>'
+            f'<div style="margin-top:auto;display:flex;justify-content:space-between;font-size:28px;font-weight:600;color:#C9D2FF"><span>{b["handle"]}</span><span>{i+2} / {n}</span></div></div>'))
+    pages.append(still(1080, 1350, f'<div style="position:absolute;inset:0;padding:240px 90px 90px;display:flex;flex-direction:column;justify-content:center">'
+        f'<div style="width:170px;height:170px;border-radius:46px;background:#FFD23F;display:flex;align-items:center;justify-content:center">{KEYHOLE.format(s=116)}</div><div style="height:50px"></div>'
+        f'{lines(["Want the full", "[[breakdown]]?"], 0, 116)}<div style="height:50px"></div>'
+        f'<div class="card" style="padding:32px 38px;font-size:40px;font-weight:800">▶ Watch on YouTube: @fluentin15</div><div style="height:22px"></div>'
+        f'<div style="padding:32px 38px;border-radius:34px;border:3px solid #fff;font-size:40px;font-weight:800">Follow {b["handle"]} for daily HR tips</div></div>'))
+    return pages
 
 
 def reel_html(b, r):

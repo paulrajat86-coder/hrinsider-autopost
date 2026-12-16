@@ -1,94 +1,170 @@
 {
   "date": "2026-12-23",
+  "style": "agency-motion-v2",
   "post": {
     "pillar": "Leaves",
-    "kicker": "Year-end check",
-    "title": "Check your leave balance <em>this week</em>",
-    "points": [
-      "Some leave may lapse at year end if not used",
-      "Carry-forward and encashment limits differ by company",
-      "Plan leave early so your team can cover you"
+    "title_lines": [
+      "Check your",
+      "leave balance",
+      "[[this week]]"
     ],
-    "caption": "Before the year ends, open your HR portal and check one thing: your leave balance. 🗓️\n\nMany companies limit how much leave you can carry forward or encash. Check your policy, then plan your days off early so your team can plan around you.\n\n🎥 Leave rules explained on YouTube: youtube.com/@fluentin15 (link in bio)\n👍 Daily HR tips on our Facebook page: The HR Insider (link in bio)\n\nSave this and check your balance today.",
-    "hashtags": "#HRInsider #LeaveBalance #LeavePolicy #YearEnd #WorkLifeBalance #HRTips #EmployeeRights #CorporateLife #WorkplaceIndia",
-    "icon": "spiral-calendar",
-    "sub": "Some leave may lapse when the year ends. Check today."
+    "sub": "Some leave may lapse when the year ends. Check today.",
+    "mock": {
+      "type": "offer",
+      "title": "Leave balance",
+      "tag": "Lapses 31 Dec",
+      "rows": [
+        [
+          "Earned leave",
+          "18 days",
+          false
+        ],
+        [
+          "Carry-forward cap",
+          "12 days",
+          false
+        ],
+        [
+          "6 extra days",
+          "",
+          "Lapses 31 Dec"
+        ]
+      ]
+    },
+    "caption": "Before the year ends, open your HR portal and check one thing: your leave balance.\n\nMany companies limit how much leave you can carry forward or encash. Check your policy, then plan your days off early so your team can plan around you.\n\nLeave rules explained on YouTube: youtube.com/@fluentin15 (link in bio)\nDaily HR tips on our Facebook page: The HR Insider (link in bio)\n\nSave this and check your balance today.",
+    "hashtags": "#HRInsider #LeaveBalance #LeavePolicy #YearEnd #WorkLifeBalance #HRTips #EmployeeRights #CorporateLife #WorkplaceIndia"
   },
   "carousel": {
-    "pillar": "Career Growth",
-    "title": "5 skills HR wants to see in <em>2027</em>",
+    "pillar": "Career growth",
+    "title_lines": [
+      "5 skills HR",
+      "wants to see",
+      "in [[2027]]"
+    ],
     "slides": [
       {
-        "h": "Clear communication",
-        "b": "Simple writing and speaking win in every role.",
-        "icon": "speech-balloon"
+        "h_lines": [
+          "Clear",
+          "[[communication]]"
+        ],
+        "b": "Simple writing and speaking win in every role."
       },
       {
-        "h": "Working with AI tools",
-        "b": "Using AI tools well is becoming expected.",
-        "icon": "robot"
+        "h_lines": [
+          "Working with",
+          "[[AI]] tools"
+        ],
+        "b": "Using AI tools well is becoming expected."
       },
       {
-        "h": "Ownership",
-        "b": "Finish what you start, without reminders.",
-        "icon": "check-mark-button"
+        "h_lines": [
+          "[[Ownership]]"
+        ],
+        "b": "Finish what you start, without reminders."
       },
       {
-        "h": "Data basics",
-        "b": "Read a dashboard and explain a number.",
-        "icon": "bar-chart"
+        "h_lines": [
+          "Data",
+          "[[basics]]"
+        ],
+        "b": "Read a dashboard and explain a number."
       },
       {
-        "h": "Adaptability",
-        "b": "Learning fast beats knowing everything.",
-        "icon": "gear"
+        "h_lines": [
+          "[[Adaptability]]"
+        ],
+        "b": "Learning fast beats knowing everything."
       }
     ],
-    "caption": "New year, new expectations. 🚀\n\nSwipe for 5 skills worth building now, whatever your role.\n\n🎥 Career growth videos on YouTube: youtube.com/@fluentin15 (link in bio)\n👍 Join the conversation on our Facebook page: The HR Insider (link in bio)\n\nSave this and pick one skill to work on.",
-    "hashtags": "#HRInsider #CareerGrowth #Skills2027 #FutureOfWork #Upskilling #HRTips #CareerAdvice #CorporateLife #Freshers",
-    "icon": "rocket"
+    "caption": "New year, new expectations.\n\nSwipe for 5 skills worth building now, whatever your role.\n\nCareer growth videos on YouTube: youtube.com/@fluentin15 (link in bio)\nJoin the conversation on our Facebook page: The HR Insider (link in bio)\n\nSave this and pick one skill to work on.",
+    "hashtags": "#HRInsider #CareerGrowth #Skills2027 #FutureOfWork #Upskilling #HRTips #CareerAdvice #CorporateLife #Freshers"
   },
   "story": {
     "kicker": "Quick question",
-    "question": "How many leaves do you still have?",
+    "q_lines": [
+      "How many",
+      "[[leaves]] do you",
+      "still have?"
+    ],
     "options": [
       "Plenty left",
       "Almost none"
     ],
-    "cta": "Watch our leave policy video on YouTube",
-    "icon": "spiral-calendar",
-    "anim": "hourglass"
+    "cta": "Leave policy video on YouTube"
   },
   "reel": {
-    "pillar": "Workplace Policies",
-    "hook": "3 things HR can <em>see</em> about you",
+    "pillar": "Workplace policies",
+    "hook_lines": [
+      "3 things",
+      "HR can",
+      "[[see]] about",
+      "you"
+    ],
+    "hook_sub": "Most employees don't realise.",
+    "step_label": "Record",
     "scenes": [
       {
-        "n": "1",
-        "h": "Your attendance records",
-        "b": "Logins, leave history and approvals are on record.",
-        "icon": "alarm-clock",
-        "anim": "alarm-clock"
+        "h_lines": [
+          "Your",
+          "[[attendance]]"
+        ],
+        "fix": "Logins, leave history and approvals are all on record.",
+        "mock": {
+          "type": "offer",
+          "title": "Attendance log",
+          "tag": "Recorded",
+          "rows": [
+            [
+              "Logins",
+              "",
+              "Recorded"
+            ],
+            [
+              "Leave history",
+              "",
+              "Recorded"
+            ],
+            [
+              "Approvals",
+              "",
+              "Recorded"
+            ]
+          ]
+        }
       },
       {
-        "n": "2",
-        "h": "Your employment history",
-        "b": "Background checks verify past jobs and dates.",
-        "icon": "magnifying-glass-tilted-left",
-        "anim": "face-with-monocle"
+        "h_lines": [
+          "Your job",
+          "[[history]]"
+        ],
+        "fix": "Background checks verify past jobs and dates. Keep your CV honest.",
+        "mock": {
+          "type": "list",
+          "title": "Background check",
+          "items": [
+            "Past employers",
+            "Joining and exit dates",
+            "Designation"
+          ],
+          "cross": false
+        }
       },
       {
-        "n": "3",
-        "h": "What you sign",
-        "b": "Every policy you accept is saved. Read first.",
-        "icon": "writing-hand",
-        "anim": "writing-hand"
+        "h_lines": [
+          "What you",
+          "[[sign]]"
+        ],
+        "fix": "Every policy you accept is saved. Read before you click.",
+        "mock": {
+          "type": "email",
+          "to": "you@company.com",
+          "subject": "Action: accept IT policy v7",
+          "button": "Accept without reading",
+          "typed": "Opening the policy first. I'll accept once I've read it."
+        }
       }
     ],
-    "outro": "Follow for daily HR insider tips",
-    "caption": "HR systems record more than most employees think. 👀\n\nDid any of these surprise you? Tell us in the comments 👇\n\n🎥 More HR insider truths on YouTube: youtube.com/@fluentin15 (link in bio)\n👍 More tips on our Facebook page: The HR Insider (link in bio)\n\nSave this and share it with a colleague.",
-    "hashtags": "#HRInsider #HRSecrets #WorkplacePolicies #BackgroundVerification #EmployeeRights #HRTips #CorporateLife #Reels #WorkplaceIndia",
-    "icon": "eyes",
-    "anim": "eyes"
+    "caption": "HR systems record more than most employees think.\n\nDid any of these surprise you? Tell us in the comments\n\nMore HR insider truths on YouTube: youtube.com/@fluentin15 (link in bio)\nMore tips on our Facebook page: The HR Insider (link in bio)\n\nSave this and share it with a colleague.",
+    "hashtags": "#HRInsider #HRSecrets #WorkplacePolicies #BackgroundVerification #EmployeeRights #HRTips #CorporateLife #Reels #WorkplaceIndia"
   }
 }

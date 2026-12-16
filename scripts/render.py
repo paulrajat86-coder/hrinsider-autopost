@@ -272,16 +272,40 @@ def write_manifest(b, d, out_dir):
     (out_dir / "manifest.json").write_text(json.dumps(m, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
+def stills(jobs, out_dir):
+    """jobs: (html, width, height, filename, t). Renders motion2 pages at time t (settled state) to JPEG."""
+    with sync_playwright() as pw:
+        br = pw.chromium.launch(executable_path=shutil.which("google-chrome"), args=["--no-sandbox", "--allow-file-access-from-files"])
+        for html, w, h, name, t in jobs:
+            tmp = (out_dir / name).with_suffix(".html").resolve()
+            tmp.write_text(html, encoding="utf-8")
+            pg = br.new_page(viewport={"width": w, "height": h})
+            pg.goto(f"file://{tmp}", wait_until="load"); pg.evaluate("document.fonts.ready"); pg.evaluate("setup()")
+            pg.evaluate(f"render({t})")
+            pg.screenshot(path=str(out_dir / name), type="jpeg", quality=94)
+            pg.close(); tmp.unlink()
+        br.close()
+
+
 def main():
+    """Standing style: agency motion graphics (scripts/motion2.py). No emojis, no stock characters, no photo of Rajat."""
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import motion, motion2
     b = json.load(open(sys.argv[1])); d = json.load(open(sys.argv[2])); out = Path(sys.argv[3])
+    only = sys.argv[4].split(",") if len(sys.argv) > 4 else ["stills", "story", "reel"]
     out.mkdir(parents=True, exist_ok=True)
-    shoot(feed_post(b, d["post"]) + carousel(b, d["carousel"]) + story(b, d["story"]), out)
-    import motion
     seed = int(d["date"].replace("-", "")) % 997
-    html, total = motion.reel_html(b, d["reel"])
-    motion.capture(html, total, out / "reel.mp4", seed)
-    html, total = motion.story_html(b, d["story"])
-    motion.capture(html, total, out / "story.mp4", seed + 1)
+    story_html, story_total, story_ev = motion2.story_html(b, d["story"])
+    if "stills" in only:
+        jobs = [(motion2.post_html(b, d["post"]), 1080, 1350, "post.jpg", 30)]
+        jobs += [(h, 1080, 1350, f"carousel_{i+1:02d}.jpg", 30) for i, h in enumerate(motion2.carousel_pages(b, d["carousel"]))]
+        jobs += [(story_html, 1080, 1920, "story.jpg", story_total - .3)]
+        stills(jobs, out)
+    if "story" in only:
+        motion.capture(story_html, story_total, out / "story.mp4", seed + 1, story_ev)
+    if "reel" in only:
+        html, total, ev = motion2.reel_html(b, d["reel"])
+        motion.capture(html, total, out / "reel.mp4", seed, ev)
     write_captions(b, d, out)
     write_manifest(b, d, out)
     print("rendered to", out)
