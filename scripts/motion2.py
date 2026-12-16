@@ -42,6 +42,7 @@ h1,h2,.big{font-family:SG;font-weight:700;letter-spacing:-.035em;line-height:.95
 #seg{position:absolute;left:90px;right:90px;top:200px;display:flex;gap:12px;z-index:50}
 #seg>div{flex:1;height:8px;border-radius:4px;background:rgba(255,255,255,.2);overflow:hidden}
 #seg>div>i{display:block;height:100%;width:0;background:#FFD23F}
+#ai{position:absolute;right:90px;top:120px;z-index:50;padding:10px 20px;border-radius:999px;border:2px solid rgba(255,255,255,.55);font-family:IN;font-weight:700;font-size:22px;letter-spacing:.14em;text-transform:uppercase;color:#fff;background:rgba(11,26,107,.35)}
 #brand{position:absolute;left:90px;top:110px;display:flex;align-items:center;gap:16px;z-index:50;font-family:SG;font-weight:700;font-size:34px;letter-spacing:-.02em}
 """
 
@@ -245,7 +246,7 @@ def shell(w, h, inner, seg_n=0, wipes=(), segs=(), brand=True):
     css = CSS.replace("FONTS", str(FONTS)).replace("width:1080px;height:1920px", f"width:{w}px;height:{h}px")
     js = JS.replace("WIPES", json.dumps(list(wipes))).replace("SEG", json.dumps(list(segs)))
     br = (f'<div id="brand"><div style="width:58px;height:58px;border-radius:16px;background:#FFD23F;display:flex;align-items:center;justify-content:center">{KEYHOLE.format(s=38)}</div>'
-          f'The HR <span style="color:#FFD23F">Insider</span></div>') if brand else ""
+          f'The HR <span style="color:#FFD23F">Insider</span></div><div id="ai">Made with AI</div>') if brand else ""
     return (f'<html><head><meta charset="utf-8"><style>{css}</style></head><body><div id="stage">'
             f'<div id="grid"></div><div class="glow" style="left:-200px;top:200px;width:700px;height:700px;background:rgba(255,210,63,.22)"></div>'
             f'<div class="glow" style="right:-260px;top:{int(h*.55)}px;width:800px;height:800px;background:rgba(80,120,255,.45)"></div>'
@@ -309,7 +310,7 @@ def reel_html(b, r):
     html = (f'<html><head><meta charset="utf-8"><style>{css}</style></head><body><div id="stage">'
             f'<div id="grid"></div><div class="glow" style="left:-200px;top:200px;width:700px;height:700px;background:rgba(255,210,63,.22)"></div>'
             f'<div class="glow" style="right:-260px;top:1100px;width:800px;height:800px;background:rgba(80,120,255,.45)"></div>'
-            f'<div id="brand"><div style="width:58px;height:58px;border-radius:16px;background:#FFD23F;display:flex;align-items:center;justify-content:center">{KEYHOLE.format(s=38)}</div>The HR <span style="color:#FFD23F">Insider</span></div>'
+            f'<div id="brand"><div style="width:58px;height:58px;border-radius:16px;background:#FFD23F;display:flex;align-items:center;justify-content:center">{KEYHOLE.format(s=38)}</div>The HR <span style="color:#FFD23F">Insider</span></div><div id="ai">Made with AI</div>'
             f'<div id="seg">{"".join("<div><i></i></div>" for _ in seg)}</div>'
             f'{"".join(scenes)}'
             f'<div class="wipe" id="w1" style="background:#FFD23F"></div><div class="wipe" id="w2" style="background:#fff"></div><div class="wipe" id="w3" style="background:#0B1A6B"></div>'

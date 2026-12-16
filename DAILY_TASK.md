@@ -6,7 +6,7 @@ Runs every evening (scheduled Claude task). Nothing is scheduled until Rajat rep
 1. **Setup:** `pip install -q playwright numpy` (Chrome and ffmpeg are already on the machine). Copy `fonts/*.ttf` to `~/.fonts/` and run `fc-cache -f`.
 2. **Write** `content/<TOMORROW>/content.json` (tomorrow's date in IST), following the exact schema of `content/2026-12-18/content.json`, with the content rules below.
 3. **Render:** `python scripts/render.py brand/config.json content/<TOMORROW>/content.json content/<TOMORROW>`. Look at post.jpg, story.jpg and two carousel slides to check nothing overflows; shorten text and re-render if it does.
-4. **Log** the 4 topics in `topics_log.md`, then commit and push to `main`. Note the commit SHA.
+4. **Log** the 4 topics in `topics_log.md`, then commit and push to `main`. Then run `scripts/publish_media.sh <DATE>`: it pushes that day's media to its own small branch and prints the SHA to use for the media links (the file CDN refuses snapshots over 50 MB, so never use the `main` SHA for media).
 5. **Preview, don't schedule yet:** post the previews and captions to Rajat in the thread and ask them to reply **ready** whenever they are free, any time until 8:30 AM IST. Nothing is sent to Supermetrics at this step.
 
 ## When Rajat replies "ready" (or "approve")
@@ -26,4 +26,5 @@ Runs every evening (scheduled Claude task). Nothing is scheduled until Rajat rep
 - Never repeat a topic in `topics_log.md`.
 - Facts must be generally true and safe. No specific legal or tax figures unless certain and current; say "check your company policy" where rules differ. Never name real companies or people.
 - Text must fit the templates: post title ≤ 8 words and sub ≤ 14 words; carousel title ≤ 9 words and exactly 5 slides (heading ≤ 5 words, body ≤ 10 words); story question ≤ 7 words with 2 short options; reel hook ≤ 8 words and exactly 3 scenes (heading ≤ 5 words, fix ≤ 14 words). Mark the key word of each title with [[double brackets]].
+- **AI disclosure (Rajat's standing rule, 16 Dec 2026):** every post, carousel, story and reel carries the "Made with AI" badge on the visual (built into motion2). Rajat does not want an AI line in the captions. Supermetrics can't set Meta's own AI info label for Instagram or Facebook.
 - Every caption ends with the YouTube line (youtube.com/@fluentin15, link in bio) and the Facebook line (The HR Insider, link in bio), then a save/share/comment prompt. 8 to 10 hashtags, starting with #HRInsider.
