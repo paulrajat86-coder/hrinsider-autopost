@@ -2,6 +2,7 @@
 
 Runs every evening (scheduled Claude task). Posts go live only after Rajat approves them in Supermetrics.
 
+0. **Already done?** If `content/<TOMORROW>/manifest.json` exists, that day is already made and scheduled: don't schedule it again. Just report that and stop.
 1. **Setup:** `pip install -q playwright numpy` (Chrome and ffmpeg are already on the machine). Copy `fonts/*.ttf` to `~/.fonts/` and run `fc-cache -f`.
 2. **Write** `content/<TOMORROW>/content.json` (tomorrow's date in IST), following the exact schema of `content/2026-12-17/content.json`, with the content rules below.
 3. **Render:** `python scripts/render.py brand/config.json content/<TOMORROW>/content.json content/<TOMORROW>`. Look at post.jpg, story.jpg and two carousel slides to check nothing overflows; shorten text and re-render if it does.
