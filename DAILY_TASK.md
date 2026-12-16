@@ -16,7 +16,8 @@ Runs every evening (scheduled Claude task). Nothing is scheduled until Rajat rep
 
 ## Content rules
 - Audience: Indian working professionals, job seekers and freshers. Plain, friendly, confident English. Explain any jargon in one line.
-- **Visual first (Rajat's standing preference):** every piece carries a large illustration and little text. Pick a fitting Fluent Emoji name (https://github.com/microsoft/fluentui-emoji, kebab-case, e.g. `briefcase`, `money-bag`, `handshake`) for `post.icon`, `carousel.icon`, every carousel slide `icon`, `story.icon`, `reel.icon` and every reel scene `icon`. The post has a one-line `sub` (≤ 12 words) instead of bullet points; the detail goes in the caption.
+- **Motion first (Rajat's standing preference):** reels and stories are motion-graphics videos with animated 3D characters, kinetic text and transitions (scripts/motion.py). Never use Rajat's photo. Set `reel.anim`, every reel scene `anim` and `story.anim` to a name from `assets/lottie/index.json` (Google Noto Animated Emoji, CC BY 4.0, credit is on every video).
+- **Visual first:** every piece carries a large illustration and little text. Pick a fitting Fluent Emoji name (https://github.com/microsoft/fluentui-emoji, kebab-case, e.g. `briefcase`, `money-bag`, `handshake`) for `post.icon`, `carousel.icon`, every carousel slide `icon`, `story.icon`, `reel.icon` and every reel scene `icon`. The post has a one-line `sub` (≤ 12 words) instead of bullet points; the detail goes in the caption.
 - Rotate pillars so the post, carousel and reel use different ones: Interviews, CTC & Payslips, Appraisals, Workplace Policies, Resignation & Notice, Leaves, Workplace Etiquette, Career Growth.
 - Never repeat a topic in `topics_log.md`.
 - Facts must be generally true and safe. No specific legal or tax figures unless certain and current; say "check your company policy" where rules differ. Never name real companies or people.
