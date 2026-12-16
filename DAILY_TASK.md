@@ -7,12 +7,12 @@ Runs every evening (scheduled Claude task). Nothing is scheduled until Rajat rep
 2. **Write** `content/<TOMORROW>/content.json` (tomorrow's date in IST), following the exact schema of `content/2026-12-17/content.json`, with the content rules below.
 3. **Render:** `python scripts/render.py brand/config.json content/<TOMORROW>/content.json content/<TOMORROW>`. Look at post.jpg, story.jpg and two carousel slides to check nothing overflows; shorten text and re-render if it does.
 4. **Log** the 4 topics in `topics_log.md`, then commit and push to `main`. Note the commit SHA.
-5. **Preview, don't schedule yet:** post the previews and captions to Rajat in the thread and ask him to reply **ready** whenever he's free, any time until 8:30 AM IST. Nothing is sent to Supermetrics at this step.
+5. **Preview, don't schedule yet:** post the previews and captions to Rajat in the thread and ask them to reply **ready** whenever they are free, any time until 8:30 AM IST. Nothing is sent to Supermetrics at this step.
 
 ## When Rajat replies "ready" (or "approve")
 - Run `python scripts/schedule_plan.py <DATE> <SHA>` and make each printed manage_social_media call (Supermetrics). Leave out any piece whose time is less than 15 minutes away or already past, and say which.
-- Send him the approval links exactly as returned; they last about 30 minutes. If he misses them, he replies "ready" again and you make fresh calls for whatever is still unapproved (check with `status` on each approval_ref first, so nothing is scheduled twice).
-- If he asks for changes first, edit `content.json`, re-render, push, and show the new previews.
+- Send them the approval links exactly as returned; they last about 30 minutes. If they miss them, they reply "ready" again and you make fresh calls for whatever is still unapproved (check with `status` on each approval_ref first, so nothing is scheduled twice).
+- If they ask for changes first, edit `content.json`, re-render, push, and show the new previews.
 
 ## Content rules
 - Audience: Indian working professionals, job seekers and freshers. Plain, friendly, confident English. Explain any jargon in one line.
