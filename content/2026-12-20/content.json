@@ -10,7 +10,9 @@
       "Ask directly what the next level needs from you"
     ],
     "caption": "Working late every day doesn't automatically mean a promotion. 📈\n\nPromotions usually go to people who already show next-level work and whose impact is visible. Ask your manager this week: \"What would you need to see from me to be ready for the next level?\"\n\n🎥 Promotion strategy on our YouTube channel: youtube.com/@fluentin15 (link in bio)\n👍 Daily HR tips on our Facebook page: The HR Insider (link in bio)\n\nSave this and have that conversation this week.",
-    "hashtags": "#HRInsider #Promotion #CareerGrowth #CareerTips #HRTips #CorporateLife #Leadership #WorkplaceIndia #Appraisal"
+    "hashtags": "#HRInsider #Promotion #CareerGrowth #CareerTips #HRTips #CorporateLife #Leadership #WorkplaceIndia #Appraisal",
+    "icon": "chart-increasing",
+    "sub": "Promotions go to people already doing the next role."
   },
   "carousel": {
     "pillar": "Interviews",
@@ -18,27 +20,33 @@
     "slides": [
       {
         "h": "What does success look like?",
-        "b": "Ask what a great first 90 days would look like. It shows you're already thinking about results."
+        "b": "Ask what a great first 90 days looks like.",
+        "icon": "trophy"
       },
       {
         "h": "Why is this role open?",
-        "b": "New role or replacement? The answer tells you a lot about the team and expectations."
+        "b": "New role or replacement? It reveals expectations.",
+        "icon": "magnifying-glass-tilted-left"
       },
       {
         "h": "How is the team structured?",
-        "b": "Who will you work with daily, and who do you report to? Avoid surprises after joining."
+        "b": "Know who you'll work with and report to.",
+        "icon": "busts-in-silhouette"
       },
       {
         "h": "What are the biggest challenges?",
-        "b": "Shows maturity, and helps you decide whether this is a problem you want to solve."
+        "b": "Shows maturity, and tells you what you'd solve.",
+        "icon": "compass"
       },
       {
         "h": "What are the next steps?",
-        "b": "Always ask about timelines. It keeps you informed and shows genuine interest."
+        "b": "Ask about timelines. It shows real interest.",
+        "icon": "alarm-clock"
       }
     ],
     "caption": "\"Do you have any questions for us?\" Never say no. 🙋\n\nSwipe for 5 smart questions that leave a strong final impression.\n\n🎥 Mock interviews on YouTube: youtube.com/@fluentin15 (link in bio)\n👍 Join the conversation on our Facebook page: The HR Insider (link in bio)\n\nSave this for your next interview.",
-    "hashtags": "#HRInsider #InterviewTips #InterviewQuestions #JobInterview #CareerAdvice #HRTips #JobSearchIndia #Freshers #Hiring"
+    "hashtags": "#HRInsider #InterviewTips #InterviewQuestions #JobInterview #CareerAdvice #HRTips #JobSearchIndia #Freshers #Hiring",
+    "icon": "person-raising-hand"
   },
   "story": {
     "kicker": "Quick question",
@@ -47,7 +55,8 @@
       "Yes, and it worked",
       "Not yet"
     ],
-    "cta": "Watch how to ask for one on YouTube"
+    "cta": "Watch how to ask for one on YouTube",
+    "icon": "trophy"
   },
   "reel": {
     "pillar": "CTC & Payslips",
@@ -56,22 +65,26 @@
       {
         "n": "1",
         "h": "Sharing a number first",
-        "b": "Let the company share its budget range first when you can. Then anchor on market data."
+        "b": "Let them share the budget range first.",
+        "icon": "shushing-face"
       },
       {
         "n": "2",
         "h": "Only negotiating fixed pay",
-        "b": "Joining bonus, notice buyout and start date are often easier to move."
+        "b": "Joining bonus and start date move more easily.",
+        "icon": "wrapped-gift"
       },
       {
         "n": "3",
         "h": "Saying yes on the call",
-        "b": "Ask for the offer in writing, then reply within a day. Calm beats rushed."
+        "b": "Get it in writing, reply within a day.",
+        "icon": "stop-sign"
       }
     ],
     "outro": "Follow for daily HR insider tips",
     "caption": "Negotiation isn't about being aggressive. It's about avoiding these 3 mistakes. 💼\n\nWhich one have you made before? Tell us in the comments 👇\n\n🎥 Full negotiation guide on YouTube: youtube.com/@fluentin15 (link in bio)\n👍 More tips on our Facebook page: The HR Insider (link in bio)\n\nSave this before your next offer call.",
-    "hashtags": "#HRInsider #SalaryNegotiation #JobOffer #CTC #CareerTips #HRTips #JobSearchIndia #Reels #CorporateLife"
+    "hashtags": "#HRInsider #SalaryNegotiation #JobOffer #CTC #CareerTips #HRTips #JobSearchIndia #Reels #CorporateLife",
+    "icon": "handshake"
   },
   "times": {
     "reel": "10:00"

@@ -10,7 +10,9 @@
       "Keep it to one calm, honest sentence"
     ],
     "caption": "\"Why are you leaving your current job?\" is a test, not small talk. 🎯\n\nEven if your last manager was difficult, keep it positive: talk about the growth, role or learning you want next. One honest, calm sentence is enough.\n\n🎥 Practice answers on our YouTube channel: youtube.com/@fluentin15 (link in bio)\n👍 Daily HR tips on our Facebook page: The HR Insider (link in bio)\n\nSave this before your next interview.",
-    "hashtags": "#HRInsider #InterviewTips #JobInterview #CareerAdvice #HRTips #JobSearchIndia #JobSwitch #Freshers #CorporateLife"
+    "hashtags": "#HRInsider #InterviewTips #JobInterview #CareerAdvice #HRTips #JobSearchIndia #JobSwitch #Freshers #CorporateLife",
+    "icon": "speech-balloon",
+    "sub": "Talk about where you're going, not what you're escaping."
   },
   "carousel": {
     "pillar": "CTC & Payslips",
@@ -18,27 +20,33 @@
     "slides": [
       {
         "h": "Basic pay",
-        "b": "The core of your salary. Many other parts, like PF, are usually calculated on it."
+        "b": "The core of your salary. PF is usually based on it.",
+        "icon": "bank"
       },
       {
         "h": "HRA and allowances",
-        "b": "House rent and other allowances. Some can reduce your tax if you submit proofs on time."
+        "b": "Some allowances cut your tax if you submit proofs.",
+        "icon": "office-building"
       },
       {
         "h": "PF deduction",
-        "b": "Your provident fund contribution. Your employer adds its share too, and it's your savings."
+        "b": "Your savings. Your employer adds its share too.",
+        "icon": "money-bag"
       },
       {
         "h": "Professional tax and TDS",
-        "b": "State professional tax and income tax deducted at source. Check TDS against your tax declaration."
+        "b": "Tax deducted at source. Match it to your declaration.",
+        "icon": "ledger"
       },
       {
         "h": "Net pay",
-        "b": "What reaches your bank account. If it looks wrong, ask payroll early, not at year end."
+        "b": "What hits your bank. Query errors early.",
+        "icon": "dollar-banknote"
       }
     ],
     "caption": "Most people only look at one number on their payslip. 💰\n\nSwipe to understand every line, and catch payroll mistakes before they cost you.\n\n🎥 Payslip explained line by line on YouTube: youtube.com/@fluentin15 (link in bio)\n👍 Join the conversation on our Facebook page: The HR Insider (link in bio)\n\nSave this and check your next payslip.",
-    "hashtags": "#HRInsider #Payslip #Salary #CTC #PF #TDS #HRTips #PersonalFinance #JobSearchIndia #CorporateLife"
+    "hashtags": "#HRInsider #Payslip #Salary #CTC #PF #TDS #HRTips #PersonalFinance #JobSearchIndia #CorporateLife",
+    "icon": "receipt"
   },
   "story": {
     "kicker": "Quick question",
@@ -47,7 +55,8 @@
       "Every single month",
       "Only when it looks low"
     ],
-    "cta": "Watch the payslip guide on YouTube"
+    "cta": "Watch the payslip guide on YouTube",
+    "icon": "receipt"
   },
   "reel": {
     "pillar": "Leaves",
@@ -56,21 +65,25 @@
       {
         "n": "1",
         "h": "Leave can lapse",
-        "b": "Many companies cap how much leave carries forward. Check your policy before December ends."
+        "b": "Unused leave above the carry-forward cap can disappear.",
+        "icon": "hourglass-not-done"
       },
       {
         "n": "2",
         "h": "Encashment isn't automatic",
-        "b": "Some leave can be paid out, some can't. Your policy decides, not your manager."
+        "b": "Your policy decides what gets paid out.",
+        "icon": "money-bag"
       },
       {
         "n": "3",
         "h": "Apply in writing",
-        "b": "A chat message isn't a leave record. Use the HR system so it's on file."
+        "b": "Use the HR system so it's on record.",
+        "icon": "writing-hand"
       }
     ],
     "outro": "Follow for daily HR insider tips",
     "caption": "Year end is when unused leave quietly disappears. 🗓️\n\nHave you checked your leave balance this month? Tell us in the comments 👇\n\n🎥 Leave policies explained on YouTube: youtube.com/@fluentin15 (link in bio)\n👍 More tips on our Facebook page: The HR Insider (link in bio)\n\nSave this and check your leave policy today.",
-    "hashtags": "#HRInsider #LeavePolicy #LeaveEncashment #WorkplacePolicies #HRTips #EmployeeRights #CorporateLife #Reels #WorkLifeBalance"
+    "hashtags": "#HRInsider #LeavePolicy #LeaveEncashment #WorkplacePolicies #HRTips #EmployeeRights #CorporateLife #Reels #WorkLifeBalance",
+    "icon": "spiral-calendar"
   }
 }

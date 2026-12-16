@@ -10,7 +10,9 @@
       "Save a copy of the version you joined under"
     ],
     "caption": "Most workplace confusion comes from one thing: nobody read the policy. 📘\n\nYour leave rules, notice period, reimbursements and code of conduct are usually written in the HR policy or employee handbook. Read it once now, not in the middle of a problem.\n\n🎥 Workplace policies explained on YouTube: youtube.com/@fluentin15 (link in bio)\n👍 Daily HR tips on our Facebook page: The HR Insider (link in bio)\n\nSave this and open your handbook this weekend.",
-    "hashtags": "#HRInsider #HRPolicy #WorkplacePolicies #EmployeeHandbook #EmployeeRights #HRTips #CorporateLife #WorkplaceIndia #Freshers"
+    "hashtags": "#HRInsider #HRPolicy #WorkplacePolicies #EmployeeHandbook #EmployeeRights #HRTips #CorporateLife #WorkplaceIndia #Freshers",
+    "icon": "books",
+    "sub": "Your leave, notice and travel rules are already written down."
   },
   "carousel": {
     "pillar": "Appraisals",
@@ -18,27 +20,33 @@
     "slides": [
       {
         "h": "Collect your wins",
-        "b": "List projects, results and numbers from the whole year, not just the last two months."
+        "b": "List the year's results, with numbers.",
+        "icon": "trophy"
       },
       {
         "h": "Match them to goals",
-        "b": "Link each win to the goals you were given. That's the language reviews use."
+        "b": "Link every win to the goals you were given.",
+        "icon": "bullseye"
       },
       {
         "h": "Ask for feedback early",
-        "b": "Check in with your manager a few weeks before reviews so nothing is a surprise."
+        "b": "Check in weeks before, so nothing surprises you.",
+        "icon": "speech-balloon"
       },
       {
         "h": "Own one miss",
-        "b": "Name one thing that didn't go well and what you learned. It builds credibility."
+        "b": "Name one miss and what you learned.",
+        "icon": "light-bulb"
       },
       {
         "h": "State what you want",
-        "b": "Be clear about growth, role or pay expectations, backed by the impact you showed."
+        "b": "Be clear about growth, role or pay.",
+        "icon": "rocket"
       }
     ],
     "caption": "A good appraisal starts weeks before the meeting. 📝\n\nSwipe through these 5 steps and walk in prepared.\n\n🎥 Appraisal masterclass on YouTube: youtube.com/@fluentin15 (link in bio)\n👍 Join the conversation on our Facebook page: The HR Insider (link in bio)\n\nSave this for review season.",
-    "hashtags": "#HRInsider #Appraisal #PerformanceReview #SalaryHike #CareerGrowth #HRTips #CorporateLife #WorkplaceIndia #Promotion"
+    "hashtags": "#HRInsider #Appraisal #PerformanceReview #SalaryHike #CareerGrowth #HRTips #CorporateLife #WorkplaceIndia #Promotion",
+    "icon": "memo"
   },
   "story": {
     "kicker": "Quick question",
@@ -47,7 +55,8 @@
       "Yes, cover to cover",
       "Honestly, no"
     ],
-    "cta": "Watch our HR policy guide on YouTube"
+    "cta": "Watch our HR policy guide on YouTube",
+    "icon": "books"
   },
   "reel": {
     "pillar": "Interviews",
@@ -56,21 +65,25 @@
       {
         "n": "1",
         "h": "Present",
-        "b": "Your current role and one result you're proud of. Keep it to two lines."
+        "b": "Current role plus one result you're proud of.",
+        "icon": "briefcase"
       },
       {
         "n": "2",
         "h": "Past",
-        "b": "One or two experiences that led you here. Skip your full life story."
+        "b": "One or two experiences that led you here.",
+        "icon": "books"
       },
       {
         "n": "3",
         "h": "Future",
-        "b": "Why this role is the right next step, and what you'll bring to it."
+        "b": "Why this role is your right next step.",
+        "icon": "rocket"
       }
     ],
     "outro": "Follow for daily HR insider tips",
     "caption": "The most common interview question deserves a planned answer. ⏱️\n\nPresent, past, future. Try it out loud today and tell us how it went 👇\n\n🎥 Full interview prep on YouTube: youtube.com/@fluentin15 (link in bio)\n👍 More tips on our Facebook page: The HR Insider (link in bio)\n\nSave this and practice before your next interview.",
-    "hashtags": "#HRInsider #TellMeAboutYourself #InterviewTips #JobInterview #CareerAdvice #HRTips #JobSearchIndia #Reels #Freshers"
+    "hashtags": "#HRInsider #TellMeAboutYourself #InterviewTips #JobInterview #CareerAdvice #HRTips #JobSearchIndia #Reels #Freshers",
+    "icon": "waving-hand"
   }
 }

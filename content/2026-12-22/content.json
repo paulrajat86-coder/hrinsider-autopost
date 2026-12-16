@@ -10,7 +10,9 @@
       "Then plan your notice period around the start date"
     ],
     "caption": "Resigning before you have a written offer is one of the riskiest career moves. ⚠️\n\nWait for the signed offer letter, check the details, and only then hand in your resignation.\n\n🎥 Job switch checklist on YouTube: youtube.com/@fluentin15 (link in bio)\n👍 Daily HR tips on our Facebook page: The HR Insider (link in bio)\n\nSave this and share it with someone switching jobs.",
-    "hashtags": "#HRInsider #OfferLetter #Resignation #JobSwitch #NoticePeriod #CareerAdvice #HRTips #JobSearchIndia #CorporateLife"
+    "hashtags": "#HRInsider #OfferLetter #Resignation #JobSwitch #NoticePeriod #CareerAdvice #HRTips #JobSearchIndia #CorporateLife",
+    "icon": "page-facing-up",
+    "sub": "Never resign on a verbal offer or a phone call."
   },
   "carousel": {
     "pillar": "Workplace Etiquette",
@@ -18,27 +20,33 @@
     "slides": [
       {
         "h": "Update before you're asked",
-        "b": "A two-line status update saves your manager from chasing you. That's trust."
+        "b": "A two-line update saves your manager chasing you.",
+        "icon": "mobile-phone"
       },
       {
         "h": "Flag risks early",
-        "b": "Bad news shared early is a plan. Bad news shared late is a problem."
+        "b": "Bad news early is a plan. Late, a problem.",
+        "icon": "warning"
       },
       {
         "h": "Meet your own deadlines",
-        "b": "If a date will slip, say so before it slips, with a new date."
+        "b": "If a date will slip, say so before it slips.",
+        "icon": "spiral-calendar"
       },
       {
         "h": "Come with options",
-        "b": "Bring two possible solutions with every problem. Let your manager choose."
+        "b": "Bring two solutions with every problem.",
+        "icon": "light-bulb"
       },
       {
         "h": "Close the loop",
-        "b": "Confirm when something is done. Unclosed loops create silent doubt."
+        "b": "Confirm when it's done. Open loops create doubt.",
+        "icon": "check-mark-button"
       }
     ],
     "caption": "Trust at work isn't built in big moments. It's built in small, repeated habits. 🤝\n\nSwipe for 5 habits managers notice.\n\n🎥 Career growth tips on YouTube: youtube.com/@fluentin15 (link in bio)\n👍 Join the conversation on our Facebook page: The HR Insider (link in bio)\n\nSave this and pick one habit for this week.",
-    "hashtags": "#HRInsider #CareerGrowth #WorkplaceEtiquette #Manager #ProfessionalSkills #HRTips #CorporateLife #Leadership #Freshers"
+    "hashtags": "#HRInsider #CareerGrowth #WorkplaceEtiquette #Manager #ProfessionalSkills #HRTips #CorporateLife #Leadership #Freshers",
+    "icon": "handshake"
   },
   "story": {
     "kicker": "Quick question",
@@ -47,7 +55,8 @@
       "Yes, risky but worked",
       "Never"
     ],
-    "cta": "Watch our job switch guide on YouTube"
+    "cta": "Watch our job switch guide on YouTube",
+    "icon": "page-facing-up"
   },
   "reel": {
     "pillar": "Appraisals",
@@ -56,22 +65,26 @@
       {
         "n": "1",
         "h": "“I worked really hard”",
-        "b": "Effort isn't impact. Talk about results and what changed because of your work."
+        "b": "Effort isn't impact. Talk results.",
+        "icon": "flexed-biceps"
       },
       {
         "n": "2",
         "h": "“That wasn't my fault”",
-        "b": "Blame sounds defensive. Share what happened and what you'd do differently."
+        "b": "Share what happened and what you'd change.",
+        "icon": "face-with-monocle"
       },
       {
         "n": "3",
         "h": "“My friend got more”",
-        "b": "Comparisons backfire. Use market data and your impact to discuss pay."
+        "b": "Use market data, not a friend's salary.",
+        "icon": "balance-scale"
       }
     ],
     "outro": "Follow for daily HR insider tips",
     "caption": "Your appraisal can go wrong in one sentence. Avoid these 3. 🚫\n\nWhat's the worst thing you've heard in a review? Tell us 👇\n\n🎥 Appraisal tips on YouTube: youtube.com/@fluentin15 (link in bio)\n👍 More tips on our Facebook page: The HR Insider (link in bio)\n\nSave this before your next review.",
-    "hashtags": "#HRInsider #Appraisal #PerformanceReview #CareerTips #HRTips #CorporateLife #SalaryHike #Reels #WorkplaceIndia"
+    "hashtags": "#HRInsider #Appraisal #PerformanceReview #CareerTips #HRTips #CorporateLife #SalaryHike #Reels #WorkplaceIndia",
+    "icon": "cross-mark"
   },
   "times": {
     "reel": "10:00"

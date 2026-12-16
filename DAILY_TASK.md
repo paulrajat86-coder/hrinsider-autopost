@@ -4,7 +4,7 @@ Runs every evening (scheduled Claude task). Nothing is scheduled until Rajat rep
 
 0. **Already done?** If `content/<TOMORROW>/manifest.json` exists, that day is already made and scheduled: don't schedule it again. Just report that and stop.
 1. **Setup:** `pip install -q playwright numpy` (Chrome and ffmpeg are already on the machine). Copy `fonts/*.ttf` to `~/.fonts/` and run `fc-cache -f`.
-2. **Write** `content/<TOMORROW>/content.json` (tomorrow's date in IST), following the exact schema of `content/2026-12-17/content.json`, with the content rules below.
+2. **Write** `content/<TOMORROW>/content.json` (tomorrow's date in IST), following the exact schema of `content/2026-12-18/content.json`, with the content rules below.
 3. **Render:** `python scripts/render.py brand/config.json content/<TOMORROW>/content.json content/<TOMORROW>`. Look at post.jpg, story.jpg and two carousel slides to check nothing overflows; shorten text and re-render if it does.
 4. **Log** the 4 topics in `topics_log.md`, then commit and push to `main`. Note the commit SHA.
 5. **Preview, don't schedule yet:** post the previews and captions to Rajat in the thread and ask them to reply **ready** whenever they are free, any time until 8:30 AM IST. Nothing is sent to Supermetrics at this step.
@@ -16,8 +16,9 @@ Runs every evening (scheduled Claude task). Nothing is scheduled until Rajat rep
 
 ## Content rules
 - Audience: Indian working professionals, job seekers and freshers. Plain, friendly, confident English. Explain any jargon in one line.
+- **Visual first (Rajat's standing preference):** every piece carries a large illustration and little text. Pick a fitting Fluent Emoji name (https://github.com/microsoft/fluentui-emoji, kebab-case, e.g. `briefcase`, `money-bag`, `handshake`) for `post.icon`, `carousel.icon`, every carousel slide `icon`, `story.icon`, `reel.icon` and every reel scene `icon`. The post has a one-line `sub` (≤ 12 words) instead of bullet points; the detail goes in the caption.
 - Rotate pillars so the post, carousel and reel use different ones: Interviews, CTC & Payslips, Appraisals, Workplace Policies, Resignation & Notice, Leaves, Workplace Etiquette, Career Growth.
 - Never repeat a topic in `topics_log.md`.
 - Facts must be generally true and safe. No specific legal or tax figures unless certain and current; say "check your company policy" where rules differ. Never name real companies or people.
-- Text must fit the templates: post title ≤ 6 words and 3 points ≤ 12 words each; carousel title ≤ 10 words and exactly 5 slides (heading ≤ 5 words, body ≤ 22 words); story question ≤ 8 words with 2 short options; reel hook ≤ 8 words and exactly 3 scenes (heading ≤ 6 words, body ≤ 18 words). Wrap the key word of each title in <em></em>.
+- Text must fit the templates: post title ≤ 7 words and sub ≤ 12 words; carousel title ≤ 9 words and exactly 5 slides (heading ≤ 5 words, body ≤ 10 words); story question ≤ 7 words with 2 short options; reel hook ≤ 8 words and exactly 3 scenes (heading ≤ 5 words, body ≤ 9 words). Wrap the key word of each title in <em></em>.
 - Every caption ends with the YouTube line (youtube.com/@fluentin15, link in bio) and the Facebook line (The HR Insider, link in bio), then a save/share/comment prompt. 8 to 10 hashtags, starting with #HRInsider.
