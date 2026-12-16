@@ -10,7 +10,9 @@ date, sha = sys.argv[1], sys.argv[2]
 m = json.loads((Path(__file__).resolve().parent.parent / "content" / date / "manifest.json").read_text())
 cfg = json.loads((Path(__file__).resolve().parent.parent / "brand" / "config.json").read_text())
 url = lambda f: f"https://cdn.jsdelivr.net/gh/paulrajat86-coder/hrinsider-autopost@{sha}/content/{date}/{f}"
-t = cfg["schedule_ist"]
+t = dict(cfg["schedule_ist"])
+# per-day time overrides, e.g. {"times": {"reel": "22:00"}} in content.json
+t.update(json.loads((Path(__file__).resolve().parent.parent / "content" / date / "content.json").read_text()).get("times", {}))
 common = {"action": "publish", "ds_id": "IGI", "account_id": cfg["supermetrics_ig_account_id"], "timezone": "Asia/Kolkata"}
 calls = [
     {**common, "posts": [
