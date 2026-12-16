@@ -1,4 +1,4 @@
-# Daily task: make and schedule tomorrow's HR Insider posts
+# Daily task: make and schedule tomorrow's HR Insider posts (Instagram + Facebook Page)
 
 Runs every evening (scheduled Claude task). Nothing is scheduled until Rajat replies "ready", and then each post still needs their approval in Supermetrics.
 
@@ -10,8 +10,8 @@ Runs every evening (scheduled Claude task). Nothing is scheduled until Rajat rep
 5. **Preview, don't schedule yet:** post the previews and captions to Rajat in the thread and ask them to reply **ready** whenever they are free, any time until 8:30 AM IST. Nothing is sent to Supermetrics at this step.
 
 ## When Rajat replies "ready" (or "approve")
-- Run `python scripts/schedule_plan.py <DATE> <SHA>` and make each printed manage_social_media call (Supermetrics). Leave out any piece whose time is less than 15 minutes away or already past, and say which.
-- Send them the approval links exactly as returned; they last about 30 minutes. If they miss them, they reply "ready" again and you make fresh calls for whatever is still unapproved (check with `status` on each approval_ref first, so nothing is scheduled twice).
+- Run `python scripts/schedule_plan.py <DATE> <SHA>` and make each printed manage_social_media call (Supermetrics): three for Instagram (ds_id IGI) and three for the Facebook Page "The HR Insider" (ds_id FB), same media and times, with Facebook captions pointing to Instagram. Leave out any piece whose time is less than 15 minutes away or already past, and say which.
+- Send them all six approval links exactly as returned, grouped as Instagram and Facebook; they last about 30 minutes. If they miss them, they reply "ready" again and you make fresh calls for whatever is still unapproved (check with `status` on each approval_ref first, so nothing is scheduled twice).
 - If they ask for changes first, edit `content.json`, re-render, push, and show the new previews.
 
 ## Content rules

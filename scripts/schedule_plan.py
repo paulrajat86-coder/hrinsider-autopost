@@ -21,4 +21,20 @@ calls = [
     {**common, "content_type": "VIDEO", "publish_at": f"{date}T{t['reel']}", "media_url": url(m["reel"]["video"]),
      "caption": m["reel"]["caption"], "platform_options": {"share_to_feed": True}},
 ]
+
+# Facebook Page: same media and times; captions point to Instagram instead of Facebook, and links are clickable there.
+def fb(c):
+    return (c.replace("youtube.com/@fluentin15 (link in bio)", "https://www.youtube.com/@fluentin15")
+             .replace("Join the conversation on our Facebook page: The HR Insider (link in bio)", "Follow us on Instagram: @hrinsider.official")
+             .replace("Daily HR tips on our Facebook page: The HR Insider (link in bio)", "Daily HR tips on Instagram: @hrinsider.official")
+             .replace("More tips on our Facebook page: The HR Insider (link in bio)", "More tips on Instagram: @hrinsider.official")
+             .replace("Facebook page: The HR Insider (link in bio)", "Instagram: @hrinsider.official"))
+
+fbc = {**common, "ds_id": "FB", "account_id": cfg["supermetrics_fb_page_id"]}
+calls += [
+    {**fbc, "posts": [{**p, "caption": fb(p["caption"])} for p in calls[0]["posts"]]},
+    {**fbc, "content_type": "STORY", "publish_at": calls[1]["publish_at"], "media_url": calls[1]["media_url"]},
+    {**fbc, "content_type": "VIDEO", "publish_at": calls[2]["publish_at"], "media_url": calls[2]["media_url"],
+     "caption": fb(calls[2]["caption"]), "platform_options": {"video_type": "REEL"}},
+]
 print(json.dumps(calls, ensure_ascii=False, indent=2))
