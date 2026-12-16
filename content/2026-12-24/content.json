@@ -56,7 +56,8 @@
       "We don't have one"
     ],
     "cta": "Watch our workplace etiquette videos on YouTube",
-    "icon": "party-popper"
+    "icon": "party-popper",
+    "anim": "party-popper"
   },
   "reel": {
     "pillar": "Career Growth",
@@ -66,25 +67,29 @@
         "n": "1",
         "h": "Update your CV",
         "b": "Add this year's results while you remember them.",
-        "icon": "memo"
+        "icon": "memo",
+        "anim": "writing-hand"
       },
       {
         "n": "2",
         "h": "Check your market value",
         "b": "Compare your pay with current openings.",
-        "icon": "money-bag"
+        "icon": "money-bag",
+        "anim": "money-mouth-face"
       },
       {
         "n": "3",
         "h": "Set one big goal",
         "b": "Pick one goal and tell someone.",
-        "icon": "bullseye"
+        "icon": "bullseye",
+        "anim": "bullseye"
       }
     ],
     "outro": "Follow for daily HR insider tips",
     "caption": "Most career changes happen in Q1. Get ready now. 📅\n\nWhat's your one career goal for next year? Tell us in the comments 👇\n\n🎥 Career planning on YouTube: youtube.com/@fluentin15 (link in bio)\n👍 More tips on our Facebook page: The HR Insider (link in bio)\n\nSave this and do step 1 this week.",
     "hashtags": "#HRInsider #CareerGoals #CareerGrowth #NewYear #JobSwitch #HRTips #CorporateLife #Reels #JobSearchIndia",
-    "icon": "compass"
+    "icon": "compass",
+    "anim": "rocket"
   },
   "times": {
     "reel": "10:00"

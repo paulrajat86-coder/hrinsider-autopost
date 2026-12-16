@@ -19,7 +19,7 @@ calls = [
         {"content_type": "IMAGE", "publish_at": f"{date}T{t['post']}", "media_url": url(m["post"]["image"]), "caption": m["post"]["caption"]},
         {"content_type": "CAROUSEL", "publish_at": f"{date}T{t['carousel']}", "media_urls": [url(f) for f in m["carousel"]["images"]], "caption": m["carousel"]["caption"]},
     ]},
-    {**common, "content_type": "STORY", "publish_at": f"{date}T{t['story']}", "media_url": url(m["story"]["image"])},
+    {**common, "content_type": "STORY", "publish_at": f"{date}T{t['story']}", "media_url": url(m["story"].get("video") or m["story"]["image"])},
     {**common, "content_type": "VIDEO", "publish_at": f"{date}T{t['reel']}", "media_url": url(m["reel"]["video"]),
      "caption": m["reel"]["caption"], "platform_options": {"share_to_feed": True}},
 ]

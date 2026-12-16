@@ -56,7 +56,8 @@
       "Not yet"
     ],
     "cta": "Watch how to ask for one on YouTube",
-    "icon": "trophy"
+    "icon": "trophy",
+    "anim": "trophy"
   },
   "reel": {
     "pillar": "CTC & Payslips",
@@ -66,25 +67,29 @@
         "n": "1",
         "h": "Sharing a number first",
         "b": "Let them share the budget range first.",
-        "icon": "shushing-face"
+        "icon": "shushing-face",
+        "anim": "shush"
       },
       {
         "n": "2",
         "h": "Only negotiating fixed pay",
         "b": "Joining bonus and start date move more easily.",
-        "icon": "wrapped-gift"
+        "icon": "wrapped-gift",
+        "anim": "wrapped-present"
       },
       {
         "n": "3",
         "h": "Saying yes on the call",
         "b": "Get it in writing, reply within a day.",
-        "icon": "stop-sign"
+        "icon": "stop-sign",
+        "anim": "stop-sign"
       }
     ],
     "outro": "Follow for daily HR insider tips",
     "caption": "Negotiation isn't about being aggressive. It's about avoiding these 3 mistakes. 💼\n\nWhich one have you made before? Tell us in the comments 👇\n\n🎥 Full negotiation guide on YouTube: youtube.com/@fluentin15 (link in bio)\n👍 More tips on our Facebook page: The HR Insider (link in bio)\n\nSave this before your next offer call.",
     "hashtags": "#HRInsider #SalaryNegotiation #JobOffer #CTC #CareerTips #HRTips #JobSearchIndia #Reels #CorporateLife",
-    "icon": "handshake"
+    "icon": "handshake",
+    "anim": "money-mouth-face"
   },
   "times": {
     "reel": "10:00"

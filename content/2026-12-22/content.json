@@ -56,7 +56,8 @@
       "Never"
     ],
     "cta": "Watch our job switch guide on YouTube",
-    "icon": "page-facing-up"
+    "icon": "page-facing-up",
+    "anim": "face-screaming-in-fear"
   },
   "reel": {
     "pillar": "Appraisals",
@@ -66,25 +67,29 @@
         "n": "1",
         "h": "“I worked really hard”",
         "b": "Effort isn't impact. Talk results.",
-        "icon": "flexed-biceps"
+        "icon": "flexed-biceps",
+        "anim": "flexed-biceps"
       },
       {
         "n": "2",
         "h": "“That wasn't my fault”",
         "b": "Share what happened and what you'd change.",
-        "icon": "face-with-monocle"
+        "icon": "face-with-monocle",
+        "anim": "face-with-rolling-eyes"
       },
       {
         "n": "3",
         "h": "“My friend got more”",
         "b": "Use market data, not a friend's salary.",
-        "icon": "balance-scale"
+        "icon": "balance-scale",
+        "anim": "pouting-face"
       }
     ],
     "outro": "Follow for daily HR insider tips",
     "caption": "Your appraisal can go wrong in one sentence. Avoid these 3. 🚫\n\nWhat's the worst thing you've heard in a review? Tell us 👇\n\n🎥 Appraisal tips on YouTube: youtube.com/@fluentin15 (link in bio)\n👍 More tips on our Facebook page: The HR Insider (link in bio)\n\nSave this before your next review.",
     "hashtags": "#HRInsider #Appraisal #PerformanceReview #CareerTips #HRTips #CorporateLife #SalaryHike #Reels #WorkplaceIndia",
-    "icon": "cross-mark"
+    "icon": "cross-mark",
+    "anim": "cross-mark"
   },
   "times": {
     "reel": "10:00"

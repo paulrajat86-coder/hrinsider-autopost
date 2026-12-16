@@ -56,7 +56,8 @@
       "Almost none"
     ],
     "cta": "Watch our leave policy video on YouTube",
-    "icon": "spiral-calendar"
+    "icon": "spiral-calendar",
+    "anim": "hourglass"
   },
   "reel": {
     "pillar": "Workplace Policies",
@@ -66,24 +67,28 @@
         "n": "1",
         "h": "Your attendance records",
         "b": "Logins, leave history and approvals are on record.",
-        "icon": "alarm-clock"
+        "icon": "alarm-clock",
+        "anim": "alarm-clock"
       },
       {
         "n": "2",
         "h": "Your employment history",
         "b": "Background checks verify past jobs and dates.",
-        "icon": "magnifying-glass-tilted-left"
+        "icon": "magnifying-glass-tilted-left",
+        "anim": "face-with-monocle"
       },
       {
         "n": "3",
         "h": "What you sign",
         "b": "Every policy you accept is saved. Read first.",
-        "icon": "writing-hand"
+        "icon": "writing-hand",
+        "anim": "writing-hand"
       }
     ],
     "outro": "Follow for daily HR insider tips",
     "caption": "HR systems record more than most employees think. 👀\n\nDid any of these surprise you? Tell us in the comments 👇\n\n🎥 More HR insider truths on YouTube: youtube.com/@fluentin15 (link in bio)\n👍 More tips on our Facebook page: The HR Insider (link in bio)\n\nSave this and share it with a colleague.",
     "hashtags": "#HRInsider #HRSecrets #WorkplacePolicies #BackgroundVerification #EmployeeRights #HRTips #CorporateLife #Reels #WorkplaceIndia",
-    "icon": "eyes"
+    "icon": "eyes",
+    "anim": "eyes"
   }
 }

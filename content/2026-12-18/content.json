@@ -56,7 +56,8 @@
       "No, once I decide I leave"
     ],
     "cta": "Watch our counter-offer video on YouTube",
-    "icon": "handshake"
+    "icon": "handshake",
+    "anim": "handshake"
   },
   "reel": {
     "pillar": "Workplace Etiquette",
@@ -66,25 +67,29 @@
         "n": "1",
         "h": "“Here's what I recommend”",
         "b": "Offer a next step your manager can approve.",
-        "icon": "light-bulb"
+        "icon": "light-bulb",
+        "anim": "thinking-face"
       },
       {
         "n": "2",
         "h": "“By Friday, I'll…”",
         "b": "A date with every commitment builds trust fast.",
-        "icon": "spiral-calendar"
+        "icon": "spiral-calendar",
+        "anim": "alarm-clock"
       },
       {
         "n": "3",
         "h": "“Summary in one line”",
         "b": "Lead with the key point. Leaders read line one.",
-        "icon": "pushpin"
+        "icon": "pushpin",
+        "anim": "bullseye"
       }
     ],
     "outro": "Follow for daily HR insider tips",
     "caption": "Small changes in how you write emails can change how seniors see you. ✉️\n\nWhich of these do you already use? Tell us in the comments 👇\n\n🎥 More workplace tips on YouTube: youtube.com/@fluentin15 (link in bio)\n👍 More tips on our Facebook page: The HR Insider (link in bio)\n\nSave this and try one line tomorrow.",
     "hashtags": "#HRInsider #EmailTips #WorkplaceEtiquette #CareerGrowth #CorporateLife #ProfessionalSkills #HRTips #Reels #Freshers",
-    "icon": "e-mail"
+    "icon": "e-mail",
+    "anim": "light-bulb"
   },
   "times": {
     "reel": "10:00"

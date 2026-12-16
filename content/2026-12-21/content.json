@@ -56,7 +56,8 @@
       "Honestly, no"
     ],
     "cta": "Watch our HR policy guide on YouTube",
-    "icon": "books"
+    "icon": "books",
+    "anim": "nerd-face"
   },
   "reel": {
     "pillar": "Interviews",
@@ -66,24 +67,28 @@
         "n": "1",
         "h": "Present",
         "b": "Current role plus one result you're proud of.",
-        "icon": "briefcase"
+        "icon": "briefcase",
+        "anim": "laptop"
       },
       {
         "n": "2",
         "h": "Past",
         "b": "One or two experiences that led you here.",
-        "icon": "books"
+        "icon": "books",
+        "anim": "graduation-cap"
       },
       {
         "n": "3",
         "h": "Future",
         "b": "Why this role is your right next step.",
-        "icon": "rocket"
+        "icon": "rocket",
+        "anim": "rocket"
       }
     ],
     "outro": "Follow for daily HR insider tips",
     "caption": "The most common interview question deserves a planned answer. ⏱️\n\nPresent, past, future. Try it out loud today and tell us how it went 👇\n\n🎥 Full interview prep on YouTube: youtube.com/@fluentin15 (link in bio)\n👍 More tips on our Facebook page: The HR Insider (link in bio)\n\nSave this and practice before your next interview.",
     "hashtags": "#HRInsider #TellMeAboutYourself #InterviewTips #JobInterview #CareerAdvice #HRTips #JobSearchIndia #Reels #Freshers",
-    "icon": "waving-hand"
+    "icon": "waving-hand",
+    "anim": "waving-hand"
   }
 }

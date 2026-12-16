@@ -266,7 +266,7 @@ def write_manifest(b, d, out_dir):
         "date": d["date"],
         "post": {"image": "post.jpg", "caption": tag("post")},
         "carousel": {"images": sorted(p.name for p in out_dir.glob("carousel_*.jpg")), "caption": tag("carousel")},
-        "story": {"image": "story.jpg"},
+        "story": {"video": "story.mp4", "image": "story.jpg"},
         "reel": {"video": "reel.mp4", "caption": tag("reel")},
     }
     (out_dir / "manifest.json").write_text(json.dumps(m, ensure_ascii=False, indent=2), encoding="utf-8")
@@ -275,16 +275,13 @@ def write_manifest(b, d, out_dir):
 def main():
     b = json.load(open(sys.argv[1])); d = json.load(open(sys.argv[2])); out = Path(sys.argv[3])
     out.mkdir(parents=True, exist_ok=True)
-    rs, ricons = reel_scenes(b, d["reel"])
-    shoot(feed_post(b, d["post"]) + carousel(b, d["carousel"]) + story(b, d["story"]) + rs + ricons, out)
-    frames = [out / n for *_, n in rs]
-    icon_files = {i: out / n for i, (*_, n) in enumerate(ricons)}
-    durs = [3.0] + [4.5] * len(d["reel"]["scenes"]) + [3.0]
+    shoot(feed_post(b, d["post"]) + carousel(b, d["carousel"]) + story(b, d["story"]), out)
+    import motion
     seed = int(d["date"].replace("-", "")) % 997
-    build_reel(frames, out / "reel.mp4", durs, seed, icon_files)
-    (out / "reel.music.wav").unlink(missing_ok=True)
-    for f in frames + list(icon_files.values()):
-        f.unlink()
+    html, total = motion.reel_html(b, d["reel"])
+    motion.capture(html, total, out / "reel.mp4", seed)
+    html, total = motion.story_html(b, d["story"])
+    motion.capture(html, total, out / "story.mp4", seed + 1)
     write_captions(b, d, out)
     write_manifest(b, d, out)
     print("rendered to", out)

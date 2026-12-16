@@ -56,7 +56,8 @@
       "Only when it looks low"
     ],
     "cta": "Watch the payslip guide on YouTube",
-    "icon": "receipt"
+    "icon": "receipt",
+    "anim": "face-with-monocle"
   },
   "reel": {
     "pillar": "Leaves",
@@ -66,24 +67,28 @@
         "n": "1",
         "h": "Leave can lapse",
         "b": "Unused leave above the carry-forward cap can disappear.",
-        "icon": "hourglass-not-done"
+        "icon": "hourglass-not-done",
+        "anim": "money-with-wings"
       },
       {
         "n": "2",
         "h": "Encashment isn't automatic",
         "b": "Your policy decides what gets paid out.",
-        "icon": "money-bag"
+        "icon": "money-bag",
+        "anim": "coin"
       },
       {
         "n": "3",
         "h": "Apply in writing",
         "b": "Use the HR system so it's on record.",
-        "icon": "writing-hand"
+        "icon": "writing-hand",
+        "anim": "writing-hand"
       }
     ],
     "outro": "Follow for daily HR insider tips",
     "caption": "Year end is when unused leave quietly disappears. 🗓️\n\nHave you checked your leave balance this month? Tell us in the comments 👇\n\n🎥 Leave policies explained on YouTube: youtube.com/@fluentin15 (link in bio)\n👍 More tips on our Facebook page: The HR Insider (link in bio)\n\nSave this and check your leave policy today.",
     "hashtags": "#HRInsider #LeavePolicy #LeaveEncashment #WorkplacePolicies #HRTips #EmployeeRights #CorporateLife #Reels #WorkLifeBalance",
-    "icon": "spiral-calendar"
+    "icon": "spiral-calendar",
+    "anim": "hourglass"
   }
 }
