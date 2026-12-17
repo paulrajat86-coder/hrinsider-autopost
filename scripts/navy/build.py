@@ -158,7 +158,9 @@ def build(spec, out_dir):
             el.append('<div class="otitle">' + "".join(
                 f'<div {A("blurin", s0 + .5 + .25 * i, .5)}>{e(x)}</div>' for i, x in enumerate(spec["end_title"])) + '</div>')
             el.append(f'<div class="follow" {A("pop", s0 + 1.1, .5)}>FOLLOW HR INSIDER</div>')
-            el.append(f'<div class="disc" {A("fade", s0 + 1.5, .5)}>{e(spec.get("disclaimer", ""))}</div>')
+            if spec.get("handle"):
+                el.append(f'<div class="ohandle" {A("up", s0 + 1.3, .5)}>{e(spec["handle"])}</div>')
+            el.append(f'<div class="disc{" low" if spec.get("handle") else ""}" {A("fade", s0 + 1.5, .5)}>{e(spec.get("disclaimer", ""))}</div>')
             sfx += [(s0 + .1, "thud"), (s0 + 1.1, "pop"), (s0 + 1.15, "ding")]
         exit_kind = "glitch" if sc.get("glitch", typ == "card") else "out"
         if typ == "outro": exit_kind = "none"
@@ -181,7 +183,7 @@ def build(spec, out_dir):
     css = CSS.replace("FONTS/", f"file://{FONTS}/")
     doc = f"""<!doctype html><html><head><meta charset="utf-8"><style>{css}</style></head><body>
 <div id="bg"><div id="glow"></div><div id="glow2"></div><div id="floorwrap"><div id="floor"></div></div><div id="stars">{stars}</div><div id="vign"></div></div>
-<div id="bar"><i></i></div><div id="brand"><span></span>HR INSIDER</div>
+<div id="bar"><i></i></div><div id="brand"><span></span>HR INSIDER</div>{f'<div id="handle">{e(spec["handle"])}</div>' if spec.get("handle") else ''}
 {''.join(body)}
 <div id="caps">{''.join(cap_html)}</div>
 <script>const TOTAL={total};{JS}</script></body></html>"""
