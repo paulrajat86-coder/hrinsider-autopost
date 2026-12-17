@@ -1,0 +1,112 @@
+{
+ "out_name": "Day 28 - EPF wage ceiling 25000.mp4",
+ "music_seed": 24,
+ "end_title": [
+  "PF & SALARY",
+  "MADE SIMPLE"
+ ],
+ "disclaimer": "Educational only, not financial advice.",
+ "scenes": [
+  {
+   "type": "hook",
+   "icon": "users",
+   "tag": "EPFO UPDATE",
+   "lines": [
+    [
+     "BIG",
+     "w"
+    ],
+    [
+     "PF CHANGE",
+     "y"
+    ],
+    [
+     "WHAT IT MEANS",
+     "r"
+    ]
+   ],
+   "at_beat": [
+    0,
+    0,
+    1
+   ],
+   "say": [
+    "A big change to who gets PF.",
+    "Here's what it means for you."
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "WAGE CEILING",
+   "cards": [
+    {
+     "k": "Old ceiling",
+     "v": "₹15,000",
+     "tone": "r",
+     "icon": "arrow-down"
+    },
+    {
+     "k": "New ceiling",
+     "v": "₹25,000",
+     "tone": "g",
+     "icon": "arrow-up"
+    }
+   ],
+   "say": [
+    "The cabinet raised the EPF wage ceiling",
+    "from fifteen thousand to twenty five thousand rupees a month."
+   ]
+  },
+  {
+   "type": "stat",
+   "value": 51,
+   "fmt": "{} LAKH",
+   "label": "MORE WORKERS COVERED",
+   "sub": "Cabinet decision · September 2026",
+   "say": [
+    "That brings about fifty one lakh more workers under mandatory PF and pension cover."
+   ]
+  },
+  {
+   "type": "card",
+   "tag": "WHO GAINS",
+   "lines": [
+    [
+     "EARNING",
+     "w"
+    ],
+    [
+     "₹15K–₹25K",
+     "y"
+    ],
+    [
+     "PF BECOMES MANDATORY",
+     "s"
+    ]
+   ],
+   "say": [
+    "If you earn between fifteen and twenty five thousand a month, PF becomes mandatory for you once it's implemented."
+   ]
+  },
+  {
+   "type": "list",
+   "title": "WHAT TO DO",
+   "rows": [
+    "Check PF on your next payslip",
+    "Activate your UAN",
+    "Update KYC and nominee"
+   ],
+   "say": [
+    "Check PF on your next payslip,",
+    "activate your UAN,",
+    "and update your KYC and nominee."
+   ]
+  },
+  {
+   "type": "outro",
+   "say": [
+    "Save this, and follow HR Insider. Educational only, not financial advice."
+   ]
+  }
+ ]
+}

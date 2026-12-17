@@ -1,0 +1,97 @@
+{
+ "out_name": "Day 31 - Tax dates before March 31.mp4",
+ "music_seed": 27,
+ "end_title": [
+  "SALARY & TAX",
+  "MADE SIMPLE"
+ ],
+ "disclaimer": "General information only, not tax advice.",
+ "scenes": [
+  {
+   "type": "hook",
+   "icon": "calendar",
+   "tag": "MARK YOUR CALENDAR",
+   "lines": [
+    [
+     "3 TAX DATES",
+     "w"
+    ],
+    [
+     "BEFORE",
+     "y"
+    ],
+    [
+     "MARCH 31",
+     "r"
+    ]
+   ],
+   "at_beat": [
+    0,
+    0,
+    1
+   ],
+   "say": [
+    "Three tax dates every salaried person should know",
+    "before March thirty first."
+   ]
+  },
+  {
+   "type": "stat",
+   "value": 15,
+   "fmt": "MAR {}",
+   "label": "LAST ADVANCE TAX INSTALMENT",
+   "sub": "If tax due after TDS is ₹10,000 or more",
+   "say": [
+    "March fifteenth: the last advance tax instalment, if you owe ten thousand rupees or more beyond your TDS, for example on interest or capital gains."
+   ]
+  },
+  {
+   "type": "card",
+   "tag": "MARCH 31",
+   "lines": [
+    [
+     "LAST DATE",
+     "w"
+    ],
+    [
+     "REVISED ITR",
+     "y"
+    ],
+    [
+     "FOR FY 2025-26",
+     "s"
+    ]
+   ],
+   "say": [
+    "March thirty first: the last date to file a revised return for last year's income."
+   ]
+  },
+  {
+   "type": "card",
+   "tag": "ALSO MARCH 31",
+   "lines": [
+    [
+     "OLD REGIME?",
+     "w"
+    ],
+    [
+     "INVEST",
+     "y"
+    ],
+    [
+     "TO CLAIM THIS YEAR",
+     "s"
+    ]
+   ],
+   "say": [
+    "Also March thirty first: on the old regime, tax saving investments must be made by then to count for this year."
+   ]
+  },
+  {
+   "type": "outro",
+   "say": [
+    "Save this, and follow HR Insider. General information only, not tax advice."
+   ]
+  }
+ ]
+}

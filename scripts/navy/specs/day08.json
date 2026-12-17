@@ -1,0 +1,119 @@
+{
+ "out_name": "Day 8 - Zero tax up to 12.75 lakh.mp4",
+ "music_seed": 3,
+ "end_title": [
+  "SALARY & TAX",
+  "MADE SIMPLE"
+ ],
+ "disclaimer": "General information only, not tax advice.",
+ "scenes": [
+  {
+   "type": "hook",
+   "icon": "indian-rupee",
+   "tag": "NEW TAX REGIME",
+   "lines": [
+    [
+     "ZERO TAX",
+     "w"
+    ],
+    [
+     "₹12.75 LAKH",
+     "y"
+    ],
+    [
+     "ON YOUR SALARY",
+     "r"
+    ]
+   ],
+   "at_beat": [
+    0,
+    0,
+    1
+   ],
+   "say": [
+    "Earn up to twelve point seven five lakh a year?",
+    "On the new tax regime, your income tax can be zero."
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "HOW IT ADDS UP",
+   "cards": [
+    {
+     "k": "Rebate covers income up to",
+     "v": "₹12 lakh",
+     "tone": "g",
+     "icon": "badge-check"
+    },
+    {
+     "k": "Standard deduction",
+     "v": "+ ₹75,000",
+     "tone": "y",
+     "icon": "indian-rupee"
+    }
+   ],
+   "say": [
+    "The rebate makes tax zero on income up to twelve lakh,",
+    "and salaried employees also get a seventy five thousand rupee standard deduction."
+   ]
+  },
+  {
+   "type": "stat",
+   "value": 1275000,
+   "fmt": "₹{}",
+   "label": "TAX-FREE SALARY, NEW REGIME",
+   "sub": "FY 2026-27 · slabs unchanged in Budget 2026",
+   "say": [
+    "So a salary of up to twelve point seven five lakh pays no tax. Budget twenty twenty six kept these slabs unchanged."
+   ]
+  },
+  {
+   "type": "card",
+   "tag": "ON THE OLD REGIME?",
+   "lines": [
+    [
+     "COMPARE",
+     "w"
+    ],
+    [
+     "BOTH",
+     "y"
+    ],
+    [
+     "BEFORE YOU CHOOSE",
+     "s"
+    ]
+   ],
+   "at_beat": [
+    0,
+    0,
+    1
+   ],
+   "say": [
+    "Still on the old regime with big deductions?",
+    "Compare your tax under both before you choose."
+   ]
+  },
+  {
+   "type": "list",
+   "title": "DO THIS",
+   "row_offset": 0,
+   "rows": [
+    "Check which regime HR applies",
+    "Compare your tax under both",
+    "Declare your choice to HR"
+   ],
+   "say": [
+    "Check which regime your employer applies,",
+    "compare your tax under both,",
+    "and declare your choice to HR."
+   ]
+  },
+  {
+   "type": "outro",
+   "say": [
+    "Save this, and follow HR Insider. General information only, not tax advice."
+   ]
+  }
+ ]
+}

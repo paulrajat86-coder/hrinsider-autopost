@@ -1,0 +1,121 @@
+{
+ "out_name": "Day 13 - Appointment letter is mandatory.mp4",
+ "music_seed": 9,
+ "end_title": [
+  "WORK RULES",
+  "MADE SIMPLE"
+ ],
+ "disclaimer": "Educational only, not legal advice.",
+ "scenes": [
+  {
+   "type": "hook",
+   "icon": "file-signature",
+   "tag": "NEW RULE",
+   "lines": [
+    [
+     "NO",
+     "w"
+    ],
+    [
+     "APPOINTMENT",
+     "y"
+    ],
+    [
+     "LETTER? READ THIS",
+     "r"
+    ]
+   ],
+   "at_beat": [
+    0,
+    0,
+    1
+   ],
+   "say": [
+    "Joined a company without an appointment letter?",
+    "Under the new labour codes, that's not allowed."
+   ]
+  },
+  {
+   "type": "card",
+   "tag": "NOW MANDATORY",
+   "lines": [
+    [
+     "EVERY",
+     "w"
+    ],
+    [
+     "EMPLOYEE",
+     "y"
+    ],
+    [
+     "GETS ONE IN WRITING",
+     "s"
+    ]
+   ],
+   "say": [
+    "Every employee must now get an appointment letter, in writing."
+   ]
+  },
+  {
+   "type": "list",
+   "title": "IT MUST SHOW",
+   "numbered": true,
+   "rows": [
+    "Your designation",
+    "Your category of employment",
+    "Your wages",
+    "Your social security benefits"
+   ],
+   "say": [
+    "It must show:",
+    "your designation,",
+    "your category of employment,",
+    "your wages,",
+    "and your social security benefits."
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "OFFER VS LETTER",
+   "cards": [
+    {
+     "k": "Offer letter",
+     "v": "What was offered",
+     "tone": "y",
+     "icon": "mail"
+    },
+    {
+     "k": "Appointment letter",
+     "v": "Your actual terms",
+     "tone": "g",
+     "icon": "file-check"
+    }
+   ],
+   "say": [
+    "An offer letter shows what was offered.",
+    "The appointment letter records your actual terms."
+   ]
+  },
+  {
+   "type": "list",
+   "title": "DON'T HAVE ONE?",
+   "row_offset": 0,
+   "rows": [
+    "Ask HR by email",
+    "Match the pay with your offer",
+    "Keep a signed copy"
+   ],
+   "say": [
+    "Don't have one? Ask HR by email,",
+    "check the pay matches your offer,",
+    "and keep a signed copy."
+   ]
+  },
+  {
+   "type": "outro",
+   "say": [
+    "Save this, and follow HR Insider. Educational only, not legal advice."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "out_name": "Day 11 - How gratuity is calculated.mp4",
+ "music_seed": 7,
+ "end_title": [
+  "SALARY & TAX",
+  "MADE SIMPLE"
+ ],
+ "disclaimer": "Educational only, not legal advice.",
+ "scenes": [
+  {
+   "type": "hook",
+   "icon": "hand-coins",
+   "tag": "KNOW YOUR NUMBER",
+   "lines": [
+    [
+     "YOUR",
+     "w"
+    ],
+    [
+     "GRATUITY",
+     "y"
+    ],
+    [
+     "IN ONE FORMULA",
+     "r"
+    ]
+   ],
+   "at_beat": [
+    0,
+    0,
+    1
+   ],
+   "say": [
+    "How much gratuity will you get?",
+    "Here's the formula HR uses."
+   ]
+  },
+  {
+   "type": "card",
+   "tag": "THE FORMULA",
+   "lines": [
+    [
+     "LAST BASIC + DA",
+     "s"
+    ],
+    [
+     "X 15 / 26",
+     "y"
+    ],
+    [
+     "X YEARS OF SERVICE",
+     "s"
+    ]
+   ],
+   "at_beat": [
+    0,
+    0,
+    1
+   ],
+   "say": [
+    "Take your last drawn basic pay plus dearness allowance, multiply by fifteen, and divide by twenty six.",
+    "Then multiply by your years of service."
+   ]
+  },
+  {
+   "type": "stat",
+   "value": 288462,
+   "fmt": "₹{}",
+   "label": "₹50,000 BASIC · 10 YEARS",
+   "sub": "50,000 X 15 / 26 × 10",
+   "say": [
+    "So with a fifty thousand rupee basic and ten years of service, you get about two lakh, eighty eight thousand rupees."
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "WHEN YOU QUALIFY",
+   "cards": [
+    {
+     "k": "Permanent",
+     "v": "5 years",
+     "tone": "g",
+     "icon": "briefcase"
+    },
+    {
+     "k": "Fixed-term",
+     "v": "1 year",
+     "tone": "y",
+     "icon": "file-signature"
+    }
+   ],
+   "say": [
+    "Permanent employees qualify after five years.",
+    "Fixed term employees now qualify after just one year."
+   ]
+  },
+  {
+   "type": "list",
+   "title": "CHECK THIS",
+   "rows": [
+    "Basic pay on your payslip",
+    "Joining date on record",
+    "Your gratuity nominee"
+   ],
+   "say": [
+    "Check three things:",
+    "your basic pay on the payslip,",
+    "your joining date on record,",
+    "and your gratuity nominee."
+   ]
+  },
+  {
+   "type": "outro",
+   "say": [
+    "Save this, and follow HR Insider. Educational only, not legal advice."
+   ]
+  }
+ ]
+}

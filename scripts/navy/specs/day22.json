@@ -1,0 +1,101 @@
+{
+ "out_name": "Day 22 - ITR-U fix missed income.mp4",
+ "music_seed": 18,
+ "end_title": [
+  "SALARY & TAX",
+  "MADE SIMPLE"
+ ],
+ "disclaimer": "General information only, not tax advice.",
+ "scenes": [
+  {
+   "type": "hook",
+   "icon": "file-check",
+   "tag": "MISSED INCOME?",
+   "lines": [
+    [
+     "FORGOT",
+     "w"
+    ],
+    [
+     "SOME INCOME?",
+     "y"
+    ],
+    [
+     "FIX IT WITH ITR-U",
+     "r"
+    ]
+   ],
+   "at_beat": [
+    0,
+    0,
+    1
+   ],
+   "say": [
+    "Forgot to report some income in your tax return?",
+    "You can still fix it, with an updated return."
+   ]
+  },
+  {
+   "type": "stat",
+   "value": 4,
+   "fmt": "{} YRS",
+   "label": "WINDOW TO FILE ITR-U",
+   "sub": "48 months from end of the assessment year",
+   "say": [
+    "You can file an updated return, called I T R U, up to four years after the end of the assessment year."
+   ]
+  },
+  {
+   "type": "list",
+   "title": "EXTRA TAX YOU PAY",
+   "numbered": true,
+   "row_offset": 1,
+   "rows": [
+    "Within 1 year: 25%",
+    "Within 2 years: 50%",
+    "Within 3 years: 60%",
+    "Within 4 years: 70%"
+   ],
+   "say": [
+    "But you pay extra tax on top:",
+    "twenty five percent within one year,",
+    "fifty percent within two,",
+    "sixty percent within three,",
+    "and seventy percent within four."
+   ]
+  },
+  {
+   "type": "card",
+   "tag": "NOT ALLOWED",
+   "lines": [
+    [
+     "NO REFUNDS",
+     "w"
+    ],
+    [
+     "NO LOWER TAX",
+     "y"
+    ],
+    [
+     "ONLY TO PAY MORE",
+     "s"
+    ]
+   ],
+   "at_beat": [
+    0,
+    0,
+    1
+   ],
+   "say": [
+    "You can't use it to claim a refund or lower your tax.",
+    "It's only for paying tax you missed. So fix it early."
+   ]
+  },
+  {
+   "type": "outro",
+   "say": [
+    "Save this, and follow HR Insider. General information only, not tax advice."
+   ]
+  }
+ ]
+}
