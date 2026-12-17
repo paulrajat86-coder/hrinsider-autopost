@@ -1,0 +1,119 @@
+{
+ "out_name": "Day 10 - Belated ITR deadline Dec 31.mp4",
+ "music_seed": 6,
+ "end_title": [
+  "SALARY & TAX",
+  "MADE SIMPLE"
+ ],
+ "disclaimer": "General information only, not tax advice.",
+ "scenes": [
+  {
+   "type": "hook",
+   "icon": "receipt",
+   "tag": "5 DAYS LEFT",
+   "lines": [
+    [
+     "MISSED",
+     "w"
+    ],
+    [
+     "YOUR ITR?",
+     "y"
+    ],
+    [
+     "FILE BY DEC 31",
+     "r"
+    ]
+   ],
+   "at_beat": [
+    0,
+    0,
+    1
+   ],
+   "say": [
+    "Missed filing your income tax return?",
+    "You have until December thirty first."
+   ]
+  },
+  {
+   "type": "stat",
+   "value": 31,
+   "fmt": "DEC {}",
+   "label": "LAST DATE FOR A BELATED ITR",
+   "sub": "FY 2025-26 · AY 2026-27",
+   "say": [
+    "December thirty first is the last date to file a belated return for last financial year's income."
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "LATE FEE",
+   "cards": [
+    {
+     "k": "Income up to ₹5 lakh",
+     "v": "₹1,000",
+     "tone": "y",
+     "icon": "indian-rupee"
+    },
+    {
+     "k": "Income above ₹5 lakh",
+     "v": "₹5,000",
+     "tone": "r",
+     "icon": "indian-rupee"
+    }
+   ],
+   "say": [
+    "The late fee is one thousand rupees if your income is up to five lakh,",
+    "and five thousand rupees above that."
+   ]
+  },
+  {
+   "type": "card",
+   "tag": "NEED TO FIX A RETURN?",
+   "lines": [
+    [
+     "REVISE IT",
+     "w"
+    ],
+    [
+     "BY DEC 31",
+     "y"
+    ],
+    [
+     "FEE STARTS 1 JAN",
+     "r"
+    ]
+   ],
+   "at_beat": [
+    0,
+    0,
+    1
+   ],
+   "say": [
+    "Need to correct a return you already filed? Revise it by December thirty first.",
+    "From January first, a revised return comes with a fee of up to five thousand rupees."
+   ]
+  },
+  {
+   "type": "list",
+   "title": "DO THIS NOW",
+   "rows": [
+    "Download AIS and Form 26AS",
+    "Match TDS with your Form 16",
+    "File, then e-verify in 30 days"
+   ],
+   "say": [
+    "Do this now:",
+    "download your AIS and Form twenty six A S,",
+    "match the TDS with your Form sixteen,",
+    "then file, and e-verify within thirty days."
+   ]
+  },
+  {
+   "type": "outro",
+   "say": [
+    "Save this, and follow HR Insider. General information only, not tax advice."
+   ]
+  }
+ ]
+}

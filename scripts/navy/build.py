@@ -104,7 +104,9 @@ def build(spec, out_dir):
             el.append('<div class="hl">')
             for li, (txt, col) in enumerate(sc["lines"]):
                 at = beats[min(li // 2, len(beats) - 1)] + (0.25 + 0.35 * (li % 2) if li else 0.55)
-                if "at_beat" in sc: at = beats[sc["at_beat"][li]] + 0.15
+                if "at_beat" in sc:
+                    b = sc["at_beat"][li]; k = sc["at_beat"][:li].count(b)
+                    at = beats[min(b, len(beats) - 1)] + (0.55 if (b == 0 and k == 0) else 0.2) + 0.32 * k
                 cls = {"w": "hw", "y": "hy", "r": "hr", "s": "hs"}[col]
                 el.append(f'<div class="hline {cls}" {A("blurin", at, .55)}>{e(txt)}</div>')
                 sfx.append((at, "thud" if col == "y" else "swish"))
@@ -112,7 +114,7 @@ def build(spec, out_dir):
         elif typ == "stat":
             el.append(f'''<div class="ringwrap" {A("pop", s0, .5)}><svg viewBox="0 0 600 600" class="ring">
 <circle cx="300" cy="300" r="270" class="rbg"/><circle cx="300" cy="300" r="270" class="rfg" {A("ring", s0 + .1, 1.4)}/></svg>
-<div class="rnum" data-count="{sc["value"]}" data-fmt="{e(sc.get("fmt", "{}"))}" {A("count", s0 + .1, 1.4)}>0</div></div>''')
+<div class="rnum{' long' if len(sc.get('fmt','{}').replace('{}', f"{sc['value']:,}")) > 5 else ''}" data-count="{sc["value"]}" data-fmt="{e(sc.get("fmt", "{}"))}" {A("count", s0 + .1, 1.4)}>0</div></div>''')
             el.append(f'<div class="slabel" {A("up", s0 + .9, .5)}>{e(sc["label"])}</div>')
             if sc.get("sub"):
                 el.append(f'<div class="ssub" {A("fade", s0 + 1.2, .5)}>{e(sc["sub"])}</div>')
@@ -143,8 +145,8 @@ def build(spec, out_dir):
             el.append(f'<div class="bigcard" {A("tilt", s0, .8)}><div class="ytag" {A("pop", s0 + .3, .4)}>{e(sc["tag"])}</div>')
             sfx.append((s0 + .3, "click"))
             for li, (txt, col) in enumerate(sc["lines"]):
-                b = sc.get("at_beat", [0] * len(sc["lines"]))[li]
-                at = beats[min(b, len(beats) - 1)] + 0.35 + 0.3 * li * (b == 0)
+                ab = sc.get("at_beat", [0] * len(sc["lines"])); b = ab[li]; k = ab[:li].count(b)
+                at = beats[min(b, len(beats) - 1)] + (0.35 if b == 0 else 0.15) + 0.3 * k
                 cls = {"w": "cw", "y": "cy", "s": "cs", "r": "cr"}[col]
                 el.append(f'<div class="cline {cls}" {A("mask", at, .5)}><span>{e(txt)}</span></div>')
                 sfx.append((at, "swish" if col != "y" else "thud"))

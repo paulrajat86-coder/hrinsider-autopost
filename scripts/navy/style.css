@@ -38,6 +38,7 @@ body{width:1080px;height:1920px;overflow:hidden;background:#060b1a;font-family:D
 .rnum{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:150px AN;color:#FFC83D;letter-spacing:-.01em;text-shadow:0 0 40px rgba(255,200,61,.35)}
 .slabel{position:absolute;left:40px;right:40px;top:930px;text-align:center;font:86px AN;text-transform:uppercase;line-height:1.05}
 .ssub{position:absolute;left:60px;right:60px;top:1050px;text-align:center;font:700 27px DM;letter-spacing:.2em;color:#9aa6c9;text-transform:uppercase}
+.rnum.long{font-size:104px}
 /* list */
 .ltitle,.ctitle{position:absolute;left:40px;right:40px;top:270px;text-align:center;font:120px AN;color:#FFC83D;text-transform:uppercase;text-shadow:0 0 36px rgba(255,200,61,.3)}
 .rows{position:absolute;left:80px;right:80px;top:470px;display:flex;flex-direction:column;gap:26px}
