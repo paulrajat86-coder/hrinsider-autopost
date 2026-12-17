@@ -1,0 +1,91 @@
+{
+ "out_name": "Day 23 - Maternity benefit 26 weeks.mp4",
+ "music_seed": 19,
+ "end_title": [
+  "WORK RULES",
+  "MADE SIMPLE"
+ ],
+ "disclaimer": "Educational only, not legal advice.",
+ "scenes": [
+  {
+   "type": "hook",
+   "icon": "heart-pulse",
+   "tag": "KNOW YOUR RIGHTS",
+   "lines": [
+    [
+     "MATERNITY",
+     "w"
+    ],
+    [
+     "26 WEEKS",
+     "y"
+    ],
+    [
+     "PAID LEAVE",
+     "r"
+    ]
+   ],
+   "at_beat": [
+    0,
+    0,
+    1
+   ],
+   "say": [
+    "Expecting a baby?",
+    "Here's what the law gives you."
+   ]
+  },
+  {
+   "type": "stat",
+   "value": 26,
+   "fmt": "{}",
+   "label": "WEEKS OF PAID MATERNITY LEAVE",
+   "sub": "Code on Social Security, 2020 · up to 8 weeks before delivery",
+   "say": [
+    "Under the Code on Social Security, you get up to twenty six weeks of paid maternity leave, with up to eight weeks before delivery."
+   ]
+  },
+  {
+   "type": "card",
+   "tag": "ELIGIBILITY",
+   "lines": [
+    [
+     "80 DAYS",
+     "y"
+    ],
+    [
+     "OF WORK IN THE",
+     "s"
+    ],
+    [
+     "LAST 12 MONTHS",
+     "s"
+    ]
+   ],
+   "say": [
+    "To qualify, you need at least eighty days of work in the twelve months before the expected delivery."
+   ]
+  },
+  {
+   "type": "list",
+   "title": "ALSO IN THE LAW",
+   "rows": [
+    "Work from home after leave, if work permits",
+    "Crèche at offices with 50+ staff",
+    "Or ₹500 a month crèche allowance"
+   ],
+   "say": [
+    "The law also allows:",
+    "work from home after your leave, if the work permits and you both agree,",
+    "a crèche at offices with fifty or more employees,",
+    "or a crèche allowance of at least five hundred rupees a month."
+   ]
+  },
+  {
+   "type": "outro",
+   "say": [
+    "Save this, and follow HR Insider. Educational only, not legal advice."
+   ]
+  }
+ ]
+}

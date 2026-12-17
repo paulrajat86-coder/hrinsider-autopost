@@ -1,0 +1,103 @@
+{
+ "out_name": "Day 30 - Health insurance tax deduction.mp4",
+ "music_seed": 26,
+ "end_title": [
+  "SALARY & TAX",
+  "MADE SIMPLE"
+ ],
+ "disclaimer": "General information only, not tax advice.",
+ "scenes": [
+  {
+   "type": "hook",
+   "icon": "stethoscope",
+   "tag": "OLD REGIME?",
+   "lines": [
+    [
+     "HEALTH",
+     "w"
+    ],
+    [
+     "INSURANCE",
+     "y"
+    ],
+    [
+     "CAN CUT YOUR TAX",
+     "r"
+    ]
+   ],
+   "at_beat": [
+    0,
+    0,
+    1
+   ],
+   "say": [
+    "On the old tax regime?",
+    "Your health insurance can cut your tax."
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "DEDUCTION LIMITS",
+   "cards": [
+    {
+     "k": "You & family",
+     "v": "₹25,000",
+     "tone": "g",
+     "icon": "users"
+    },
+    {
+     "k": "Senior citizen parents",
+     "v": "+ ₹50,000",
+     "tone": "y",
+     "icon": "heart-pulse"
+    }
+   ],
+   "say": [
+    "You can deduct up to twenty five thousand rupees for yourself and your family,",
+    "and up to fifty thousand more for senior citizen parents."
+   ]
+  },
+  {
+   "type": "card",
+   "tag": "BONUS",
+   "lines": [
+    [
+     "HEALTH",
+     "w"
+    ],
+    [
+     "CHECK-UP",
+     "y"
+    ],
+    [
+     "₹5,000 WITHIN THE LIMIT",
+     "s"
+    ]
+   ],
+   "say": [
+    "Preventive health check-ups count too, up to five thousand rupees within the limit."
+   ]
+  },
+  {
+   "type": "list",
+   "title": "KEEP READY",
+   "rows": [
+    "Premium receipts",
+    "Policy in your name or family's",
+    "Pay by any mode except cash"
+   ],
+   "say": [
+    "Keep ready:",
+    "your premium receipts,",
+    "a policy in your or your family's name,",
+    "and pay by any mode except cash."
+   ]
+  },
+  {
+   "type": "outro",
+   "say": [
+    "Save this, and follow HR Insider. General information only, not tax advice."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "out_name": "Day 12 - EPF withdrawal 90 percent.mp4",
+ "music_seed": 8,
+ "end_title": [
+  "PF & SALARY",
+  "MADE SIMPLE"
+ ],
+ "disclaimer": "Educational only, not financial advice.",
+ "scenes": [
+  {
+   "type": "hook",
+   "icon": "piggy-bank",
+   "tag": "EPF UPDATE",
+   "lines": [
+    [
+     "UP TO",
+     "w"
+    ],
+    [
+     "90% OF PF",
+     "y"
+    ],
+    [
+     "NOT LIVE YET",
+     "r"
+    ]
+   ],
+   "at_beat": [
+    0,
+    0,
+    1
+   ],
+   "say": [
+    "You may soon be able to withdraw up to ninety percent of your PF.",
+    "It's approved, but not notified yet."
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "MINIMUM BALANCE",
+   "cards": [
+    {
+     "k": "Old rule",
+     "v": "Keep 25%",
+     "tone": "r",
+     "icon": "lock"
+    },
+    {
+     "k": "Approved",
+     "v": "Keep 10%",
+     "tone": "g",
+     "icon": "lock-open"
+    }
+   ],
+   "say": [
+    "EPFO's board has approved cutting the minimum balance you must keep from twenty five percent",
+    "to ten percent."
+   ]
+  },
+  {
+   "type": "stat",
+   "value": 900000,
+   "fmt": "₹{}",
+   "label": "FROM A ₹10 LAKH BALANCE",
+   "sub": "Was ₹7.5 lakh under the 25% rule",
+   "say": [
+    "On a ten lakh rupee eligible balance, you could withdraw up to nine lakh, up from seven and a half."
+   ]
+  },
+  {
+   "type": "card",
+   "tag": "LOST YOUR JOB?",
+   "lines": [
+    [
+     "FINAL PF IN",
+     "w"
+    ],
+    [
+     "2 MONTHS",
+     "y"
+    ],
+    [
+     "NOT 12",
+     "s"
+    ]
+   ],
+   "say": [
+    "And if you lose your job, the wait for final PF withdrawal drops from twelve months to two."
+   ]
+  },
+  {
+   "type": "list",
+   "title": "BEFORE YOU WITHDRAW",
+   "rows": [
+    "Wait for the official notification",
+    "Withdraw only for real needs",
+    "Keep your UAN KYC updated"
+   ],
+   "say": [
+    "Before you withdraw:",
+    "wait for the official notification,",
+    "withdraw only for real needs,",
+    "and keep your UAN KYC updated."
+   ]
+  },
+  {
+   "type": "outro",
+   "say": [
+    "Save this, and follow HR Insider. Educational only, not financial advice."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "out_name": "Trial 1 - Job scam red flags.mp4",
+ "music_seed": 11,
+ "handle": "@hrinsider.official",
+ "end_title": [
+  "CAREER TIPS",
+  "MADE SIMPLE"
+ ],
+ "disclaimer": "Source: LinkedIn research, May 2026",
+ "scenes": [
+  {
+   "type": "hook",
+   "icon": "shield-alert",
+   "tag": "JOB SCAM ALERT",
+   "lines": [
+    [
+     "THAT JOB OFFER",
+     "w"
+    ],
+    [
+     "COULD BE",
+     "y"
+    ],
+    [
+     "A SCAM",
+     "r"
+    ]
+   ],
+   "at_beat": [
+    0,
+    0,
+    1
+   ],
+   "say": [
+    "That job offer in your messages could be a scam.",
+    "Here's how to spot it."
+   ]
+  },
+  {
+   "type": "stat",
+   "value": 90,
+   "fmt": "{}%",
+   "label": "MOVE YOU TO CHAT APPS",
+   "sub": "of reported job scam attempts",
+   "say": [
+    "LinkedIn found ninety percent of reported job scam attempts try to move you to personal messaging apps, often in the very first message."
+   ]
+  },
+  {
+   "type": "stat",
+   "value": 49,
+   "fmt": "{}%",
+   "label": "GEN Z NEARLY SCAMMED",
+   "sub": "Indian Gen Z professionals, vs 36% of Gen X",
+   "say": [
+    "And forty nine percent of Indian Gen Z professionals nearly fell for a job scam."
+   ]
+  },
+  {
+   "type": "list",
+   "title": "3 RED FLAGS",
+   "rows": [
+    "Rushes you onto WhatsApp",
+    "Asks you to pay any fee",
+    "Offer without a real interview"
+   ],
+   "numbered": true,
+   "row_offset": 1,
+   "say": [
+    "Watch for three red flags.",
+    "One: a recruiter rushing you onto WhatsApp or Telegram.",
+    "Two: any request to pay a fee, for training, kits or registration.",
+    "Three: a job offer with no proper interview."
+   ]
+  },
+  {
+   "type": "card",
+   "tag": "BEFORE YOU REPLY",
+   "lines": [
+    [
+     "VERIFY",
+     "y"
+    ],
+    [
+     "THE RECRUITER",
+     "w"
+    ],
+    [
+     "ON THE COMPANY SITE",
+     "s"
+    ]
+   ],
+   "say": [
+    "Before you reply, check the recruiter's profile, and find the job on the company's own careers page."
+   ]
+  },
+  {
+   "type": "outro",
+   "say": [
+    "Send this to a friend who's job hunting, and follow HR Insider."
+   ]
+  }
+ ]
+}
