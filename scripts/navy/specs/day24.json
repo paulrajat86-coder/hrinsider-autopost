@@ -1,0 +1,98 @@
+{
+ "out_name": "Day 24 - Leave encashment tax 25 lakh.mp4",
+ "music_seed": 20,
+ "end_title": [
+  "SALARY & TAX",
+  "MADE SIMPLE"
+ ],
+ "disclaimer": "General information only, not tax advice.",
+ "scenes": [
+  {
+   "type": "hook",
+   "icon": "indian-rupee",
+   "tag": "LEAVING YOUR JOB?",
+   "lines": [
+    [
+     "LEAVE CASH",
+     "w"
+    ],
+    [
+     "TAX-FREE?",
+     "y"
+    ],
+    [
+     "UP TO A LIMIT",
+     "r"
+    ]
+   ],
+   "at_beat": [
+    0,
+    0,
+    1
+   ],
+   "say": [
+    "Getting paid for unused leave when you resign?",
+    "Part of it can be tax free."
+   ]
+  },
+  {
+   "type": "stat",
+   "value": 2500000,
+   "fmt": "₹{}",
+   "label": "TAX-FREE LEAVE ENCASHMENT",
+   "sub": "Private-sector employees · on resignation or retirement",
+   "say": [
+    "For private sector employees, leave encashment on resignation or retirement is tax free up to twenty five lakh rupees."
+   ]
+  },
+  {
+   "type": "card",
+   "tag": "THE CATCH",
+   "lines": [
+    [
+     "LIFETIME",
+     "w"
+    ],
+    [
+     "LIMIT",
+     "y"
+    ],
+    [
+     "ACROSS ALL EMPLOYERS",
+     "s"
+    ]
+   ],
+   "say": [
+    "But it's a lifetime limit, across all your employers."
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "WHEN IT'S TAXED",
+   "cards": [
+    {
+     "k": "Encashed while working",
+     "v": "Fully taxable",
+     "tone": "r",
+     "icon": "briefcase"
+    },
+    {
+     "k": "On exit",
+     "v": "Exempt up to limit",
+     "tone": "g",
+     "icon": "badge-check"
+    }
+   ],
+   "say": [
+    "Leave encashed while you're still working is fully taxable.",
+    "Only encashment when you leave gets the exemption."
+   ]
+  },
+  {
+   "type": "outro",
+   "say": [
+    "Save this, and follow HR Insider. General information only, not tax advice."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "out_name": "Trial 7 - Burnout and small resets.mp4",
+ "music_seed": 17,
+ "handle": "@hrinsider.official",
+ "end_title": [
+  "CAREER TIPS",
+  "MADE SIMPLE"
+ ],
+ "disclaimer": "Source: Great Place To Work India, Sep 2026",
+ "scenes": [
+  {
+   "type": "hook",
+   "icon": "battery-low",
+   "tag": "BURNOUT CHECK",
+   "lines": [
+    [
+     "SUNDAY NIGHT",
+     "w"
+    ],
+    [
+     "DREAD?",
+     "y"
+    ],
+    [
+     "READ THIS",
+     "r"
+    ]
+   ],
+   "at_beat": [
+    0,
+    0,
+    1
+   ],
+   "say": [
+    "Dreading work every Sunday night?",
+    "Read this."
+   ]
+  },
+  {
+   "type": "stat",
+   "value": 13,
+   "fmt": "{}%",
+   "label": "IN HIGH BURNOUT",
+   "sub": "of employees, little change since 2022",
+   "say": [
+    "A Great Place To Work India study puts thirteen percent of employees in high burnout, with little change since twenty twenty two."
+   ]
+  },
+  {
+   "type": "stat",
+   "value": 26,
+   "fmt": "{}%",
+   "label": "OF WORKFORCE IS GEN Z",
+   "sub": "Nearly double the 2023 share",
+   "say": [
+    "Gen Z is now twenty six percent of the workforce, and eighty one percent of H R heads say flexibility is their top priority."
+   ]
+  },
+  {
+   "type": "list",
+   "title": "3 SMALL RESETS",
+   "rows": [
+    "Set a hard log-off time",
+    "Take your full lunch break",
+    "Ask your manager to reprioritise"
+   ],
+   "numbered": true,
+   "row_offset": 1,
+   "say": [
+    "Three small resets:",
+    "set a hard log off time.",
+    "Take your full lunch break, away from your desk.",
+    "And ask your manager to reprioritise when work piles up."
+   ]
+  },
+  {
+   "type": "outro",
+   "say": [
+    "Share this with a colleague who needs it, and follow HR Insider."
+   ]
+  }
+ ]
+}

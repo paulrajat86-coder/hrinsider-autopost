@@ -1,0 +1,110 @@
+{
+ "out_name": "Day 15 - Form 16 is now Form 130.mp4",
+ "music_seed": 11,
+ "end_title": [
+  "SALARY & TAX",
+  "MADE SIMPLE"
+ ],
+ "disclaimer": "General information only, not tax advice.",
+ "scenes": [
+  {
+   "type": "hook",
+   "icon": "file-text",
+   "tag": "TAX UPDATE",
+   "lines": [
+    [
+     "NO MORE",
+     "w"
+    ],
+    [
+     "FORM 16?",
+     "y"
+    ],
+    [
+     "MEET FORM 130",
+     "r"
+    ]
+   ],
+   "at_beat": [
+    0,
+    0,
+    1
+   ],
+   "say": [
+    "Form sixteen is being replaced.",
+    "Meet Form one thirty."
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "WHAT'S CHANGING",
+   "cards": [
+    {
+     "k": "Old Act, 1961",
+     "v": "Form 16",
+     "tone": "r",
+     "icon": "file-text"
+    },
+    {
+     "k": "New Act, 2025",
+     "v": "Form 130",
+     "tone": "g",
+     "icon": "file-check"
+    }
+   ],
+   "say": [
+    "Under the new Income Tax Act, in force since April first,",
+    "Form sixteen becomes Form one thirty."
+   ]
+  },
+  {
+   "type": "card",
+   "tag": "WHEN DO YOU GET IT?",
+   "lines": [
+    [
+     "FOR SALARY",
+     "w"
+    ],
+    [
+     "2026-27",
+     "y"
+    ],
+    [
+     "NEXT FILING SEASON",
+     "s"
+    ]
+   ],
+   "at_beat": [
+    0,
+    0,
+    1
+   ],
+   "say": [
+    "It covers salary earned from April twenty twenty six,",
+    "so you'll see it next filing season. This season still uses Form sixteen."
+   ]
+  },
+  {
+   "type": "list",
+   "title": "NEW NAMES",
+   "row_offset": 1,
+   "rows": [
+    "Form 16 → Form 130",
+    "Form 26AS → Form 168",
+    "FY and AY → Tax year"
+   ],
+   "say": [
+    "Learn the new names:",
+    "Form sixteen becomes Form one thirty,",
+    "Form twenty six A S becomes Form one sixty eight,",
+    "and financial year and assessment year become just, tax year."
+   ]
+  },
+  {
+   "type": "outro",
+   "say": [
+    "Save this, and follow HR Insider. General information only, not tax advice."
+   ]
+  }
+ ]
+}

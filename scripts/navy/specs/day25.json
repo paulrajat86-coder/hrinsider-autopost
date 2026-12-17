@@ -1,0 +1,115 @@
+{
+ "out_name": "Day 25 - POSH Act rights.mp4",
+ "music_seed": 21,
+ "end_title": [
+  "WORK RULES",
+  "MADE SIMPLE"
+ ],
+ "disclaimer": "Educational only, not legal advice.",
+ "scenes": [
+  {
+   "type": "hook",
+   "icon": "shield-check",
+   "tag": "KNOW YOUR RIGHTS",
+   "lines": [
+    [
+     "HARASSED",
+     "w"
+    ],
+    [
+     "AT WORK?",
+     "y"
+    ],
+    [
+     "THE LAW PROTECTS YOU",
+     "r"
+    ]
+   ],
+   "at_beat": [
+    0,
+    0,
+    1
+   ],
+   "say": [
+    "Facing harassment at work?",
+    "The POSH Act protects you."
+   ]
+  },
+  {
+   "type": "stat",
+   "value": 10,
+   "fmt": "{}+",
+   "label": "EMPLOYEES = INTERNAL COMMITTEE",
+   "sub": "POSH Act, 2013 · every office or branch",
+   "say": [
+    "Every office with ten or more employees must have an Internal Committee to hear complaints."
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "KEY TIMELINES",
+   "cards": [
+    {
+     "k": "File a complaint",
+     "v": "Within 3 months",
+     "tone": "y",
+     "icon": "calendar-clock"
+    },
+    {
+     "k": "Inquiry must finish",
+     "v": "Within 90 days",
+     "tone": "g",
+     "icon": "clock"
+    }
+   ],
+   "say": [
+    "You can file a written complaint within three months of the incident,",
+    "and the inquiry must be completed within ninety days."
+   ]
+  },
+  {
+   "type": "card",
+   "tag": "THE COMMITTEE",
+   "lines": [
+    [
+     "LED BY",
+     "w"
+    ],
+    [
+     "A WOMAN",
+     "y"
+    ],
+    [
+     "WITH AN EXTERNAL MEMBER",
+     "s"
+    ]
+   ],
+   "say": [
+    "The committee is led by a woman, and includes an external member."
+   ]
+  },
+  {
+   "type": "list",
+   "title": "IF IT HAPPENS",
+   "numbered": true,
+   "row_offset": 1,
+   "rows": [
+    "Write down dates and details",
+    "Save messages and emails",
+    "Complain in writing"
+   ],
+   "say": [
+    "If it happens to you:",
+    "write down dates and details,",
+    "save messages and emails,",
+    "and complain in writing."
+   ]
+  },
+  {
+   "type": "outro",
+   "say": [
+    "Save this, and follow HR Insider. Educational only, not legal advice."
+   ]
+  }
+ ]
+}

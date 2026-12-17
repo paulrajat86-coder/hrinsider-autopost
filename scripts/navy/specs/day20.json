@@ -1,0 +1,109 @@
+{
+ "out_name": "Day 20 - Tax-free perks raised.mp4",
+ "music_seed": 16,
+ "end_title": [
+  "SALARY & TAX",
+  "MADE SIMPLE"
+ ],
+ "disclaimer": "General information only, not tax advice.",
+ "scenes": [
+  {
+   "type": "hook",
+   "icon": "wallet",
+   "tag": "NEW TAX RULES",
+   "lines": [
+    [
+     "TAX-FREE",
+     "w"
+    ],
+    [
+     "PERKS",
+     "y"
+    ],
+    [
+     "JUST GOT BIGGER",
+     "r"
+    ]
+   ],
+   "at_beat": [
+    0,
+    0,
+    1
+   ],
+   "say": [
+    "Your tax free perks just got bigger.",
+    "Here's what changed in the new Income Tax Rules."
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "MEAL VOUCHERS",
+   "cards": [
+    {
+     "k": "Old limit",
+     "v": "₹50 a meal",
+     "tone": "r",
+     "icon": "arrow-down"
+    },
+    {
+     "k": "From April 2026",
+     "v": "₹200 a meal",
+     "tone": "g",
+     "icon": "arrow-up"
+    }
+   ],
+   "say": [
+    "Meal vouchers: tax free up to two hundred rupees a meal,",
+    "up from fifty."
+   ]
+  },
+  {
+   "type": "list",
+   "title": "ALSO RAISED",
+   "rows": [
+    "Gifts: ₹5,000 → ₹15,000 a year",
+    "Child education: ₹100 → ₹3,000/month",
+    "Hostel: ₹300 → ₹9,000/month"
+   ],
+   "say": [
+    "Also raised:",
+    "non-cash gifts, from five thousand to fifteen thousand a year,",
+    "children's education allowance, from one hundred to three thousand rupees a month,",
+    "and hostel allowance, from three hundred to nine thousand a month."
+   ]
+  },
+  {
+   "type": "card",
+   "tag": "CHECK YOUR CTC",
+   "lines": [
+    [
+     "ALLOWANCES",
+     "w"
+    ],
+    [
+     "OLD REGIME",
+     "y"
+    ],
+    [
+     "ASK PAYROLL",
+     "s"
+    ]
+   ],
+   "at_beat": [
+    0,
+    0,
+    1
+   ],
+   "say": [
+    "The education and hostel allowances apply only in the old regime.",
+    "Ask payroll whether your salary structure uses these."
+   ]
+  },
+  {
+   "type": "outro",
+   "say": [
+    "Save this, and follow HR Insider. General information only, not tax advice."
+   ]
+  }
+ ]
+}

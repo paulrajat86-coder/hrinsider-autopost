@@ -1,0 +1,105 @@
+{
+ "out_name": "Trial 5 - Where the jobs are now.mp4",
+ "music_seed": 15,
+ "handle": "@hrinsider.official",
+ "end_title": [
+  "CAREER TIPS",
+  "MADE SIMPLE"
+ ],
+ "disclaimer": "Source: Naukri JobSpeak, Oct-Nov 2026",
+ "scenes": [
+  {
+   "type": "hook",
+   "icon": "briefcase-business",
+   "tag": "HIRING REPORT",
+   "lines": [
+    [
+     "WHERE THE",
+     "w"
+    ],
+    [
+     "JOBS ARE",
+     "y"
+    ],
+    [
+     "RIGHT NOW",
+     "r"
+    ]
+   ],
+   "at_beat": [
+    0,
+    0,
+    1
+   ],
+   "say": [
+    "Where are the jobs right now?",
+    "The latest Naukri data has the answer."
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "VS LAST YEAR",
+   "card_offset": 0,
+   "cards": [
+    {
+     "k": "AI / ML",
+     "v": "+20%",
+     "tone": "g"
+    },
+    {
+     "k": "IT SERVICES",
+     "v": "-5%",
+     "tone": "r"
+    }
+   ],
+   "say": [
+    "A I and machine learning hiring is up twenty percent,",
+    "while I T services hiring is down five percent."
+   ]
+  },
+  {
+   "type": "list",
+   "title": "GROWING SECTORS",
+   "rows": [
+    "Consumer durables +31%",
+    "Automobiles +16%",
+    "Industrial machinery +12%"
+   ],
+   "numbered": false,
+   "row_offset": 1,
+   "say": [
+    "Sectors growing fastest:",
+    "consumer durables, up thirty one percent.",
+    "Automobiles, up sixteen.",
+    "And industrial machinery, up twelve."
+   ]
+  },
+  {
+   "type": "card",
+   "tag": "CITY WATCH",
+   "lines": [
+    [
+     "HYDERABAD",
+     "w"
+    ],
+    [
+     "GCC JOBS",
+     "y"
+    ],
+    [
+     "UP 23%",
+     "s"
+    ]
+   ],
+   "say": [
+    "And in Hyderabad, hiring at global capability centres is up twenty three percent."
+   ]
+  },
+  {
+   "type": "outro",
+   "say": [
+    "Follow HR Insider for the job market, made simple."
+   ]
+  }
+ ]
+}

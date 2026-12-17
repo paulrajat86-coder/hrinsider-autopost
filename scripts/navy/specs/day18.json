@@ -1,0 +1,94 @@
+{
+ "out_name": "Day 18 - New regime tax slabs 2026-27.mp4",
+ "music_seed": 14,
+ "end_title": [
+  "SALARY & TAX",
+  "MADE SIMPLE"
+ ],
+ "disclaimer": "General information only, not tax advice.",
+ "scenes": [
+  {
+   "type": "hook",
+   "icon": "receipt",
+   "tag": "TAX YEAR 2026-27",
+   "lines": [
+    [
+     "YOUR",
+     "w"
+    ],
+    [
+     "TAX SLABS",
+     "y"
+    ],
+    [
+     "NEW REGIME",
+     "r"
+    ]
+   ],
+   "at_beat": [
+    0,
+    0,
+    1
+   ],
+   "say": [
+    "Do you know which tax slab you're in?",
+    "Here are the new regime slabs for this year."
+   ]
+  },
+  {
+   "type": "list",
+   "title": "NEW REGIME SLABS",
+   "row_offset": 1,
+   "rows": [
+    "Up to ₹4 lakh: nil",
+    "₹4–8 lakh: 5% · ₹8–12 lakh: 10%",
+    "₹12–16 lakh: 15% · ₹16–20 lakh: 20%",
+    "₹20–24 lakh: 25% · above: 30%"
+   ],
+   "say": [
+    "Here's how it works:",
+    "Up to four lakh, no tax.",
+    "Four to eight lakh, five percent. Eight to twelve, ten percent.",
+    "Twelve to sixteen, fifteen percent. Sixteen to twenty, twenty percent.",
+    "Twenty to twenty four, twenty five percent. Above that, thirty."
+   ]
+  },
+  {
+   "type": "stat",
+   "value": 1275000,
+   "fmt": "₹{}",
+   "label": "ZERO TAX FOR SALARIED",
+   "sub": "₹12 lakh rebate + ₹75,000 standard deduction",
+   "say": [
+    "With the rebate and the seventy five thousand standard deduction, salaried income up to twelve point seven five lakh pays no tax."
+   ]
+  },
+  {
+   "type": "card",
+   "tag": "BUDGET 2026",
+   "lines": [
+    [
+     "SLABS",
+     "w"
+    ],
+    [
+     "UNCHANGED",
+     "y"
+    ],
+    [
+     "FOR 2026-27",
+     "s"
+    ]
+   ],
+   "say": [
+    "Budget twenty twenty six kept these slabs unchanged."
+   ]
+  },
+  {
+   "type": "outro",
+   "say": [
+    "Save this, and follow HR Insider. General information only, not tax advice."
+   ]
+  }
+ ]
+}

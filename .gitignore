@@ -1,0 +1,6 @@
+__pycache__/
+*.music.wav
+scripts/fonts/
+scripts/lucide/
+scripts/navy/music.py
+scripts/navy/sfx.py

@@ -1,0 +1,113 @@
+{
+ "out_name": "Day 14 - Salary deductions 50 percent cap.mp4",
+ "music_seed": 10,
+ "end_title": [
+  "SALARY RULES",
+  "MADE SIMPLE"
+ ],
+ "disclaimer": "Educational only, not legal advice.",
+ "scenes": [
+  {
+   "type": "hook",
+   "icon": "wallet",
+   "tag": "PAYSLIP CHECK",
+   "lines": [
+    [
+     "SALARY",
+     "w"
+    ],
+    [
+     "CUT?",
+     "y"
+    ],
+    [
+     "KNOW THE 50% CAP",
+     "r"
+    ]
+   ],
+   "at_beat": [
+    0,
+    0,
+    1
+   ],
+   "say": [
+    "Seeing big deductions from your salary?",
+    "Know the fifty percent cap."
+   ]
+  },
+  {
+   "type": "stat",
+   "value": 50,
+   "fmt": "{}%",
+   "label": "MAX DEDUCTIONS PER WAGE PERIOD",
+   "sub": "Code on Wages, 2019 · Section 18(3)",
+   "say": [
+    "Under the Code on Wages, total deductions in a wage period cannot be more than fifty percent of your wages."
+   ]
+  },
+  {
+   "type": "list",
+   "title": "ALLOWED DEDUCTIONS",
+   "rows": [
+    "Income tax and PF",
+    "Fines and absence from duty",
+    "Recovery of advances and loans"
+   ],
+   "say": [
+    "And only deductions the law lists are allowed, such as:",
+    "income tax and PF,",
+    "fines and absence from duty,",
+    "and recovery of advances and loans."
+   ]
+  },
+  {
+   "type": "card",
+   "tag": "NOT ON THE LIST?",
+   "lines": [
+    [
+     "ASK",
+     "w"
+    ],
+    [
+     "WHY",
+     "y"
+    ],
+    [
+     "IN WRITING",
+     "s"
+    ]
+   ],
+   "at_beat": [
+    0,
+    0,
+    1
+   ],
+   "say": [
+    "A deduction the law doesn't allow can't be made.",
+    "If you see one, ask HR for the reason, in writing."
+   ]
+  },
+  {
+   "type": "list",
+   "title": "EVERY MONTH",
+   "numbered": true,
+   "rows": [
+    "List each deduction",
+    "Ask about anything unclear",
+    "Keep your payslips"
+   ],
+   "say": [
+    "Every month:",
+    "list each deduction on your payslip,",
+    "ask about anything unclear,",
+    "and keep your payslips."
+   ]
+  },
+  {
+   "type": "outro",
+   "say": [
+    "Save this, and follow HR Insider. Educational only, not legal advice."
+   ]
+  }
+ ]
+}
