@@ -153,6 +153,27 @@ def build(spec, out_dir):
             if sc.get("stamp"):
                 el.append(f'<div class="stamp" {A("stamp", beats[-1] + .6, .4)}>{e(sc["stamp"])}</div>')
             el.append('</div>')
+        elif typ == "doc":
+            el.append(f'<div class="doc" {A("tilt", s0, .8)}><div class="dhead"><span>{e(sc["title"])}</span><b>SAMPLE</b></div>'
+                      f'<div class="dsub">{e(sc.get("sub", ""))}</div>')
+            for ri, (lab, st, tone) in enumerate(sc["rows"]):
+                ab = sc.get("at_beat"); b = ab[ri] if ab else min(ri // 2, len(beats) - 1)
+                k = (ab[:ri].count(b) if ab else ri % 2)
+                at = beats[min(b, len(beats) - 1)] + 0.35 + 0.45 * k
+                el.append(f'<div class="drow" {A("slide", at, .5)}><span>{e(lab)}</span><i class="pill p{tone}">{e(st)}</i></div>')
+                sfx.append((at, "pop" if tone != "r" else "thud"))
+            el.append('</div>')
+        elif typ == "rehook":
+            el.append(f'<div class="flash" {A("flash", s0, .5)}></div>')
+            el.append(f'<div class="rtag" {A("pop", s0 + .05, .45)}>{e(sc.get("tag", "WAIT"))}</div><div class="rl">')
+            sfx += [(s0, "thud"), (s0 + .05, "click")]
+            for li, (txt, col) in enumerate(sc["lines"]):
+                ab = sc.get("at_beat", [0] * len(sc["lines"])); b = ab[li]; k = ab[:li].count(b)
+                at = beats[min(b, len(beats) - 1)] + (0.3 if b == 0 else 0.1) + 0.3 * k
+                cls = {"w": "hw", "y": "hy", "r": "hr", "s": "hs"}[col]
+                el.append(f'<div class="hline {cls}" {A("punch", at, .45)}>{e(txt)}</div>')
+                sfx.append((at, "swish" if col != "y" else "thud"))
+            el.append('</div>')
         elif typ == "outro":
             el.append(f'<div class="coin" {A("coin", s0, .9)}>HRI</div>')
             el.append('<div class="otitle">' + "".join(

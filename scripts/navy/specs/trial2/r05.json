@@ -1,0 +1,129 @@
+{
+ "out_name": "Trial 5 - Your 2027 hike may not come as a hike.mp4",
+ "music_seed": 25,
+ "handle": "@hrinsider.official",
+ "end_title": [
+  "COMMENT",
+  "YOUR SPLIT"
+ ],
+ "disclaimer": "Sources: Marsh (Dec 2026), EY Future of Pay 2026.",
+ "scenes": [
+  {
+   "type": "hook",
+   "icon": "wallet",
+   "tag": "PAY IN 2027",
+   "lines": [
+    [
+     "YOUR 2027 HIKE",
+     "w"
+    ],
+    [
+     "MAY NOT",
+     "y"
+    ],
+    [
+     "BE A HIKE",
+     "r"
+    ]
+   ],
+   "at_beat": [
+    0,
+    0,
+    1
+   ],
+   "say": [
+    "Your twenty twenty seven hike may not come as a hike.",
+    "Here's what companies are doing instead."
+   ]
+  },
+  {
+   "type": "stat",
+   "value": 9.0,
+   "fmt": "{}%",
+   "label": "AVERAGE HIKE FOR 2027",
+   "sub": "Marsh survey, 1,646 companies",
+   "say": [
+    "On paper, the average hike for twenty twenty seven is nine percent."
+   ]
+  },
+  {
+   "type": "rehook",
+   "tag": "BUT",
+   "lines": [
+    [
+     "THE AVERAGE",
+     "w"
+    ],
+    [
+     "HIDES",
+     "y"
+    ],
+    [
+     "THE REAL CHANGE",
+     "s"
+    ]
+   ],
+   "say": [
+    "But the average hides the real change."
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "BONUS PAYOUT",
+   "card_offset": 0,
+   "cards": [
+    {
+     "k": "TOP PERFORMERS",
+     "v": "120-150%",
+     "tone": "g"
+    },
+    {
+     "k": "AVERAGE",
+     "v": "60-80%",
+     "tone": "r"
+    }
+   ],
+   "say": [
+    "More of your pay is now variable. Top performers get a hundred and twenty to a hundred and fifty percent of their target bonus.",
+    "Average performers, just sixty to eighty."
+   ]
+  },
+  {
+   "type": "stat",
+   "value": 40,
+   "fmt": "{}%",
+   "label": "SKILL PREMIUM, UP TO",
+   "sub": "For AI, ML, cloud and cyber skills",
+   "say": [
+    "And skills now beat seniority. A I, cloud and cyber skills can earn up to a forty percent premium."
+   ]
+  },
+  {
+   "type": "card",
+   "tag": "DO THIS NOW",
+   "lines": [
+    [
+     "CHECK",
+     "w"
+    ],
+    [
+     "VARIABLE %",
+     "y"
+    ],
+    [
+     "OF YOUR CTC",
+     "s"
+    ]
+   ],
+   "say": [
+    "So check how much of your CTC is variable, before you accept any offer."
+   ]
+  },
+  {
+   "type": "outro",
+   "say": [
+    "Comment your fixed and variable split, and follow HR Insider."
+   ]
+  }
+ ]
+}

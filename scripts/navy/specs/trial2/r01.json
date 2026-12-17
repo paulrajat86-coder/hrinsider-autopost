@@ -1,0 +1,163 @@
+{
+ "out_name": "Trial 1 - BGV Decoded 1 - The report HR gets.mp4",
+ "music_seed": 21,
+ "handle": "@hrinsider.official",
+ "end_title": [
+  "PART 2",
+  "TOMORROW"
+ ],
+ "disclaimer": "Sources: AuthBridge (Feb 2026), Instahyre BGV guide. Sample report.",
+ "scenes": [
+  {
+   "type": "hook",
+   "icon": "file-search",
+   "tag": "BGV DECODED #1",
+   "lines": [
+    [
+     "THIS REPORT",
+     "w"
+    ],
+    [
+     "DECIDES",
+     "y"
+    ],
+    [
+     "YOUR OFFER",
+     "r"
+    ]
+   ],
+   "at_beat": [
+    0,
+    0,
+    1
+   ],
+   "say": [
+    "This is the report HR gets about you before you join.",
+    "And one line on it cancels offers."
+   ]
+  },
+  {
+   "type": "doc",
+   "title": "BACKGROUND CHECK",
+   "sub": "Candidate: You  ·  sample format",
+   "rows": [
+    [
+     "Identity",
+     "Verified",
+     "g"
+    ],
+    [
+     "Education",
+     "Verified",
+     "g"
+    ],
+    [
+     "Address",
+     "Verified",
+     "g"
+    ],
+    [
+     "Employment",
+     "Discrepancy",
+     "r"
+    ]
+   ],
+   "say": [
+    "A background check covers your identity, education and address,",
+    "and your past employment.",
+    "Each line comes back verified, or flagged."
+   ],
+   "at_beat": [
+    0,
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "type": "rehook",
+   "tag": "WAIT",
+   "lines": [
+    [
+     "THE LINE THAT",
+     "w"
+    ],
+    [
+     "FAILS MOST",
+     "y"
+    ],
+    [
+     "ISN'T A FAKE DEGREE",
+     "s"
+    ]
+   ],
+   "say": [
+    "But the line that fails most people isn't a fake degree."
+   ]
+  },
+  {
+   "type": "stat",
+   "value": 4.33,
+   "fmt": "{}%",
+   "label": "HIRES FLAGGED IN BGV",
+   "sub": "White-collar hires, H1 FY26",
+   "say": [
+    "AuthBridge flagged discrepancies in four point three percent of white collar hires, and employment checks were hit the most."
+   ]
+  },
+  {
+   "type": "card",
+   "tag": "WHAT HR CONFIRMS",
+   "lines": [
+    [
+     "YOUR TITLE",
+     "w"
+    ],
+    [
+     "EXACT DATES",
+     "y"
+    ],
+    [
+     "+ WHY YOU LEFT",
+     "s"
+    ]
+   ],
+   "say": [
+    "Your old company confirms your designation, and your exact joining and exit dates.",
+    "Sometimes, even why you left."
+   ],
+   "at_beat": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "type": "card",
+   "tag": "DO THIS TONIGHT",
+   "lines": [
+    [
+     "MATCH",
+     "w"
+    ],
+    [
+     "EVERY DATE",
+     "y"
+    ],
+    [
+     "TO YOUR EXIT LETTER",
+     "s"
+    ]
+   ],
+   "say": [
+    "So tonight, match every date on your resume to your relieving letter."
+   ]
+  },
+  {
+   "type": "outro",
+   "say": [
+    "Part two tomorrow: three resume dates that fail your BGV. Follow HR Insider so you don't miss it."
+   ]
+  }
+ ]
+}

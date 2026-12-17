@@ -38,6 +38,8 @@ function render(t){
     else if(k==='ring'){el.style.strokeDashoffset=1696.5*(1-cubic(p));}
     else if(k==='count'){const dc=(el.dataset.count.split('.')[1]||'').length;const v=+el.dataset.count*cubic(p);const n=dc?v.toFixed(dc):Math.round(v).toLocaleString('en-IN');el.textContent=el.dataset.fmt.replace('{}',n);}
     else if(k==='coin'){const q=spring(p);el.style.transform=`scale(${q}) rotateY(${(1-q)*180}deg)`;el.style.opacity=C(p*3);if(p>=1)el.style.transform=`scale(${1+.02*Math.sin(lt*3)})`;}
+    else if(k==='punch'){const q=back(p);el.style.transform=`scale(${1.6-.6*q})`;el.style.opacity=C(p*3);}
+    else if(k==='flash'){el.style.opacity=p<1?(1-p)*.55:0;}
     else if(k==='stamp'){const q=back(p);el.style.transform=`scale(${2-q}) rotate(${-15*q}deg)`;el.style.opacity=C(p*3);}
   });
   caps.forEach(c=>{const on=t>=+c.dataset.s&&t<+c.dataset.e;c.style.display=on?'block':'none';if(!on)return;

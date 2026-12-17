@@ -1,0 +1,123 @@
+{
+ "out_name": "Trial 2 - BGV Decoded 2 - 3 resume dates that fail BGV.mp4",
+ "music_seed": 22,
+ "handle": "@hrinsider.official",
+ "end_title": [
+  "SAVE THIS",
+  "BEFORE BGV"
+ ],
+ "disclaimer": "Sources: Instahyre BGV guide; EPFO service history guide.",
+ "scenes": [
+  {
+   "type": "hook",
+   "icon": "calendar-x",
+   "tag": "BGV DECODED #2",
+   "lines": [
+    [
+     "ONE WRONG",
+     "w"
+    ],
+    [
+     "MONTH",
+     "y"
+    ],
+    [
+     "CAN CANCEL YOUR OFFER",
+     "s"
+    ]
+   ],
+   "at_beat": [
+    0,
+    0,
+    1
+   ],
+   "say": [
+    "One wrong month on your resume can cancel your offer.",
+    "Check these three dates tonight."
+   ]
+  },
+  {
+   "type": "list",
+   "title": "3 DATES TO CHECK",
+   "rows": [
+    "Joining and exit dates",
+    "Gaps you didn't mention"
+   ],
+   "numbered": true,
+   "row_offset": 0,
+   "say": [
+    "Number one: joining and exit dates. If your resume says March, and HR's records say February, that's a discrepancy.",
+    "Number two: gaps you left out. Unexplained gaps can look like a hidden job, or a hidden termination."
+   ]
+  },
+  {
+   "type": "rehook",
+   "tag": "WAIT",
+   "lines": [
+    [
+     "NUMBER 3",
+     "w"
+    ],
+    [
+     "LOOKS LIKE",
+     "y"
+    ],
+    [
+     "MOONLIGHTING",
+     "r"
+    ]
+   ],
+   "say": [
+    "And number three can look like moonlighting."
+   ]
+  },
+  {
+   "type": "card",
+   "tag": "OVERLAPPING DATES",
+   "lines": [
+    [
+     "TWO JOBS,",
+     "w"
+    ],
+    [
+     "SAME MONTH",
+     "y"
+    ],
+    [
+     "= DUAL JOB FLAG",
+     "s"
+    ]
+   ],
+   "say": [
+    "If two employers report overlapping dates, the verifier sees two full time jobs at once."
+   ]
+  },
+  {
+   "type": "card",
+   "tag": "THE FIX",
+   "lines": [
+    [
+     "GET EXACT DATES",
+     "w"
+    ],
+    [
+     "FROM EPF",
+     "y"
+    ],
+    [
+     "SERVICE HISTORY",
+     "s"
+    ]
+   ],
+   "say": [
+    "The fix: download your EPF service history with your UAN. It shows each employer's joining and exit dates. Copy those exactly."
+   ]
+  },
+  {
+   "type": "outro",
+   "say": [
+    "Save this before your next BGV form, and follow HR Insider. Part three is coming."
+   ]
+  }
+ ]
+}
