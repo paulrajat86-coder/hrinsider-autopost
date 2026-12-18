@@ -1,0 +1,196 @@
+{
+ "out": "Day 18 - Which tax slab are you in.mp4",
+ "beats": [
+  {
+   "say": "Earning sixteen lakh? Your top tax rate is lower than you think.",
+   "scene": {
+    "type": "hook",
+    "bg": [
+     255,
+     210,
+     63
+    ],
+    "l1": "EARNING ₹16 LAKH?",
+    "l2": "YOUR SLAB IS 15%.",
+    "card": {
+     "kind": "doc",
+     "title": "New regime, tax year 2026-27",
+     "rows": [
+      [
+       "₹12-16 lakh",
+       "15%"
+      ],
+      [
+       "₹16-20 lakh",
+       "20%"
+      ],
+      [
+       "Above ₹24 lakh",
+       "30%"
+      ]
+     ],
+     "hi": 0,
+     "y": 720,
+     "scale": 1.3
+    }
+   }
+  },
+  {
+   "say": "What's the tax on your first four lakh? A, B, or C?",
+   "gap": 1.4,
+   "scene": {
+    "type": "quiz",
+    "q": "TAX ON THE FIRST ₹4 LAKH?",
+    "timer": true,
+    "cap_y": 1560,
+    "opts": [
+     [
+      "A",
+      "5%"
+     ],
+     [
+      "B",
+      "Nil"
+     ],
+     [
+      "C",
+      "10%"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "B. Nil. Then five percent from four to eight lakh.",
+   "scene": {
+    "type": "quiz",
+    "q": "TAX ON THE FIRST ₹4 LAKH?",
+    "reveal": "B",
+    "stamp": "IT'S B",
+    "cap_y": 1560,
+    "opts": [
+     [
+      "A",
+      "5%"
+     ],
+     [
+      "B",
+      "Nil"
+     ],
+     [
+      "C",
+      "10%"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Four to eight, five percent. Eight to twelve, ten. Twelve to sixteen, fifteen.",
+   "scene": {
+    "type": "card",
+    "title": "THE LOWER SLABS",
+    "sub": "new regime",
+    "card": {
+     "kind": "doc",
+     "title": "Slabs",
+     "rows": [
+      [
+       "Up to ₹4L",
+       "Nil"
+      ],
+      [
+       "₹4-8L",
+       "5%"
+      ],
+      [
+       "₹8-12L",
+       "10%"
+      ],
+      [
+       "₹12-16L",
+       "15%"
+      ]
+     ],
+     "hi": 3,
+     "y": 560
+    },
+    "cap_y": 1500,
+    "char": "m"
+   }
+  },
+  {
+   "say": "Sixteen to twenty, twenty percent. Twenty to twenty four, twenty five. Above that, thirty.",
+   "scene": {
+    "type": "card",
+    "title": "THE TOP SLABS",
+    "sub": "new regime",
+    "card": {
+     "kind": "doc",
+     "title": "Slabs",
+     "rows": [
+      [
+       "₹16-20L",
+       "20%"
+      ],
+      [
+       "₹20-24L",
+       "25%"
+      ],
+      [
+       "Above ₹24L",
+       "30%"
+      ]
+     ],
+     "hi": 2,
+     "y": 560
+    },
+    "cap_y": 1500,
+    "char": "w",
+    "char_x": 860,
+    "bg": [
+     255,
+     210,
+     63
+    ]
+   }
+  },
+  {
+   "say": "But wait. Up to twelve point seven five lakh, you may pay nothing.",
+   "scene": {
+    "type": "rehook",
+    "word": "WAIT.",
+    "sub": "you may pay nothing",
+    "cap_y": 1100,
+    "char": "m"
+   }
+  },
+  {
+   "say": "With the rebate and the standard deduction, salary up to twelve point seven five lakh pays no tax.",
+   "scene": {
+    "type": "stat",
+    "title": "ZERO TAX UP TO",
+    "count": [
+     0,
+     12.75
+    ],
+    "fmt": "₹{} LAKH",
+    "sub": "salaried, new regime",
+    "cap_y": 1180,
+    "src": "Budget 2026 kept slabs unchanged",
+    "dec": 2,
+    "nsize": 240,
+    "char": "w"
+   }
+  },
+  {
+   "say": "Which slab are you in? Comment it below. Follow HR Insider.",
+   "scene": {
+    "type": "cta",
+    "l1": "YOUR SLAB?",
+    "l2": "Comment it below",
+    "word": "15% slab",
+    "reply": "Same",
+    "cap_y": 1480
+   }
+  }
+ ]
+}
