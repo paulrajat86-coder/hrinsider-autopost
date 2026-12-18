@@ -1,0 +1,165 @@
+{
+ "out": "29 Dec 7.30 PM - 3 career moves before January.mp4",
+ "beats": [
+  {
+   "say": "Do these three things before January, or start twenty twenty seven behind.",
+   "scene": {
+    "type": "hook",
+    "bg": [
+     27,
+     53,
+     214
+    ],
+    "dark": true,
+    "l1": "DO THIS BEFORE",
+    "l2": "JANUARY",
+    "c2": [
+     255,
+     210,
+     63
+    ],
+    "card": {
+     "kind": "calendar",
+     "cal": [
+      "1",
+      "JANUARY",
+      "3 moves first"
+     ],
+     "y": 720
+    }
+   }
+  },
+  {
+   "say": "When do many job switches start? A or B?",
+   "gap": 1.4,
+   "scene": {
+    "type": "quiz",
+    "q": "WHEN DO MOST SWITCHES START?",
+    "timer": true,
+    "cap_y": 1560,
+    "opts": [
+     [
+      "A",
+      "January to March"
+     ],
+     [
+      "B",
+      "Before Diwali"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "A. January to March. Seventy one percent of employers plan to hire this quarter.",
+   "scene": {
+    "type": "quiz",
+    "q": "WHEN DO MOST SWITCHES START?",
+    "reveal": "A",
+    "stamp": "IT'S A",
+    "cap_y": 1560,
+    "opts": [
+     [
+      "A",
+      "January to March"
+     ],
+     [
+      "B",
+      "Before Diwali"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "One. Update your CV while you still remember this year's results.",
+   "scene": {
+    "type": "card",
+    "title": "1. UPDATE YOUR CV",
+    "sub": "add this year's results",
+    "card": {
+     "kind": "doc",
+     "title": "Add to your CV",
+     "rows": [
+      [
+       "Projects shipped",
+       "Add"
+      ],
+      [
+       "Results, with numbers",
+       "Add"
+      ],
+      [
+       "New tools learned",
+       "Add"
+      ]
+     ],
+     "hi": 1,
+     "y": 560
+    },
+    "cap_y": 1500,
+    "char": "m"
+   }
+  },
+  {
+   "say": "Two. Check your market value against current openings.",
+   "scene": {
+    "type": "card",
+    "title": "2. CHECK YOUR VALUE",
+    "sub": "your pay vs the market",
+    "card": {
+     "kind": "pill",
+     "pill": [
+      "Your CTC",
+      "Market for your role"
+     ],
+     "y": 600
+    },
+    "cap_y": 1500,
+    "char": "m",
+    "bg": [
+     255,
+     210,
+     63
+    ],
+    "char_x": 860
+   }
+  },
+  {
+   "say": "But wait. Number three is what makes it stick.",
+   "scene": {
+    "type": "rehook",
+    "word": "WAIT.",
+    "sub": "#3 makes it stick",
+    "cap_y": 1100,
+    "char": "w"
+   }
+  },
+  {
+   "say": "Three. Pick one big goal, and tell someone.",
+   "scene": {
+    "type": "card",
+    "title": "3. SET ONE GOAL",
+    "sub": "and tell someone",
+    "card": {
+     "kind": "bubble",
+     "from": "Mentor",
+     "text": "What's your one goal for 2027?",
+     "who": "w",
+     "y": 600
+    },
+    "cap_y": 1500,
+    "char": "m"
+   }
+  },
+  {
+   "say": "What's your one career goal for twenty twenty seven? Comment it. Follow HR Insider.",
+   "scene": {
+    "type": "cta",
+    "l1": "YOUR ONE GOAL?",
+    "l2": "Comment it below",
+    "word": "Lead a team",
+    "reply": "Switch to product",
+    "cap_y": 1480
+   }
+  }
+ ]
+}
