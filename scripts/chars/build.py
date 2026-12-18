@@ -529,14 +529,14 @@ def sc_board(s):
         face = "m" if (k == hi and s.get("face", True)) else None
         els.append(E(P(prop_row(r, k == hi, k, s.get("badge", "Shortlisted") if k == hi else None, face)),
                      500, 640 + k * 125, A("pop", t=0.25 + 0.15 * k, flash=(k == hi))))
-    els.append(E(actor("w", 0.95), 860, bottom_top("w", 0.95, 40), A("slide", fx=500, d=0.5)))
+    els.append(E(actor("w", 0.95), 950, bottom_top("w", 0.95, 40), A("slide", fx=500, d=0.5)))
     return "board", "dark", els, {"sfx": [(0.25 + 0.15 * k, "click") for k in range(len(rows[:4]))]}
 
 def sc_evening(s):
     els = [E(actor("w", 0.78, blur=2, tint=((60, 30, 20), 0.15)), 880, bottom_top("w", 0.78, 140), A("drift", dx=-6)),
            E(actor("m", 1.0, tint=((60, 30, 20), 0.12)), 420, bottom_top("m", 1.0, 40), A("drift", dx=10)),
            E(P(prop_box()), 430, 1460, A("slide", fy=500, d=0.45))]
-    if s.get("timeline"): els.append(E(P(prop_timeline(s["timeline"], s.get("caption", ""))), 540, 470, A("pop", t=0.4)))
+    if s.get("timeline"): els.append(E(P(prop_timeline(s["timeline"], s.get("caption", ""), s.get("red_last", True))), 540, 470, A("pop", t=0.4)))
     if s.get("calendar"): els.append(E(P(prop_calendar(*s["calendar"])), 760, 430, A("pop", t=0.4)))
     if s.get("stat"): els.append(E(P(prop_stat(*s["stat"])), 540, 450, A("pop", t=0.4)))
     return "evening", "dark", els, {"sfx": [(0.0, "whoosh")]}
