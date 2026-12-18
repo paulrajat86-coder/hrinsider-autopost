@@ -1,0 +1,171 @@
+{
+ "out": "Day 13 - Appointment letter is now mandatory.mp4",
+ "beats": [
+  {
+   "say": "Joined without an appointment letter? Your employer now has to give you one.",
+   "scene": {
+    "type": "hook",
+    "bg": [
+     255,
+     210,
+     63
+    ],
+    "l1": "NO APPOINTMENT",
+    "l2": "LETTER?",
+    "card": {
+     "kind": "doc",
+     "title": "Appointment letter",
+     "rows": [
+      [
+       "Designation",
+       "Must show"
+      ],
+      [
+       "Category",
+       "Must show"
+      ],
+      [
+       "Wages",
+       "Must show"
+      ]
+     ],
+     "hi": 2,
+     "y": 720,
+     "scale": 1.3
+    }
+   }
+  },
+  {
+   "say": "Is your offer letter the same as an appointment letter? A or B?",
+   "gap": 1.4,
+   "scene": {
+    "type": "quiz",
+    "q": "OFFER LETTER = APPOINTMENT?",
+    "timer": true,
+    "cap_y": 1560,
+    "opts": [
+     [
+      "A",
+      "Yes, same thing"
+     ],
+     [
+      "B",
+      "No, different"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "B. The offer shows what was offered. The appointment letter records your actual terms.",
+   "scene": {
+    "type": "quiz",
+    "q": "OFFER LETTER = APPOINTMENT?",
+    "reveal": "B",
+    "stamp": "IT'S B",
+    "cap_y": 1560,
+    "opts": [
+     [
+      "A",
+      "Yes, same thing"
+     ],
+     [
+      "B",
+      "No, different"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Under the new labour codes, every employee must get one, in writing.",
+   "scene": {
+    "type": "card",
+    "title": "IT'S MANDATORY",
+    "sub": "for every employee",
+    "card": {
+     "kind": "pill",
+     "pill": [
+      "Optional",
+      "Mandatory"
+     ],
+     "y": 600
+    },
+    "cap_y": 1500,
+    "char": "m"
+   }
+  },
+  {
+   "say": "It must show your designation, category, wages and social security benefits.",
+   "scene": {
+    "type": "card",
+    "title": "IT MUST SHOW",
+    "sub": "4 things",
+    "card": {
+     "kind": "doc",
+     "title": "Your appointment letter",
+     "rows": [
+      [
+       "Designation",
+       "Yes"
+      ],
+      [
+       "Category of employment",
+       "Yes"
+      ],
+      [
+       "Wages",
+       "Yes"
+      ],
+      [
+       "Social security",
+       "Yes"
+      ]
+     ],
+     "hi": 2,
+     "y": 560
+    },
+    "cap_y": 1500,
+    "char": "w",
+    "char_x": 860,
+    "bg": [
+     255,
+     210,
+     63
+    ]
+   }
+  },
+  {
+   "say": "But wait. Don't have one? Here's what to do.",
+   "scene": {
+    "type": "rehook",
+    "word": "WAIT.",
+    "sub": "don't have one?",
+    "cap_y": 1100,
+    "char": "m"
+   }
+  },
+  {
+   "say": "Ask HR by email, check the pay matches your offer, and keep a signed copy.",
+   "scene": {
+    "type": "list",
+    "title": "DO THIS",
+    "items": [
+     "Ask HR for it, by email",
+     "Check pay matches your offer",
+     "Keep a signed copy"
+    ],
+    "cap_y": 1300
+   }
+  },
+  {
+   "say": "Did you get one when you joined? Comment yes or no. Follow HR Insider.",
+   "scene": {
+    "type": "cta",
+    "l1": "DID YOU GET ONE?",
+    "l2": "Comment yes or no",
+    "word": "Never got one",
+    "reply": "Same",
+    "cap_y": 1480
+   }
+  }
+ ]
+}
