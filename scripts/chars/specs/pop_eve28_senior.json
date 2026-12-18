@@ -1,0 +1,162 @@
+{
+ "out": "28 Dec 7.30 PM - 1 senior or 2 juniors plus AI.mp4",
+ "beats": [
+  {
+   "say": "One senior, or two juniors plus AI? Some companies are doing this maths right now.",
+   "scene": {
+    "type": "hook",
+    "bg": [
+     14,
+     14,
+     18
+    ],
+    "dark": true,
+    "l1": "1 SENIOR =",
+    "l2": "2 JUNIORS + AI?",
+    "c2": [
+     255,
+     210,
+     63
+    ],
+    "card": {
+     "kind": "doc",
+     "title": "Cost plan (example)",
+     "rows": [
+      [
+       "1 senior",
+       "₹30L"
+      ],
+      [
+       "2 juniors",
+       "₹20L"
+      ],
+      [
+       "AI tools",
+       "₹2L"
+      ]
+     ],
+     "hi": 0,
+     "y": 720,
+     "scale": 1.3
+    },
+    "char": "m"
+   }
+  },
+  {
+   "say": "Who's usually first on that list? A or B?",
+   "gap": 1.4,
+   "scene": {
+    "type": "quiz",
+    "q": "WHO GETS CUT FIRST?",
+    "timer": true,
+    "cap_y": 1560,
+    "opts": [
+     [
+      "A",
+      "High pay, low impact"
+     ],
+     [
+      "B",
+      "The newest joiner"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Often A. High pay, with impact nobody can see.",
+   "scene": {
+    "type": "quiz",
+    "q": "WHO GETS CUT FIRST?",
+    "reveal": "A",
+    "stamp": "IT'S A",
+    "cap_y": 1560,
+    "opts": [
+     [
+      "A",
+      "High pay, low impact"
+     ],
+     [
+      "B",
+      "The newest joiner"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "And nobody says layoff. They call it restructuring.",
+   "scene": {
+    "type": "card",
+    "title": "NOBODY SAYS LAYOFF",
+    "sub": "they say restructuring",
+    "card": {
+     "kind": "pill",
+     "pill": [
+      "Layoff",
+      "'Restructuring'"
+     ],
+     "y": 600
+    },
+    "cap_y": 1500,
+    "char": "m"
+   }
+  },
+  {
+   "say": "But wait. You can make the maths work for you.",
+   "scene": {
+    "type": "rehook",
+    "word": "WAIT.",
+    "sub": "make the maths work for you",
+    "cap_y": 1100,
+    "char": "w"
+   }
+  },
+  {
+   "say": "Be the person who uses AI best on your team.",
+   "scene": {
+    "type": "card",
+    "title": "1. USE AI BEST",
+    "sub": "be the multiplier",
+    "card": {
+     "kind": "pill",
+     "pill": [
+      "Fear AI",
+      "Lead with AI"
+     ],
+     "y": 600
+    },
+    "cap_y": 1500,
+    "char": "m",
+    "bg": [
+     255,
+     210,
+     63
+    ],
+    "char_x": 860
+   }
+  },
+  {
+   "say": "Use AI better than anyone, own a number the business cares about, and grow your juniors.",
+   "scene": {
+    "type": "list",
+    "title": "STAY VALUABLE",
+    "items": [
+     "Use AI better than anyone",
+     "Own a business number",
+     "Grow your juniors"
+    ],
+    "cap_y": 1300
+   }
+  },
+  {
+   "say": "Would your company do this maths? Comment yes or no. Follow HR Insider.",
+   "scene": {
+    "type": "cta",
+    "l1": "WOULD YOURS?",
+    "l2": "Comment yes or no",
+    "word": "Already doing it",
+    "reply": "Same",
+    "cap_y": 1480
+   }
+  }
+ ]
+}
