@@ -242,6 +242,7 @@ def sc_cta(fr, lt, dur, s):
 CARD_SCALE = {"bubble": 1.5, "pill": 1.4, "calendar": 1.25, "stat": 1.0, "doc": 1.0, "compare": 1.0}
 def card_layer(c):
     im = _card_layer(c); f = c.get("scale", CARD_SCALE[c["kind"]])
+    f = min(f, 1020 / im.width)
     if f != 1: im = im.resize((int(im.width * f), int(im.height * f)), Image.LANCZOS)
     return im
 def _card_layer(c):
@@ -298,8 +299,13 @@ def sc_stat(fr, lt, dur, s):
     a, b_ = s["count"]; fmt = s.get("fmt", "{}")
     p = ease_out((lt - 0.1) / 0.9)
     v = a + (b_ - a) * p
-    txt = fmt.format(("{:.%df}" % s.get("dec", 0)).format(v))
-    lay = rgba_np(stroke_text(txt, YEL, 300, 12, BLACK, maxw=1000))
+    if s.get("inr"):
+        n = str(int(round(v))); h, t = n[:-3], n[-3:]
+        while len(h) > 2: t = h[-2:] + "," + t; h = h[:-2]
+        num = (h + "," + t) if h else t
+    else: num = ("{:.%df}" % s.get("dec", 0)).format(v)
+    txt = fmt.format(num)
+    lay = rgba_np(stroke_text(txt, YEL, s.get("nsize", 300), 12, BLACK, maxw=1000))
     paste(fr, lay, W / 2, 560, scale=1 + 0.08 * (1 - ease_out((lt - 1.0) / 0.2)) if lt > 1.0 else 1)
     u = L(("sts", s["sub"]), lambda: big_text(s["sub"], WHITE, 64, maxw=940))
     if lt > 0.6: paste(fr, u, W / 2, 920, alpha=ease_out((lt - 0.6) / 0.15))
