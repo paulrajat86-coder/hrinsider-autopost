@@ -10,6 +10,7 @@ from build import (W, H, FPS, BLUE, YEL, NAVY, INK, RED, GREEN, font, ease_out, 
                    rgba_np, paste, actor, bottom_top, prop_doc, prop_bubble, text_layer, end_card, HANDLE)
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+B.MAN = Image.open(os.path.join(HERE, 'man2_cut.png')).convert('RGBA')
 WHITE = (255, 255, 255); CREAM = (250, 246, 236); BLACK = (14, 14, 18)
 SPEED = 1.15
 
@@ -103,7 +104,7 @@ def sc_hook_payslip(fr, lt, dur, s):
     doc = L(("hkdoc", json.dumps(s["doc"])), lambda: prop_doc(s["doc"]["title"], s["doc"]["rows"], s["doc"].get("hi")))
     paste(fr, doc, W / 2, 700 + 6 * math.sin(lt * 2))
     m = actor("m", 0.62)
-    paste(fr, m, 860, H - 1376 * 0.62 + 60)
+    paste(fr, m, 860, bottom_top('m', 0.62, 20))
     return False
 
 def sc_title(fr, lt, dur, s):
@@ -179,7 +180,7 @@ def sc_payslip(fr, lt, dur, s):
     if lt > 1.3:
         st = L(("psst", s["stamp"]), lambda: B.prop_stamp(s["stamp"], RED))
         x = lt - 1.3; paste(fr, st, W / 2, 1000, scale=1 + 1.0 * (1 - ease_out(x / 0.15)), alpha=ease_out(x / 0.08))
-    paste(fr, actor("m", 0.55, tint=((200, 40, 40), 0.08)), 220, H - 1376 * 0.55 + 40)
+    paste(fr, actor("m", 0.55, tint=((200, 40, 40), 0.08)), 220, bottom_top('m', 0.55, 20))
     return False
 
 def sc_rehook(fr, lt, dur, s):

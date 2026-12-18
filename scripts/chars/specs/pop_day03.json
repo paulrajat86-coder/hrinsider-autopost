@@ -113,32 +113,45 @@
   {
    "say": "Old tax regime? HR asks for these every January.",
    "scene": {
-    "type": "photo",
-    "img": "scenes/hand_sheet_desk.png",
+    "type": "title",
+    "bg": [
+     250,
+     246,
+     236
+    ],
+    "dark": false,
     "lines": [
      [
       "EVERY JANUARY",
-      [
-       255,
-       255,
-       255
-      ]
-     ],
-     [
-      "HR ASKS FOR PROOFS",
       [
        17,
        17,
        20
       ]
+     ],
+     [
+      "HR ASKS FOR",
+      [
+       27,
+       53,
+       214
+      ]
+     ],
+     [
+      "PROOFS",
+      [
+       235,
+       50,
+       62
+      ]
      ]
     ],
-    "box": [
-     255,
-     210,
-     63
-    ],
-    "cap_y": 1700
+    "y": 260,
+    "size": 140,
+    "char": "w",
+    "char_scale": 0.85,
+    "char_x": 540,
+    "cap_y": 800
    }
   },
   {
