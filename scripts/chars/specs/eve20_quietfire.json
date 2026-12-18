@@ -1,0 +1,19 @@
+{"out": "20 Dec eve - Is your company quietly firing you.mp4",
+ "beats": [
+  {"say": "Nobody told you you're on the way out. But the signs are already there.", "small": "nobody told you, but the signs are", "big": "Already there",
+   "scene": {"type": "file", "folder": "EMPLOYEE FILE", "sticky": ["EXIT", "PLAN"]}},
+  {"say": "Sign one. Your meetings quietly vanish.", "small": "sign one: your meetings", "big": "Vanish",
+   "scene": {"type": "chat", "from": "Calendar", "from_who": "hr", "text": "Weekly team sync: you were removed from this event."}},
+  {"say": "Sign two. Your best projects get taken off your plate.", "small": "sign two: projects get", "big": "Reassigned",
+   "scene": {"type": "board", "title": "Q1 projects", "rows": ["Client launch · moved", "Migration · moved", "You"], "badge": "No projects"}},
+  {"say": "Sign three. Every chat turns into a just to recap email.", "small": "sign three: every chat becomes", "big": "\"Just to recap\"",
+   "scene": {"type": "doc", "who": "m", "title": "Re: Just to recap", "rows": [["To", "You"], ["CC", "HR, Skip manager"], ["Subject", "Documenting our discussion"]], "hi": 1}},
+  {"say": "That's a paper trail.", "small": "that's a", "big": "Paper trail", "hl": true,
+   "scene": {"type": "dark", "danger": true, "idcard": ["Employee file", "Performance notes"], "stamp": "DOCUMENTED"}},
+  {"say": "Why do it quietly? Because if you resign, they skip the severance and the hard questions.", "small": "if you resign, they skip the", "big": "Severance",
+   "scene": {"type": "meeting", "papers": ["RESIGNATION", "SEVERANCE"]}},
+  {"say": "So start documenting your own wins, in writing. And update your resume now, not later.", "small": "keep your own", "big": "Records",
+   "scene": {"type": "check", "title": "Protect yourself", "items": ["Save your wins in writing", "Keep copies of key emails", "Update your resume now"], "who": "m"}},
+  {"say": "How many of these signs have you seen? Comment the number.", "small": "how many have you seen?", "big": "Comment", "hl": true,
+   "scene": {"type": "cta", "word": "2 of 3", "reply": "Same at my company"}}
+ ]}
