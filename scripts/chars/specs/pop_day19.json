@@ -1,0 +1,144 @@
+{
+ "out": "Day 19 - HRA 50 percent in 4 more cities.mp4",
+ "beats": [
+  {
+   "say": "Live in Bengaluru, Hyderabad, Pune or Ahmedabad? Your HRA limit just went up.",
+   "scene": {
+    "type": "hook",
+    "bg": [
+     255,
+     210,
+     63
+    ],
+    "l1": "BENGALURU? PUNE?",
+    "l2": "YOUR HRA WENT UP.",
+    "card": {
+     "kind": "compare",
+     "cards": [
+      "Before",
+      "40%",
+      "From April 2026",
+      "50%"
+     ],
+     "y": 720
+    }
+   }
+  },
+  {
+   "say": "Which city now gets the fifty percent limit? A, B, or C?",
+   "gap": 1.4,
+   "scene": {
+    "type": "quiz",
+    "q": "WHICH CITY IS NEW ON THE 50% LIST?",
+    "timer": true,
+    "cap_y": 1560,
+    "opts": [
+     [
+      "A",
+      "Jaipur"
+     ],
+     [
+      "B",
+      "Pune"
+     ],
+     [
+      "C",
+      "Lucknow"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "B. Pune. Plus Bengaluru, Hyderabad and Ahmedabad.",
+   "scene": {
+    "type": "quiz",
+    "q": "WHICH CITY IS NEW ON THE 50% LIST?",
+    "reveal": "B",
+    "stamp": "IT'S B",
+    "cap_y": 1560,
+    "opts": [
+     [
+      "A",
+      "Jaipur"
+     ],
+     [
+      "B",
+      "Pune"
+     ],
+     [
+      "C",
+      "Lucknow"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Eight cities now get fifty percent. All others, forty.",
+   "scene": {
+    "type": "card",
+    "title": "50% HRA CITIES",
+    "sub": "8 cities now",
+    "card": {
+     "kind": "doc",
+     "title": "50% HRA limit",
+     "rows": [
+      [
+       "Delhi, Mumbai",
+       "Yes"
+      ],
+      [
+       "Chennai, Kolkata",
+       "Yes"
+      ],
+      [
+       "Bengaluru, Hyderabad",
+       "New"
+      ],
+      [
+       "Pune, Ahmedabad",
+       "New"
+      ]
+     ],
+     "hi": 2,
+     "y": 560
+    },
+    "cap_y": 1500,
+    "char": "m"
+   }
+  },
+  {
+   "say": "But wait. This only helps on the old regime.",
+   "scene": {
+    "type": "rehook",
+    "word": "WAIT.",
+    "sub": "old regime only",
+    "cap_y": 1100,
+    "char": "w"
+   }
+  },
+  {
+   "say": "And you must now disclose if your landlord is a relative. Keep rent receipts and the agreement.",
+   "scene": {
+    "type": "list",
+    "title": "REMEMBER",
+    "items": [
+     "HRA: old regime only",
+     "Disclose landlord relationship",
+     "Keep receipts + rent agreement"
+    ],
+    "cap_y": 1300
+   }
+  },
+  {
+   "say": "Does your city make the list? Comment your city. Follow HR Insider.",
+   "scene": {
+    "type": "cta",
+    "l1": "YOUR CITY?",
+    "l2": "Comment your city",
+    "word": "Pune, finally",
+    "reply": "Bengaluru",
+    "cap_y": 1480
+   }
+  }
+ ]
+}
