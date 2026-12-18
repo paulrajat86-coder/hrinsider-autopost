@@ -11,6 +11,12 @@ from build import (W, H, FPS, BLUE, YEL, NAVY, INK, RED, GREEN, font, ease_out, 
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 B.MAN = Image.open(os.path.join(HERE, 'man2_cut.png')).convert('RGBA')
+def _face_thumb(who="m", size=110):
+    src = B.MAN.crop((300, 20, 620, 340)) if who == "m" else B.WOMAN.crop((140, 170, 560, 590))
+    im = src.resize((size, size), Image.LANCZOS)
+    m = Image.new("L", (size, size), 0); ImageDraw.Draw(m).ellipse([0, 0, size - 1, size - 1], fill=255)
+    b = Image.new("RGBA", (size, size), (220, 224, 230, 255)); b.alpha_composite(im); b.putalpha(m); return b
+B.face_thumb = _face_thumb
 WHITE = (255, 255, 255); CREAM = (250, 246, 236); BLACK = (14, 14, 18)
 SPEED = 1.15
 
@@ -190,18 +196,20 @@ def sc_rehook(fr, lt, dur, s):
     paste(fr, lay, W / 2 + 14 * math.sin(lt * 70) * max(0, 1 - lt / 0.3), 560, scale=1 + 0.6 * (1 - ease_out(lt / 0.15)))
     sub = L(("rhs", s["sub"]), lambda: big_text(s["sub"], INK, 90))
     if lt > 0.3: paste(fr, sub, W / 2, 900, alpha=ease_out((lt - 0.3) / 0.15))
-    paste(fr, actor("w", 0.7), 540, bottom_top("w", 0.7, 60) + 200 * (1 - ease_out(lt / 0.35)))
+    who = s.get("char", "w")
+    paste(fr, actor(who, 0.7), 540, bottom_top(who, 0.7, 60) + 200 * (1 - ease_out(lt / 0.35)))
     return False
 
 def sc_refund(fr, lt, dur, s):
-    fr[:] = bgc(BLUE)
+    fr[:] = bgc(tuple(s.get("bg", BLUE)))
     t = L(("rf", s["title"]), lambda: big_text(s["title"], WHITE, 130))
     paste(fr, t, W / 2, 230, scale=1 + 0.4 * (1 - ease_out(lt / 0.15)))
     if s.get("sub"):
         u = L(("rfs", s["sub"]), lambda: big_text(s["sub"], YEL, 110))
         if lt > 0.25: paste(fr, u, W / 2, 400, alpha=ease_out((lt - 0.25) / 0.1))
-    paste(fr, actor("m", 0.82), 560, bottom_top("m", 0.82, 30) + 250 * (1 - ease_out(lt / 0.4)))
-    n = L(("rfn", s["notif"][1]), lambda: prop_bubble(s["notif"][0], s["notif"][1], "bank"))
+    who = s.get("char", "m")
+    paste(fr, actor(who, 0.82), 560, bottom_top(who, 0.82, 30) + 250 * (1 - ease_out(lt / 0.4)))
+    n = L(("rfn", s["notif"][1]), lambda: prop_bubble(s["notif"][0], s["notif"][1], s["notif"][2] if len(s["notif"]) > 2 else "bank"))
     x = lt - 0.6
     if x > 0: paste(fr, n, W / 2, 700 - 120 * (1 - ease_out(x / 0.3)), alpha=ease_out(x / 0.15))
     return True
@@ -230,7 +238,79 @@ def sc_cta(fr, lt, dur, s):
     paste(fr, actor("m", 0.72), 790, bottom_top("m", 0.72, 30))
     return False
 
-SC = dict(hook_payslip=sc_hook_payslip, title=sc_title, quiz=sc_quiz, photo=sc_photo, payslip=sc_payslip,
+
+CARD_SCALE = {"bubble": 1.5, "pill": 1.4, "calendar": 1.25, "stat": 1.0, "doc": 1.0, "compare": 1.0}
+def card_layer(c):
+    im = _card_layer(c); f = c.get("scale", CARD_SCALE[c["kind"]])
+    if f != 1: im = im.resize((int(im.width * f), int(im.height * f)), Image.LANCZOS)
+    return im
+def _card_layer(c):
+    k = c["kind"]
+    if k == "doc": return prop_doc(c["title"], c["rows"], c.get("hi"))
+    if k == "bubble": return prop_bubble(c["from"], c["text"], c.get("who", "w"))
+    if k == "stat": return B.prop_stat(c["value"], c["label"], c.get("sub"))
+    if k == "compare": return B.prop_compare(*c["cards"])
+    if k == "pill": return B.prop_pill(*c["pill"])
+    if k == "calendar": return B.prop_calendar(*c["cal"])
+    raise ValueError(k)
+
+def sc_hook(fr, lt, dur, s):
+    bg = tuple(s.get("bg", YEL)); fr[:] = bgc(bg)
+    dark = s.get("dark", False)
+    sh = 18 * max(0, 1 - lt / 0.35) * math.sin(lt * 80)
+    t1 = L(("hk1", s["l1"], bg), lambda: big_text(s["l1"], tuple(s.get("c1", INK if not dark else WHITE)), 120))
+    t2 = L(("hk2", s["l2"]), lambda: stroke_text(s["l2"], tuple(s.get("c2", RED)), 190, 10, BLACK, maxw=940))
+    paste(fr, t1, W / 2 + sh, 250)
+    paste(fr, t2, W / 2 - sh, 390, scale=1 + 0.06 * max(0, 1 - lt / 0.3))
+    if s.get("card"):
+        cl = L(("hkc", json.dumps(s["card"])), lambda: card_layer(s["card"]))
+        x = lt - s["card"].get("t", 0)
+        if x >= 0: paste(fr, cl, W / 2, s["card"].get("y", 700) + 6 * math.sin(lt * 2), alpha=1 if s["card"].get("t", 0) == 0 else ease_out(x / 0.15))
+    who = s.get("char", "m")
+    if who:
+        sc_ = s.get("char_scale", 0.62)
+        paste(fr, actor(who, sc_), s.get("char_x", 860), bottom_top(who, sc_, 20))
+    return dark
+
+def sc_card(fr, lt, dur, s):
+    bg = tuple(s.get("bg", CREAM)); fr[:] = bgc(bg); dark = s.get("dark", False)
+    t = L(("cdt", s["title"], bg), lambda: big_text(s["title"], tuple(s.get("tc", INK if not dark else YEL)), s.get("size", 120)))
+    paste(fr, t, W / 2, 230, scale=1 + 0.4 * (1 - ease_out(lt / 0.15)))
+    if s.get("sub"):
+        u = L(("cds", s["sub"]), lambda: big_text(s["sub"], tuple(s.get("sc", BLUE if not dark else WHITE)), 90))
+        if lt > 0.2: paste(fr, u, W / 2, 390, alpha=ease_out((lt - 0.2) / 0.1))
+    cl = L(("cdc", json.dumps(s["card"])), lambda: card_layer(s["card"]))
+    x = lt - 0.3
+    if x > 0: paste(fr, cl, W / 2, s["card"].get("y", 560), scale=0.85 + 0.15 * back_out(x / 0.3), alpha=ease_out(x / 0.15))
+    if s.get("stamp") and lt > 1.2:
+        st = L(("cdst", s["stamp"]), lambda: B.prop_stamp(s["stamp"], RED if not s.get("good") else GREEN))
+        x = lt - 1.2; paste(fr, st, W / 2, s.get("stamp_y", 1050), scale=1 + 1.0 * (1 - ease_out(x / 0.15)), alpha=ease_out(x / 0.08))
+    who = s.get("char")
+    if who:
+        sc_ = s.get("char_scale", 0.6)
+        paste(fr, actor(who, sc_), s.get("char_x", 220), bottom_top(who, sc_, 20) + 200 * (1 - ease_out(lt / 0.35)))
+    return dark
+
+def sc_stat(fr, lt, dur, s):
+    bg = tuple(s.get("bg", BLUE)); fr[:] = bgc(bg)
+    t = L(("stt", s["title"]), lambda: big_text(s["title"], WHITE, 100))
+    paste(fr, t, W / 2, 300)
+    a, b_ = s["count"]; fmt = s.get("fmt", "{}")
+    p = ease_out((lt - 0.1) / 0.9)
+    v = a + (b_ - a) * p
+    txt = fmt.format(("{:.%df}" % s.get("dec", 0)).format(v))
+    lay = rgba_np(stroke_text(txt, YEL, 300, 12, BLACK, maxw=1000))
+    paste(fr, lay, W / 2, 560, scale=1 + 0.08 * (1 - ease_out((lt - 1.0) / 0.2)) if lt > 1.0 else 1)
+    u = L(("sts", s["sub"]), lambda: big_text(s["sub"], WHITE, 64, maxw=940))
+    if lt > 0.6: paste(fr, u, W / 2, 920, alpha=ease_out((lt - 0.6) / 0.15))
+    if s.get("src"):
+        r = L(("stsrc", s["src"]), lambda: text_layer(s["src"], font("Inter.ttf", 34, "SemiBold"), (200, 210, 255)))
+        paste(fr, r, W / 2, 1030)
+    who = s.get("char")
+    if who: paste(fr, actor(who, 0.55), s.get("char_x", 540), bottom_top(who, 0.55, 20) + 200 * (1 - ease_out(lt / 0.35)))
+    return True
+
+SC = dict(hook=sc_hook, card=sc_card, stat=sc_stat, hook_payslip=sc_hook_payslip, title=sc_title, quiz=sc_quiz, photo=sc_photo, payslip=sc_payslip,
           rehook=sc_rehook, refund=sc_refund, list=sc_list, cta=sc_cta)
 
 # ---------------- captions ----------------
