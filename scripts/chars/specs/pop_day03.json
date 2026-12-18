@@ -1,0 +1,226 @@
+{
+ "out": "SAMPLE - Day 3 investment proofs (new hook style).mp4",
+ "beats": [
+  {
+   "say": "Your February salary could be fourteen thousand rupees short.",
+   "scene": {
+    "type": "hook_payslip",
+    "l1": "YOUR FEB SALARY",
+    "l2": "₹14,200 SHORT",
+    "doc": {
+     "title": "Payslip · February (example)",
+     "rows": [
+      [
+       "Gross salary",
+       "₹85,000"
+      ],
+      [
+       "Provident fund",
+       "₹1,800"
+      ],
+      [
+       "Income tax (TDS)",
+       "₹16,200"
+      ],
+      [
+       "Net pay",
+       "₹67,000"
+      ]
+     ],
+     "hi": 2
+    }
+   }
+  },
+  {
+   "say": "And it's not a mistake.",
+   "scene": {
+    "type": "title",
+    "bg": [
+     14,
+     14,
+     18
+    ],
+    "lines": [
+     [
+      "IT'S NOT A",
+      [
+       255,
+       255,
+       255
+      ]
+     ],
+     [
+      "MISTAKE.",
+      [
+       255,
+       210,
+       63
+      ]
+     ]
+    ],
+    "y": 640,
+    "size": 170
+   }
+  },
+  {
+   "say": "Guess why. A, B, or C? Lock your answer.",
+   "gap": 1.4,
+   "scene": {
+    "type": "quiz",
+    "q": "GUESS WHY?",
+    "timer": true,
+    "cap_y": 1560,
+    "opts": [
+     [
+      "A",
+      "Late logins"
+     ],
+     [
+      "B",
+      "Missing tax proofs"
+     ],
+     [
+      "C",
+      "Wrong bank details"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "It's B. You didn't submit your investment proofs.",
+   "scene": {
+    "type": "quiz",
+    "q": "GUESS WHY?",
+    "reveal": "B",
+    "stamp": "IT'S B",
+    "cap_y": 1560,
+    "opts": [
+     [
+      "A",
+      "Late logins"
+     ],
+     [
+      "B",
+      "Missing tax proofs"
+     ],
+     [
+      "C",
+      "Wrong bank details"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Old tax regime? HR asks for these every January.",
+   "scene": {
+    "type": "photo",
+    "img": "scenes/hand_sheet_desk.png",
+    "lines": [
+     [
+      "EVERY JANUARY",
+      [
+       255,
+       255,
+       255
+      ]
+     ],
+     [
+      "HR ASKS FOR PROOFS",
+      [
+       17,
+       17,
+       20
+      ]
+     ]
+    ],
+    "box": [
+     255,
+     210,
+     63
+    ],
+    "cap_y": 1700
+   }
+  },
+  {
+   "say": "No proofs? Your deductions are dropped, and the extra tax comes out of your salary.",
+   "scene": {
+    "type": "payslip",
+    "title": "NO PROOFS?",
+    "doc_title": "Payslip · February (example)",
+    "rows": [
+     [
+      "Gross salary",
+      "₹85,000"
+     ],
+     [
+      "Provident fund",
+      "₹1,800"
+     ],
+     [
+      "Income tax (TDS)",
+      "₹2,000"
+     ],
+     [
+      "Net pay",
+      "₹67,000"
+     ]
+    ],
+    "hi": 2,
+    "count": [
+     2000,
+     16200
+    ],
+    "stamp": "DEDUCTIONS DROPPED",
+    "cap_y": 1600
+   }
+  },
+  {
+   "say": "But wait. Most people miss this part.",
+   "scene": {
+    "type": "rehook",
+    "word": "WAIT.",
+    "sub": "most people miss this",
+    "cap_y": 1100
+   }
+  },
+  {
+   "say": "Missed it? Claim it in your ITR, and get it back as a refund.",
+   "scene": {
+    "type": "refund",
+    "title": "MISSED IT?",
+    "sub": "CLAIM IT IN YOUR ITR",
+    "notif": [
+     "Income Tax Dept",
+     "Refund credited: ₹14,200"
+    ],
+    "cap_y": 1500
+   }
+  },
+  {
+   "say": "Keep these ready.",
+   "scene": {
+    "type": "list",
+    "title": "KEEP THESE READY",
+    "items": [
+     "Rent receipts (HRA)",
+     "Insurance premiums",
+     "PPF / ELSS statements",
+     "Home loan certificate"
+    ],
+    "cap_y": 1300
+   },
+   "gap": 1.4
+  },
+  {
+   "say": "Guessed B? Comment, and save this for January. Follow HR Insider.",
+   "scene": {
+    "type": "cta",
+    "l1": "GUESSED B?",
+    "l2": "Save this for January",
+    "word": "B. Got it right",
+    "reply": "Saving this",
+    "cap_y": 1480
+   }
+  }
+ ]
+}
