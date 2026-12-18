@@ -1,0 +1,156 @@
+{
+ "out": "Day 23 - Maternity benefit 26 weeks.mp4",
+ "beats": [
+  {
+   "say": "Twenty six weeks of paid maternity leave. Do you qualify?",
+   "scene": {
+    "type": "hook",
+    "bg": [
+     27,
+     53,
+     214
+    ],
+    "dark": true,
+    "l1": "26 WEEKS PAID",
+    "l2": "MATERNITY LEAVE",
+    "c2": [
+     255,
+     210,
+     63
+    ],
+    "card": {
+     "kind": "stat",
+     "value": "26 weeks",
+     "label": "paid maternity leave",
+     "sub": "Code on Social Security, 2020",
+     "y": 720,
+     "scale": 1.3
+    },
+    "char": "w"
+   }
+  },
+  {
+   "say": "How many days must you have worked? A, B, or C?",
+   "gap": 1.4,
+   "scene": {
+    "type": "quiz",
+    "q": "DAYS OF WORK TO QUALIFY?",
+    "timer": true,
+    "cap_y": 1560,
+    "opts": [
+     [
+      "A",
+      "30 days"
+     ],
+     [
+      "B",
+      "80 days"
+     ],
+     [
+      "C",
+      "1 year"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "B. Eighty days, in the twelve months before the expected delivery.",
+   "scene": {
+    "type": "quiz",
+    "q": "DAYS OF WORK TO QUALIFY?",
+    "reveal": "B",
+    "stamp": "IT'S B",
+    "cap_y": 1560,
+    "opts": [
+     [
+      "A",
+      "30 days"
+     ],
+     [
+      "B",
+      "80 days"
+     ],
+     [
+      "C",
+      "1 year"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Up to eight of those weeks can be taken before delivery.",
+   "scene": {
+    "type": "card",
+    "title": "BEFORE DELIVERY",
+    "sub": "up to 8 weeks",
+    "card": {
+     "kind": "pill",
+     "pill": [
+      "26 weeks",
+      "Up to 8 before"
+     ],
+     "y": 600
+    },
+    "cap_y": 1500,
+    "char": "w"
+   }
+  },
+  {
+   "say": "But wait. There's more after the leave.",
+   "scene": {
+    "type": "rehook",
+    "word": "WAIT.",
+    "sub": "more after the leave",
+    "cap_y": 1100,
+    "char": "m"
+   }
+  },
+  {
+   "say": "Work from home after leave, if the work allows and both agree. And a crèche at fifty plus employees.",
+   "scene": {
+    "type": "card",
+    "title": "AFTER THE LEAVE",
+    "sub": "WFH + crèche",
+    "card": {
+     "kind": "doc",
+     "title": "Also covered",
+     "rows": [
+      [
+       "Work from home",
+       "If agreed"
+      ],
+      [
+       "Crèche",
+       "50+ employees"
+      ],
+      [
+       "Or allowance",
+       "₹500+ a month"
+      ]
+     ],
+     "hi": 1,
+     "y": 560
+    },
+    "cap_y": 1500,
+    "char": "w",
+    "char_x": 860,
+    "bg": [
+     255,
+     210,
+     63
+    ]
+   }
+  },
+  {
+   "say": "Share this with someone who needs it. Follow HR Insider.",
+   "scene": {
+    "type": "cta",
+    "l1": "SHARE THIS",
+    "l2": "with someone who needs it",
+    "word": "Sent to my sister",
+    "reply": "Shared",
+    "cap_y": 1480
+   }
+  }
+ ]
+}

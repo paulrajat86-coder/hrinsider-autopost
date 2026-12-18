@@ -1,0 +1,160 @@
+{
+ "out": "27 Dec 7.30 PM - Never say this in your appraisal.mp4",
+ "beats": [
+  {
+   "say": "Never say this in your appraisal. It can cost you your hike.",
+   "scene": {
+    "type": "hook",
+    "bg": [
+     27,
+     53,
+     214
+    ],
+    "dark": true,
+    "l1": "NEVER SAY THIS",
+    "l2": "IN YOUR APPRAISAL",
+    "c2": [
+     255,
+     210,
+     63
+    ],
+    "card": {
+     "kind": "bubble",
+     "from": "You",
+     "text": "I worked really hard this year.",
+     "who": "m",
+     "y": 720
+    },
+    "char": "w",
+    "char_x": 860
+   }
+  },
+  {
+   "say": "What's wrong with it? A or B?",
+   "gap": 1.4,
+   "scene": {
+    "type": "quiz",
+    "q": "WHAT'S WRONG?",
+    "timer": true,
+    "cap_y": 1560,
+    "opts": [
+     [
+      "A",
+      "It sounds too humble"
+     ],
+     [
+      "B",
+      "No proof, no numbers"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "B. Hard work isn't proof. Results are.",
+   "scene": {
+    "type": "quiz",
+    "q": "WHAT'S WRONG?",
+    "reveal": "B",
+    "stamp": "IT'S B",
+    "cap_y": 1560,
+    "opts": [
+     [
+      "A",
+      "It sounds too humble"
+     ],
+     [
+      "B",
+      "No proof, no numbers"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Say what changed, with a number.",
+   "scene": {
+    "type": "card",
+    "title": "1. SHOW RESULTS",
+    "sub": "not effort",
+    "card": {
+     "kind": "pill",
+     "pill": [
+      "'I worked hard'",
+      "'I cut costs 12%'"
+     ],
+     "y": 600
+    },
+    "cap_y": 1500,
+    "char": "m"
+   }
+  },
+  {
+   "say": "Line two. That wasn't my fault. Say what you fixed instead.",
+   "scene": {
+    "type": "card",
+    "title": "2. NO BLAME",
+    "sub": "say what you fixed",
+    "card": {
+     "kind": "pill",
+     "pill": [
+      "'Not my fault'",
+      "'What I fixed'"
+     ],
+     "y": 600
+    },
+    "cap_y": 1500,
+    "char": "m",
+    "bg": [
+     255,
+     210,
+     63
+    ],
+    "char_x": 860
+   }
+  },
+  {
+   "say": "But wait. Line three is the worst.",
+   "scene": {
+    "type": "rehook",
+    "word": "WAIT.",
+    "sub": "line 3 is the worst",
+    "cap_y": 1100,
+    "char": "w"
+   }
+  },
+  {
+   "say": "My friend got more. Compare with market data, not with people.",
+   "scene": {
+    "type": "card",
+    "title": "3. NO COMPARING",
+    "sub": "use market data",
+    "card": {
+     "kind": "pill",
+     "pill": [
+      "'My friend got more'",
+      "Market data"
+     ],
+     "y": 600
+    },
+    "cap_y": 1500,
+    "char": "m",
+    "bg": [
+     14,
+     14,
+     18
+    ],
+    "dark": true
+   }
+  },
+  {
+   "say": "Which line have you said? Comment one, two or three. Follow HR Insider.",
+   "scene": {
+    "type": "cta",
+    "l1": "WHICH ONE?",
+    "l2": "Comment 1, 2 or 3",
+    "word": "Number 1",
+    "reply": "Guilty",
+    "cap_y": 1480
+   }
+  }
+ ]
+}
