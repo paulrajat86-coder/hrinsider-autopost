@@ -1,0 +1,1 @@
+Animated characters: Noto Animated Emoji by Google, licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from fonts.gstatic.com/s/e/notoemoji. Attribution is shown on each reel/story end frame.
