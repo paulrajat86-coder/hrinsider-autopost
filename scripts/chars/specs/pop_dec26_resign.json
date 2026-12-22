@@ -129,7 +129,7 @@
     "card": {
      "kind": "bubble",
      "from": "You",
-     "text": "On [date] I was pressured to resign. It was not my choice.",
+     "text": "HR pressured me to resign on [date]. I did not choose this.",
      "who": "m",
      "y": 560
     }

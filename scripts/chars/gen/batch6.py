@@ -20,7 +20,7 @@ resign = {"out": "26 Dec 1 PM - Resign today or we terminate you.mp4", "beats": 
      "scene": {"type": "rehook", "word": "WAIT.", "sub": "already signed?", "cap_y": 1050, "char": "w"}},
     {"say": "Object in writing, fast. Staying silent can weaken your case.",
      "scene": {"type": "card", "title": "EMAIL THIS", "sub": "if it's true, send it fast", "cap_y": 1500, "char": "w", "char_x": 840,
-               "card": {"kind": "bubble", "from": "You", "text": "On [date] I was pressured to resign. It was not my choice.", "who": "m", "y": 560}}},
+               "card": {"kind": "bubble", "from": "You", "text": "HR pressured me to resign on [date]. I did not choose this.", "who": "m", "y": 560}}},
     {"say": "Tonight, write down who said what, and when. Save your payslips and any messages. And ask a labour lawyer before you sign.",
      "scene": {"type": "list", "title": "DO THIS TONIGHT", "cap_y": 1300, "items": ["Note who said what, when", "Save payslips and messages", "Ask a labour lawyer"]}},
     {"say": "Has this happened to you, or a friend? Comment yes or no. Follow HR Insider.",
