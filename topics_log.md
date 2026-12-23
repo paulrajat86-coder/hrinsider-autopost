@@ -1,0 +1,34 @@
+# Topics already used
+- 2026-12-17 post: CTC vs in-hand salary
+- 2026-12-17 carousel: 5 offer letter checks before signing
+- 2026-12-17 story: Have you negotiated salary?
+- 2026-12-17 reel: 3 interview answers HR loves
+- Scheduled via Supermetrics on 2026-12-16 (ids 115247, 115248, 115249, 115252)
+- 2026-12-18 post: Your manager isn't the only judge
+- 2026-12-18 carousel: How to resign without burning bridges
+- 2026-12-18 story: Would you accept a counter-offer?
+- 2026-12-18 reel: 3 email lines that make you look senior
+- 2026-12-19 post: Never badmouth your last employer
+- 2026-12-19 carousel: Read your payslip like an HR pro
+- 2026-12-19 story: Do you check your payslip every month?
+- 2026-12-19 reel: 3 leave rules most employees miss
+- 2026-12-20 post: Hard work alone won't get you promoted
+- 2026-12-20 carousel: 5 questions to ask at the end of an interview
+- 2026-12-20 story: Have you ever asked for a promotion?
+- 2026-12-20 reel: 3 salary negotiation mistakes to avoid
+- 2026-12-21 post: Read your HR policy before you need it
+- 2026-12-21 carousel: Prepare for your appraisal in 5 steps
+- 2026-12-21 story: Have you read your company's HR policy?
+- 2026-12-21 reel: Answer “Tell me about yourself” in 30 seconds
+- 2026-12-22 post: Get your offer in writing first
+- 2026-12-22 carousel: 5 habits that make managers trust you
+- 2026-12-22 story: Ever resigned without an offer in hand?
+- 2026-12-22 reel: 3 things to never say in your appraisal
+- 2026-12-23 post: Check your leave balance this week
+- 2026-12-23 carousel: 5 skills HR wants to see in 2027
+- 2026-12-23 story: How many leaves do you still have?
+- 2026-12-23 reel: 3 things HR can see about you
+- 2026-12-24 post: Your first 90 days matter most
+- 2026-12-24 carousel: Year-end office party dos and don'ts
+- 2026-12-24 story: Is your office party this week?
+- 2026-12-24 reel: 3 career moves to plan before January
