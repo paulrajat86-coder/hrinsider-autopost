@@ -1,0 +1,133 @@
+{
+ "out": "Day 29 - Fixed-term employees benefits.mp4",
+ "beats": [
+  {
+   "say": "On a fixed-term contract? You get the same benefits as permanent staff.",
+   "scene": {
+    "type": "hook",
+    "bg": [
+     27,
+     53,
+     214
+    ],
+    "dark": true,
+    "l1": "ON A CONTRACT?",
+    "l2": "SAME BENEFITS.",
+    "c2": [
+     255,
+     210,
+     63
+    ],
+    "card": {
+     "kind": "compare",
+     "cards": [
+      "Permanent",
+      "PF, gratuity",
+      "Fixed-term",
+      "Same"
+     ],
+     "y": 720
+    },
+    "char": "m"
+   }
+  },
+  {
+   "say": "When do fixed-term employees get gratuity? A, B, or C?",
+   "gap": 1.4,
+   "scene": {
+    "type": "quiz",
+    "q": "GRATUITY FOR FIXED-TERM AFTER?",
+    "timer": true,
+    "cap_y": 1560,
+    "opts": [
+     [
+      "A",
+      "5 years"
+     ],
+     [
+      "B",
+      "3 years"
+     ],
+     [
+      "C",
+      "1 year"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "C. After one year of continuous service. Not five.",
+   "scene": {
+    "type": "quiz",
+    "q": "GRATUITY FOR FIXED-TERM AFTER?",
+    "reveal": "C",
+    "stamp": "IT'S C",
+    "cap_y": 1560,
+    "opts": [
+     [
+      "A",
+      "5 years"
+     ],
+     [
+      "B",
+      "3 years"
+     ],
+     [
+      "C",
+      "1 year"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "One year, down from five.",
+   "scene": {
+    "type": "stat",
+    "title": "GRATUITY AFTER",
+    "count": [
+     5,
+     1
+    ],
+    "fmt": "{} YEAR",
+    "sub": "for fixed-term employees",
+    "cap_y": 1180,
+    "src": "Code on Social Security, 2020",
+    "char": "w"
+   }
+  },
+  {
+   "say": "But wait. Check your contract for three things.",
+   "scene": {
+    "type": "rehook",
+    "word": "WAIT.",
+    "sub": "check your contract",
+    "cap_y": 1100,
+    "char": "m"
+   }
+  },
+  {
+   "say": "The end date, PF and ESI deductions, and gratuity when it ends.",
+   "scene": {
+    "type": "list",
+    "title": "CHECK YOUR CONTRACT",
+    "items": [
+     "The end date",
+     "PF and ESI deductions",
+     "Gratuity when it ends"
+    ],
+    "cap_y": 1300
+   }
+  },
+  {
+   "say": "Tag a friend on a contract. Follow HR Insider.",
+   "scene": {
+    "type": "cta",
+    "l1": "ON A CONTRACT?",
+    "l2": "Tag a friend who is",
+    "word": "Tagged",
+    "reply": "Me!",
+    "cap_y": 1480
+   }
+  }
+ ]
+}
