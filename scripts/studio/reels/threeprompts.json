@@ -1,0 +1,11 @@
+{"out": "SAMPLE - 3 prompts made this reel.mp4", "voice": "am_puck", "speed": 1.12, "tail": 1.4, "lines": [
+ {"say": "Three prompts made this chai stall.", "cap": "~Three prompts|made this|chai stall.", "gap": 0.2},
+ {"say": "No camera. No editing app. Just code.", "cap": "~No camera.|~No editing app.|~Just code.", "gap": 0.25},
+ {"say": "Let's rewind.", "cap": "~Let's rewind.", "gap": 1.35},
+ {"say": "Prompt one is the shape. Every piece drops in, one by one.", "cap": "Prompt one|is the shape.|Every piece|drops in,|one by one.", "gap": 0.9},
+ {"say": "Prompt two is the mood. Night. Warm bulbs. Rain. And a wet road.", "cap": "Prompt two|is the mood.|Night.|Warm bulbs.|Rain.|And a|wet road.", "gap": 0.95},
+ {"say": "Prompt three is the movement. Pour the chai. Add steam. And send an auto past.", "cap": "Prompt three|is the movement.|Pour the chai.|Add steam.|And send|an auto past.", "gap": 1.2},
+ {"say": "But wait. Don't ask for it all at once.", "cap": "~But wait.|Don't ask|for it all|at once.", "gap": 0.2},
+ {"say": "Shape. Mood. Movement. One job per prompt.", "cap": "~Shape.|~Mood.|~Movement.|One job|per prompt.", "gap": 0.35},
+ {"say": "Comment chai, and I'll send you all three. And follow A I with Rajat.", "cap": "~Comment CHAI,|and I'll send you|all three.|~And follow|~AI with Rajat."}
+]}

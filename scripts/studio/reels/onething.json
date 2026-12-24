@@ -1,0 +1,12 @@
+{"out": "SAMPLE - Change one thing in your photo.mp4", "voice": "am_puck", "speed": 1.12, "tail": 1.1, "lines": [
+ {"say": "Change one thing in your photo. Nothing else moves.", "cap": "Change one thing|in your photo.|Nothing else moves.", "gap": 0.2},
+ {"say": "Before this, one small edit could change the whole picture.", "cap": "Before this,|one small edit|could change|the whole picture.", "gap": 0.2},
+ {"say": "Google's Nano Banana three edits only the object you pick.", "cap": "~Google's|~Nano Banana 3|edits only|the object|you pick.", "gap": 0.2},
+ {"say": "And it's free, inside the Gemini app.", "cap": "And it's free,|inside the|Gemini app.", "gap": 0.2},
+ {"say": "Here's how. Upload your photo. Hit Select. Then tap the object.", "cap": "Here's how.|Upload your photo.|Hit Select.|Then tap|the object.", "gap": 0.2},
+ {"say": "Now type the change. Make this mug blue.", "cap": "Now type|the change.|~Make this|~mug blue.", "gap": 0.45},
+ {"say": "Something ugly in the shot? Use Erase. Gone.", "cap": "Something ugly|in the shot?|Use Erase.|~Gone.", "gap": 0.4},
+ {"say": "Selling something? Ask for a transparent background.", "cap": "Selling something?|Ask for a|transparent|background.", "gap": 0.4},
+ {"say": "But wait. Save your original first. Small details can still shift.", "cap": "~But wait.|Save your original|first.|Small details|can still shift.", "gap": 0.25},
+ {"say": "So, what would you change first? Comment below. And follow A I with Rajat.", "cap": "So, what would|you change first?|Comment below.|~And follow|~AI with Rajat."}
+]}
