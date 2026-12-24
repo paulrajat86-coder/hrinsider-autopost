@@ -1,0 +1,18 @@
+{"out": "Bill kaun dega.mp4", "beat": "folk", "tempo": 1.12, "tail": 3.1, "takes": "work/bill/el", "lines": [
+ {"src": "y", "from": 0.04, "to": 3.88, "who": "you", "cap": "~Office lunch,|~trip,|~flat ka kharcha:|~bill aaya!", "at": [0.08, 0.48, 1.16, 1.8, 2.12, 2.28, 3.16, 3.44], "gap": 0.15},
+ {"src": "r", "from": 0.04, "to": 1.24, "who": "rahul", "cap": "Main haath|dho ke aata!", "at": [0.08, 0.24, 0.48, 0.6, 0.76], "gap": 0.35},
+ {"src": "y", "from": 4.2, "to": 6.52, "who": "you", "cap": "~Bhaago nakko.|AI baantega!", "at": [4.24, 4.68, 5.52, 5.92], "gap": 0.25},
+ {"src": "v", "from": 0.1, "to": 3.32, "who": "venkat", "cap": "Main sirf|cold drink piya!|~Do sau ninyanve|~kaiku?!", "at": [0.16, 0.32, 0.68, 0.88, 1.12, 1.76, 1.92, 2.08, 2.64], "gap": 0.25},
+ {"src": "r", "from": 1.4, "to": 3.32, "who": "rahul", "cap": "Barabar karo na,|~bhai bhai!", "at": [1.44, 1.88, 2.12, 2.56, 2.8], "gap": 0.25},
+ {"src": "c", "from": 0.1, "to": 3.76, "who": "chicha", "cap": "Jo sabse|zyada khaya,|wahi bolta|~bhai bhai!", "at": [0.16, 0.48, 0.9, 1.28, 2.08, 2.4, 2.88, 3.2], "gap": 0.4},
+ {"src": "y", "from": 6.84, "to": 9.56, "who": "you", "cap": "Bill ki photo lo.|Batao kaun|kya khaya.", "at": [6.88, 7.04, 7.2, 7.52, 8.0, 8.56, 8.88, 9.04], "gap": 1.4},
+ {"src": "y", "from": 9.7, "to": 11.96, "who": "you", "cap": "~Venkat,|~sirf bayalees rupaye!", "at": [9.76, 10.56, 10.96, 11.44], "gap": 0.25},
+ {"src": "y", "from": 12.2, "to": 15.56, "who": "you", "cap": "~Main teen sau chhattees.|~Pooja do sau chauranve.", "at": [12.24, 12.56, 12.8, 13.04, 13.92, 14.48, 14.64, 14.88], "gap": 0.2},
+ {"src": "y", "from": 15.72, "to": 18.52, "who": "you", "cap": "~Aur bhai bhai...|~paanch sau pachees!", "at": [15.76, 15.96, 16.24, 17.04, 17.44, 17.68], "gap": 0.35},
+ {"src": "c", "from": 3.96, "to": 5.8, "who": "chicha", "cap": "Do-do meetha|akela khaya?", "at": [4.0, 4.4, 4.8, 5.24], "gap": 0.35},
+ {"src": "y", "from": 18.68, "to": 21.88, "who": "you", "cap": "GST bhi|baant diya.|~Total ekdum barabar!", "at": [18.72, 19.24, 19.4, 19.64, 20.213, 20.8, 21.24], "gap": 0.3},
+ {"src": "r2", "from": 0.04, "to": 3.34, "who": "rahul", "cap": "UPI nai chal raha.|~Wifi ka password?", "at": [0.08, 0.88, 1.16, 1.36, 2.12, 2.52, 2.667], "gap": 0.3},
+ {"src": "c", "from": 6.0, "to": 9.16, "who": "chicha", "cap": "~Pehle bill bharo.|Sab chhota,|bina space!", "at": [6.064, 6.4, 6.56, 7.36, 7.6, 8.2, 8.48], "gap": 0.35},
+ {"src": "r", "from": 6.68, "to": 8.7, "who": "rahul", "cap": "~Ek rupaya bheja.|Aaya kya?", "at": [6.72, 6.96, 7.28, 8.0, 8.24], "gap": 1.1},
+ {"src": "y", "from": 21.96, "to": 24.0, "who": "you", "cap": "Aise dost|ku bhejo.|BILL likho!", "at": [22.0, 22.24, 22.52, 22.64, 23.28, 23.44], "gap": 0}
+]}

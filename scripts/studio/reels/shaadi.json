@@ -1,0 +1,18 @@
+{"out": "Shaadi ka group.mp4", "beat": "folk", "tempo": 1.12, "tail": 3.1, "takes": "work/shaadi/el", "lines": [
+ {"src": "y", "from": 0.04, "to": 4.24, "who": "you", "cap": "~School,|~society,|~shaadi ka group:|~kaam ki baat|~kidhar hai?", "at": [0.08, 0.8, 1.76, 2.08, 2.24, 2.92, 3.28, 3.36, 3.56, 3.84], "gap": 0.15},
+ {"src": "c", "from": 0.1, "to": 2.12, "who": "chicha", "cap": "Good morning ke|neeche dabi hai!", "at": [0.16, 0.48, 0.8, 1.04, 1.36, 1.68], "gap": 0.3},
+ {"src": "y", "from": 4.42, "to": 5.72, "who": "you", "cap": "~AI se|~list banwao!", "at": [4.467, 4.72, 4.88, 5.12], "gap": 0.3},
+ {"src": "c", "from": 2.42, "to": 5.04, "who": "chicha", "cap": "Card pe likha,|~khana nau baje!", "at": [2.48, 2.88, 3.0, 3.76, 4.32, 4.56], "gap": 0.25},
+ {"src": "y", "from": 5.95, "to": 7.16, "who": "you", "cap": "~Aur biryani?", "at": [6.0, 6.44], "gap": 0.3},
+ {"src": "c", "from": 5.22, "to": 8.2, "who": "chicha", "cap": "~Raat ek baje!|Dulha bhi|bhooka baithta!", "at": [5.28, 5.84, 6.08, 6.8, 7.08, 7.24, 7.52], "gap": 0.35},
+ {"src": "y", "from": 7.36, "to": 9.64, "who": "you", "cap": "~Hall bhi badal gaya.|Group mein|likha tha.", "at": [7.408, 7.6, 7.76, 8.0, 8.587, 8.8, 8.907, 9.12], "gap": 0.2},
+ {"src": "c", "from": 8.34, "to": 10.66, "who": "chicha", "cap": "Main toh|purane hall mein|~nach ke aa gaya!", "at": [8.4, 8.56, 8.8, 9.2, 9.387, 9.6, 9.92, 10.08, 10.16], "gap": 0.45},
+ {"src": "y", "from": 9.64, "to": 11.63, "who": "you", "cap": "Message copy karo,|AI ku do.", "at": [9.68, 10.0, 10.28, 10.8, 11.04, 11.2], "gap": 1.2},
+ {"src": "y", "from": 11.63, "to": 15.95, "who": "you", "cap": "~Haldi Jumma,|Lakshmi aunty|ke ghar.|~Shaadi Sanichar,|Rose Garden.", "at": [11.67, 11.92, 12.52, 12.84, 13.12, 13.28, 13.92, 14.24, 15.0, 15.28], "gap": 0.2},
+ {"src": "y", "from": 15.96, "to": 19.96, "who": "you", "cap": "~Reception aath ya nau?|AI bola,|~dulhe ke ghar poocho.", "at": [16.0, 16.8, 17.12, 17.28, 17.96, 18.24, 18.76, 19.04, 19.2, 19.36], "gap": 0.2},
+ {"src": "y", "from": 20.04, "to": 23.4, "who": "you", "cap": "Aur mithai|Lakshmi aunty|bhi la rahe,|Salma khala bhi!", "at": [20.08, 20.28, 20.72, 21.12, 21.36, 21.52, 21.68, 22.16, 22.52, 22.8], "gap": 0.3},
+ {"src": "c", "from": 10.84, "to": 13.24, "who": "chicha", "cap": "Dono se|poochega kaun?|~Main nai!", "at": [10.88, 11.12, 11.32, 11.76, 12.48, 12.72], "gap": 0.35},
+ {"src": "y", "from": 23.41, "to": 25.0, "who": "you", "cap": "List group mein|bhej di!", "at": [23.44, 23.84, 24.08, 24.24, 24.52], "gap": 0.35},
+ {"src": "c", "from": 13.48, "to": 15.96, "who": "chicha", "cap": "~Jawab aaya...|~good morning!", "at": [13.52, 13.92, 15.04, 15.28], "gap": 1.5},
+ {"src": "y", "from": 24.99, "to": 26.76, "who": "you", "cap": "Prompt hona?|SHAADI likho!", "at": [25.02, 25.307, 25.92, 26.24], "gap": 0}
+]}
