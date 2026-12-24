@@ -41,9 +41,20 @@ def horn():  # the two-note bulb horn of an auto rickshaw
     return x
 def steam(): t = T(.8); return band(rng.standard_normal(len(t)), 3000, 11000) * np.sin(np.pi * t / .8) ** 2 * .22
 F |= {"horn": horn, "steam": steam, "pop": F["plop"], "fail": lambda: buzz() * 2.2}
-G = {"keys": keys, "rain": rain, "pour": pour, "putt": putt, "rewind": rewind}
+# cafe sounds: china, a dunked biscuit, a wobbly fan, a phone and a moment of silence
+def clink(f=3100): t = T(.35); f *= rng.uniform(.9, 1.12); return sum(a * np.sin(2 * np.pi * f * m * t) * np.exp(-t * d) for m, a, d in [(1, .14, 22), (1.51, .1, 30), (2.37, .07, 42)])
+def cups(): x = np.zeros(int(.6 * SR)); [np.add.at(x, np.arange(int(a * SR), int(a * SR) + len(y)), y) for a in (0, .08, .19) for y in [clink()]]; return x
+def plunk(): t = T(.3); return .5 * np.sin(2 * np.pi * np.cumsum(260 + 700 * (t / .3) ** 1.5) / SR) * np.exp(-t * 14) + .2 * band(rng.standard_normal(len(t)), 500, 3000) * np.exp(-t * 30)
+def glug(): x = np.zeros(int(.7 * SR)); [np.add.at(x, np.arange(int(a * SR), int(a * SR) + len(y)), y) for a in (0, .14, .27) for y in [plunk() * .6]]; return x
+def snap(): t = T(.12); return .6 * band(rng.standard_normal(len(t)), 1500, 8000) * np.exp(-t * 60)
+def ring(): t = T(1.0); return .13 * (np.sin(2 * np.pi * 440 * t) + np.sin(2 * np.pi * 480 * t)) * ((t % .5) < .36) * np.minimum(t / .01, 1)
+def fan(d): t = T(d); return edge(.1 * band(rng.standard_normal(len(t)), 120, 900) * (.55 + .45 * np.sin(2 * np.pi * 5.5 * t)) * 2 + .05 * np.sin(2 * np.pi * 1250 * t) * (np.sin(2 * np.pi * 2.7 * t) > .93), .1, .2)
+def cafe(d): x = load("office_office_ambience", max(d, 1), .1); return edge(np.resize(x, int(d * SR)).copy(), .1, .2)
+def hush(d): t = T(d); return edge(.05 * np.sin(2 * np.pi * 110 * t) + .012 * band(rng.standard_normal(len(t)), 2000, 7000), .1, .1)
+F |= {"cup": lambda: clink() * .8, "cups": cups, "plunk": plunk, "glug": glug, "snap": snap, "ring": ring, "trombone": lambda: load("sting_wah_wah_sad_trombone", 1.8, .34)}
+G = {"fan": fan, "cafe": cafe, "hush": hush, "keys": keys, "rain": rain, "pour": pour, "putt": putt, "rewind": rewind}
 N = int((total + 2) * SR); fx = np.zeros(N); mem = {}
-for t, k, *d in cues:
+for t, k, *d in (c for c in cues if c[1] != "still"):
     d = d[0] if d and d[0] else None; key = (k, d)
     if key not in mem: mem[key] = G[k](d or 1.0) if k in G else F[k]()
     x = mem[key]; i = int(max(t, 0) * SR); x = x[: N - i]; fx[i:i + len(x)] += x
@@ -58,12 +69,26 @@ def hat(d): t = T(d); return band(rng.standard_normal(len(t)), 7000, 16000) * np
 def clap(): t = T(.2); return band(rng.standard_normal(len(t)), 900, 6000) * np.exp(-t * 22)
 def bass(f, d): t = T(d); return np.tanh(1.8 * np.sin(2 * np.pi * f * t) + .5 * np.sin(4 * np.pi * f * t)) * np.minimum(t / .004, 1) * np.exp(-t * 5)
 def pluck(f): t = T(.5); return (np.sin(2 * np.pi * f * t + 2.2 * np.exp(-t * 14) * np.sin(4 * np.pi * f * t))) * np.minimum(t / .003, 1) * np.exp(-t * 8)
+folk = spec.get("beat") == "folk"   # a hand-drum street beat with a raised-third melody, instead of the club beat
+def drum(f, d, bend=1.6): t = T(d); return np.sin(2 * np.pi * np.cumsum(f * (1 + bend * np.exp(-t * 38))) / SR) * np.exp(-t * 11) + .25 * band(rng.standard_normal(len(t)), 700, 4500) * np.exp(-t * 70)
+def reed(f, d): t = T(d); v = f * (1 + .006 * np.sin(2 * np.pi * 6 * t)); p = 2 * np.pi * np.cumsum(v) / SR; return (np.sin(p) + .5 * np.sin(2 * p) + .35 * np.sin(3 * p) + .2 * np.sin(5 * p)) * np.minimum(t / .02, 1) * np.minimum((d - t) / .05, 1) * .5
+TUNE = [[(0, 0, 2), (2, 1, 2), (4, 4, 3), (7, 5, 1), (8, 4, 4), (12, 1, 2), (14, 0, 2)], [(0, 4, 2), (2, 5, 2), (4, 7, 4), (8, 8, 2), (10, 7, 2), (12, 5, 2), (14, 4, 2)], [(0, 7, 3), (3, 8, 1), (4, 7, 2), (6, 5, 2), (8, 4, 4), (12, 5, 2), (14, 4, 2)], [(0, 1, 2), (2, 4, 2), (4, 1, 4), (8, 0, 6)]]
+stops = [(t, t + (d[0] if d and d[0] else 0)) for t, k, *d in cues if k in ("hush", "still")]
 wait = next((t for t, k, *_ in cues if k == "scratch"), 1e9)
 for bar in range(int(total // 2) + 1):
     b0 = bar * 2.0; root = [0, -4, 3, -2][bar % 4]; tri = [0, 3, 7, 12] if bar % 4 == 0 else [0, 4, 7, 12]
     for s in range(16):
         t = b0 + s * .125
-        if wait - .05 < t < wait + .55 or t > total - .9 or any(a - .02 < t < a + d for a, k, *q in cues if k == "rewind" for d in q): continue   # the beat stops for a rewind, on WAIT and at the end
+        if wait - .05 < t < wait + .55 or any(a - .02 < t < b for a, b in stops) or t > total - .9 or any(a - .02 < t < a + d for a, k, *q in cues if k == "rewind" for d in q): continue   # the beat stops for a rewind, on WAIT and at the end
+        if folk:
+            if s in (0, 6, 8, 14): add(drum(78, .35), t, .85); i = int(t * SR); n = min(int(.18 * SR), N - i); duck[i:i + n] = np.minimum(duck[i:i + n], np.linspace(.5, 1, n)) if n > 0 else 1
+            if s in (3, 4, 7, 10, 11, 12, 15): add(drum(235, .16, .35), t, .34 if s in (4, 12) else .2)
+            add(hat(.05), t, .2 if s % 2 else .1)
+            if s in (4, 12): add(clap(), t, .3)
+            if s in (0, 6, 10): add(bass(hz([0, 0, 1, 0][bar % 4]) / 4, .3), t, .4)
+            for a, n_, l in TUNE[bar % 4]:
+                if a == s: add(reed(hz(n_) * 2, l * .125), t, .1); add(pluck(hz(n_) * 2), t, .16)
+            continue
         if s % 4 == 0: add(kick(), t, .8); i = int(t * SR); n = min(int(.22 * SR), N - i); duck[i:i + n] = np.minimum(duck[i:i + n], np.linspace(.35, 1, n)) if n > 0 else 1
         if s % 4 == 2: add(hat(.16), t, .3)
         elif bar % 2: add(hat(.05), t, .14)
