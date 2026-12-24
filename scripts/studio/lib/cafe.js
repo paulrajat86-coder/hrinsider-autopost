@@ -1,7 +1,7 @@
 // "Chicha ka AI Cafe" feed images for ai.with.rajat: the Irani cafe from the reel, a robot customer, a big Hyderabadi word on top and the prompt on Chicha's bill.
 import * as K from './kit.js'; import * as M from './ember.js'; import { iraniCafe } from '../chai/iranicafe.js';
 export const { THREE, W, H, g2: x } = K, { E, put, big, body, box, glow, gloss } = M, PI = Math.PI;
-export const V = (a, b, c) => new THREE.Vector3(a, b, c), at = (o, a, b, c, rx = 0, ry = 0, rz = 0) => { o.position.set(a, b, c); o.rotation.set(rx, ry, rz); return o; }, grp = (...o) => { const g = new THREE.Group(); g.add(...o); return g; };
+export const V = (a, b, c) => new THREE.Vector3(a, b, c), at = (o, a, b, c, rx = 0, ry = 0, rz = 0) => { o.position.set(a, b, c); o.rotation.set(rx, ry, rz); return o; }, grp = (...o) => { const g = new THREE.Group(); if (o.length) g.add(...o); return g; };
 export const mesh = (geo, col, o) => { const m = new THREE.Mesh(geo, gloss(col, { envMapIntensity: 0, roughness: .5, ...o })); m.castShadow = m.receiveShadow = true; return m; }, lit = c => new THREE.MeshBasicMaterial({ color: c });
 const markImg = new Image(); markImg.src = 'assets/mark.png'; await markImg.decode();
 export const TABLE = [.5, .93, .62];
