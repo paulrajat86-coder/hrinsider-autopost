@@ -39,5 +39,12 @@ export function talk(t, tags) {
 // the small table robot that stands for the AI
 export function tableRobot(cafe) {
   const { THREE } = K, [TX, TY, TZ] = cafe.table, g = new THREE.Group(), rb = R.robot(), S = .155; rb.position.y = 1.87 * S; rb.scale.setScalar(S); g.add(rb); g.position.set(TX + .02, TY, TZ + .42); cafe.scene.add(g); const l = new THREE.PointLight('#59F0FF', 1.2, 1.4, 1.5); l.position.set(0, .35, .35); g.add(l);
-  return (t, { on = 1, pop = 1, bow = 0, turn = 0, shrug = 0, hop = 0 }) => { g.visible = !!on && pop > 0; g.scale.setScalar(Math.max(.01, pop)); g.rotation.set(bow * .42, turn, shrug * .22 * Math.sin(t * 9)); g.position.y = TY + .05 * hop * Math.abs(Math.sin(t * 8)) + .03 * shrug; const e = (t * .5) % 1 < .05 ? .15 : 1; rb.userData.eyes.forEach((q, i) => q.scale.set(1, bow > .3 ? .2 : shrug ? (i ? .5 : 1.2) : e, .4)); rb.userData.tip.material.color.set(t % .4 < .2 ? '#FF6B4A' : '#FFC91F'); };
+  return Object.assign((t, { on = 1, pop = 1, bow = 0, turn = 0, shrug = 0, hop = 0 }) => { g.visible = !!on && pop > 0; g.scale.setScalar(Math.max(.01, pop)); g.rotation.set(bow * .42, turn, shrug * .22 * Math.sin(t * 9)); g.position.y = TY + .05 * hop * Math.abs(Math.sin(t * 8)) + .03 * shrug; const e = (t * .5) % 1 < .05 ? .15 : 1; rb.userData.eyes.forEach((q, i) => q.scale.set(1, bow > .3 ? .2 : shrug ? (i ? .5 : 1.2) : e, .4)); rb.userData.tip.material.color.set(t % .4 < .2 ? '#FF6B4A' : '#FFC91F'); }, { group: g });
+}
+// the hook: everyday uses stacked as pills, one per spoken word. uses: [[text, background, text colour, time]]
+export const useStack = (t, uses, until, y0 = 270, step = 205) => uses.forEach(([s, bg, fg, a], i) => stamp(t, a, until - a, () => pill(s, 104, bg, fg), W / 2, y0 + i * step, i % 2 ? .02 : -.025, 2));
+// the reel being sent on WhatsApp. msgs: [[who, text, colour]]
+export function waShare(t, a, title, msgs, gap = .3) {
+  x.save(); x.translate(W / 2, 0); x.shadowColor = 'rgba(0,0,0,.5)'; x.shadowBlur = 40; rr(-490, 190, 980, 150, 50, E.white); x.shadowBlur = 0; logo(x, 'whatsapp', -395, 265, 118); put(x, title, 60, 270, 72, E.ink, 760);
+  msgs.forEach(([n, s, c], i) => { const k = outBack(prog(t, a + .12 + i * gap, .2), 1.6); if (k <= 0) return; x.save(); x.translate(i % 2 ? 60 : -60, 460 + i * 220); x.scale(k, k); x.shadowColor = 'rgba(0,0,0,.5)'; x.shadowBlur = 30; rr(-400, -90, 800, 180, 50, E.bone); x.shadowBlur = 0; x.fillStyle = c; x.beginPath(); x.arc(-305, 0, 60, 0, 7); x.fill(); put(x, n[0], -305, 4, 70, E.ink); put(x, n.toUpperCase(), -215, -36, 40, '#8b7466', 560, big, 'left'); put(x, s, -215, 28, 58, E.ink, 580, q => body(q, 700), 'left'); x.restore(); }); x.restore();
 }
