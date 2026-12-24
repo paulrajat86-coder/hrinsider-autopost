@@ -24,10 +24,29 @@ def many(f, n, gap, k=1):
     return x
 def buzz(): t = T(.32); return .16 * np.sign(np.sin(2 * np.pi * 95 * t)) * np.exp(-t * 3)
 F = {"whoosh": lambda: load("transition_swosh_swoosh_whoosh_air", .5, .42), "swipe": lambda: load("transition_swipe_whoosh", .4, .4), "plop": lambda: load("notify_plop_sound", .5, .42), "ding": lambda: load("notify_ping_2", 1.0, .26), "ping": lambda: load("notify_ping", 1.2, .32), "cash": lambda: load("sting_cash_register", 1.1, .5), "power": lambda: load("sting_powerup", .4, .3), "correct": lambda: load("sting_correct", .4, .32), "scratch": lambda: load("sting_record_scratch_2", .5, .42), "vibrate": lambda: load("office_phone_vibration", .7, .5), "boom": boom, "thud": thud, "click": click, "rise": rise, "buzz": buzz, "riffle": lambda: many(click, 10, .057, .7), "riffle3": lambda: many(thud, 3, .09), "ticks": lambda: many(click, 22, .035, .45)}
+# sounds with a length: G[kind](seconds)
+def keys(d): x = load("office_keyboard_typing_tapping", 9, .5); x = x[: int(d * SR)]; n = int(.05 * SR); x[-n:] *= np.linspace(1, 0, n); return x / np.abs(x).max() * .42
+def edge(x, a=.15, b=.3): n, m = int(a * SR), int(b * SR); x[:n] *= np.linspace(0, 1, n); x[-m:] *= np.linspace(1, 0, m); return x
+def rain(d):
+    t = T(d); x = band(rng.standard_normal(len(t)), 1200, 9000) * .035
+    for a in rng.integers(0, len(t) - 900, int(d * 45)): q = np.arange(800) / SR; x[a:a + 800] += .05 * rng.random() * np.sin(2 * np.pi * rng.uniform(900, 3200) * q) * np.exp(-q * 260)
+    return edge(x)
+def pour(d): t = T(d); f = np.cumsum(420 + 520 * t / d + 160 * np.repeat(rng.standard_normal(len(t) // 1200 + 1), 1200)[: len(t)]) / SR; return edge(.13 * np.sin(2 * np.pi * f) + band(rng.standard_normal(len(t)), 700, 3800) * .16, .05, .12)
+def putt(d): t = T(d); e = np.sin(np.pi * t / d) ** 1.5; p = (t * 23) % 1; return e * (.34 * np.sin(2 * np.pi * 88 * t) * np.exp(-p * 5) + .2 * band(rng.standard_normal(len(t)), 150, 1400) * np.exp(-p * 8))
+def rewind(d):
+    t = T(d); s = np.sin(np.pi * t / d) ** .6; w = 600 + 1500 * (t / d) + 380 * np.sin(2 * np.pi * 13 * t); return edge(s * (.13 * np.sin(2 * np.pi * np.cumsum(w) / SR) * (.6 + .4 * np.sign(np.sin(2 * np.pi * 26 * t))) + .2 * band(rng.standard_normal(len(t)), 900, 5000) * (.5 + .5 * np.sin(2 * np.pi * 13 * t))), .04, .08)
+def horn():  # the two-note bulb horn of an auto rickshaw
+    x = np.zeros(int(.5 * SR))
+    for a, f, d in [(0, 392, .13), (.18, 330, .24)]: t = T(d); y = np.tanh(2.2 * np.sin(2 * np.pi * f * t + 1.2 * np.sin(2 * np.pi * f * 2 * t))) * np.minimum(t / .012, 1) * np.minimum((d - t) / .04, 1); i = int(a * SR); x[i:i + len(y)] += band(y, 250, 3500) * .3
+    return x
+def steam(): t = T(.8); return band(rng.standard_normal(len(t)), 3000, 11000) * np.sin(np.pi * t / .8) ** 2 * .22
+F |= {"horn": horn, "steam": steam, "pop": F["plop"], "fail": lambda: buzz() * 2.2}
+G = {"keys": keys, "rain": rain, "pour": pour, "putt": putt, "rewind": rewind}
 N = int((total + 2) * SR); fx = np.zeros(N); mem = {}
-for t, k in cues:
-    if k not in mem: mem[k] = F[k]()
-    x = mem[k]; i = int(max(t, 0) * SR); x = x[: N - i]; fx[i:i + len(x)] += x
+for t, k, *d in cues:
+    d = d[0] if d and d[0] else None; key = (k, d)
+    if key not in mem: mem[key] = G[k](d or 1.0) if k in G else F[k]()
+    x = mem[key]; i = int(max(t, 0) * SR); x = x[: N - i]; fx[i:i + len(x)] += x
 
 # music: four on the floor, off-beat hats, a gritty bass and a glassy pluck; A minor, i VI III VII
 mu = np.zeros(N); duck = np.ones(N)
@@ -39,12 +58,12 @@ def hat(d): t = T(d); return band(rng.standard_normal(len(t)), 7000, 16000) * np
 def clap(): t = T(.2); return band(rng.standard_normal(len(t)), 900, 6000) * np.exp(-t * 22)
 def bass(f, d): t = T(d); return np.tanh(1.8 * np.sin(2 * np.pi * f * t) + .5 * np.sin(4 * np.pi * f * t)) * np.minimum(t / .004, 1) * np.exp(-t * 5)
 def pluck(f): t = T(.5); return (np.sin(2 * np.pi * f * t + 2.2 * np.exp(-t * 14) * np.sin(4 * np.pi * f * t))) * np.minimum(t / .003, 1) * np.exp(-t * 8)
-wait = next((t for t, k in cues if k == "scratch"), 1e9)
+wait = next((t for t, k, *_ in cues if k == "scratch"), 1e9)
 for bar in range(int(total // 2) + 1):
     b0 = bar * 2.0; root = [0, -4, 3, -2][bar % 4]; tri = [0, 3, 7, 12] if bar % 4 == 0 else [0, 4, 7, 12]
     for s in range(16):
         t = b0 + s * .125
-        if wait - .05 < t < wait + .55 or t > total - .9: continue   # the beat stops on WAIT and for the end
+        if wait - .05 < t < wait + .55 or t > total - .9 or any(a - .02 < t < a + d for a, k, *q in cues if k == "rewind" for d in q): continue   # the beat stops for a rewind, on WAIT and at the end
         if s % 4 == 0: add(kick(), t, .8); i = int(t * SR); n = min(int(.22 * SR), N - i); duck[i:i + n] = np.minimum(duck[i:i + n], np.linspace(.35, 1, n)) if n > 0 else 1
         if s % 4 == 2: add(hat(.16), t, .3)
         elif bar % 2: add(hat(.05), t, .14)
@@ -53,7 +72,7 @@ for bar in range(int(total // 2) + 1):
         if s in (0, 3, 6, 8, 11, 14): add(pluck(hz(root + tri[(s * 3 + bar) % 4]) * 2), t, .13)
 mu *= .5 + .5 * duck; mu = mu / np.abs(mu).max() * .8
 sf.write(f"{W}/fx.wav", fx.astype(np.float32), SR); sf.write(f"{W}/mu.wav", mu.astype(np.float32), SR)
-f = ("[1:a]aresample=48000,loudnorm=I=-16:TP=-2,aresample=48000,asplit[v][k];[2:a]volume=.75[f];[3:a]volume=.3[m0];[m0][k]sidechaincompress=threshold=.03:ratio=4:release=220[m];"
+f = ("[1:a]aresample=48000,loudnorm=I=-16:TP=-2,aresample=48000,asplit[v][k];[2:a]volume=.75[f];[3:a]volume=.4[m0];[m0][k]sidechaincompress=threshold=.03:ratio=4:release=220[m];"
      f"[v][f][m]amix=inputs=3:normalize=0,alimiter=limit=0.8:level=0,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000,afade=t=out:st={total-0.3:.2f}:d=0.3[a]")
 out = f"{W}/{spec['out']}"
 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{W}/video.mp4", "-i", f"{W}/vo.wav", "-i", f"{W}/fx.wav", "-i", f"{W}/mu.wav", "-filter_complex", f, "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-t", str(total), "-movflags", "+faststart", out], check=True)

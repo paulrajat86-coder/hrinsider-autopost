@@ -63,8 +63,8 @@ export function mark(x, cx, cy, s, ry = -.6, rx = .5, glowPx = 0) {
   x.restore();
 }
 const small = document.createElement('canvas'); small.width = 135; small.height = 240; const sx = small.getContext('2d');
-function bloom(k) { sx.globalCompositeOperation = 'source-over'; sx.filter = 'none'; sx.drawImage(K.out, 0, 0, 135, 240); sx.globalCompositeOperation = 'multiply'; sx.drawImage(K.out, 0, 0, 135, 240); sx.drawImage(K.out, 0, 0, 135, 240); sx.globalCompositeOperation = 'copy'; sx.filter = 'blur(5px)'; sx.drawImage(small, 0, 0); g2.save(); g2.globalCompositeOperation = 'screen'; g2.globalAlpha = k; g2.imageSmoothingQuality = 'high'; g2.drawImage(small, 0, 0, W, H); g2.restore(); }
-function captions(t, y, kind) {
+export function bloom(k) { sx.globalCompositeOperation = 'source-over'; sx.filter = 'none'; sx.drawImage(K.out, 0, 0, 135, 240); sx.globalCompositeOperation = 'multiply'; sx.drawImage(K.out, 0, 0, 135, 240); sx.drawImage(K.out, 0, 0, 135, 240); sx.globalCompositeOperation = 'copy'; sx.filter = 'blur(5px)'; sx.drawImage(small, 0, 0); g2.save(); g2.globalCompositeOperation = 'screen'; g2.globalAlpha = k; g2.imageSmoothingQuality = 'high'; g2.drawImage(small, 0, 0, W, H); g2.restore(); }
+export function captions(t, y, kind) {
   const l = R.L.find(l => t >= l.a - .03 && t < l.b + .1); if (!l) return; const x = g2, i = Math.max(0, l.words.findLastIndex(w => t >= w.a - .03)), c = l.chunks.find(c => i >= c[0] && i <= c[1]); if (c[2]) return;
   const ws = l.words.slice(c[0], c[1] + 1), px = 76, sp = 24, on = { black: E.ember, bone: E.ember, ember: E.ink }[kind], off = kind === 'bone' ? E.ink : E.white; x.save(); x.font = body(px); x.textBaseline = 'middle'; x.textAlign = 'center';
   const wd = ws.map(w => x.measureText(w.w).width), tot = wd.reduce((a, b) => a + b, 0) + sp * (ws.length - 1), sc = Math.min(1, (W - 150) / tot); let X = -tot / 2; x.translate(W / 2, y); x.scale(sc, sc);
