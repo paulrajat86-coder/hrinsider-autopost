@@ -1,0 +1,17 @@
+{"out": "Chicha ka udhaar khata.mp4", "beat": "folk", "tempo": 1.12, "tail": 3.2, "takes": "work/khata/el", "lines": [
+ {"src": "y", "from": 0.02, "to": 5.55, "who": "you", "cap": "~Dukaan ka udhaar,|~society ka hisaab,|~purane bill:|Photo se list|ban jaati!", "at": [0.08, 0.52, 0.68, 1.36, 1.88, 2.0, 2.72, 3.2, 3.92, 4.32, 4.56, 4.88, 5.04], "gap": 0.2},
+ {"src": "c", "from": 0.08, "to": 4.62, "who": "chicha", "cap": "~Chaalis saal|~ka udhaar!|Kiska kitna,|mereku bhi|nai maloom.", "at": [0.16, 0.72, 1.04, 1.2, 2.2, 2.72, 3.5, 3.92, 4.04, 4.24], "gap": 0.2},
+ {"src": "y", "from": 5.82, "to": 8.0, "who": "you", "cap": "~Photo kheencho.|Main tool|banata hoon.", "at": [5.89, 6.16, 6.88, 7.2, 7.44, 7.7], "gap": 0.2},
+ {"src": "c", "from": 5.06, "to": 6.2, "who": "chicha", "cap": "Coding aati tereku?", "at": [5.107, 5.44, 5.68], "gap": 0.35},
+ {"src": "y", "from": 8.28, "to": 10.7, "who": "you", "cap": "~Nai.|Claude Code|ku aati.", "at": [8.4, 9.24, 9.76, 10.08, 10.24], "gap": 0.25},
+ {"src": "y", "from": 11.0, "to": 15.9, "who": "you", "cap": "Folder mein|photo daalo.|~Bolo: har entry padho,|~andaaza nakko lagao.", "at": [11.04, 11.44, 11.68, 11.96, 12.6, 13.3, 13.6, 13.96, 14.56, 15.12, 15.44], "gap": 0.9},
+ {"src": "c", "from": 6.86, "to": 9.5, "who": "chicha", "cap": "Ye likhai toh|main khud nai|padh sakta!", "at": [7.3, 7.6, 8.0, 8.16, 8.36, 8.6, 8.84, 9.0], "gap": 0.25},
+ {"src": "y", "from": 16.18, "to": 18.45, "who": "you", "cap": "Phir bolo:|~search wala page|~banao.", "at": [16.24, 16.4, 17.05, 17.44, 17.76, 18.08], "gap": 1.5},
+ {"src": "c", "from": 9.84, "to": 12.05, "who": "chicha", "cap": "Arre, Saleem bhai|~teen-teen baar?", "at": [9.9, 10.52, 10.92, 11.2, 11.68], "gap": 2.0},
+ {"src": "y", "from": 18.74, "to": 22.12, "who": "you", "cap": "~Teen spelling,|~ek aadmi.|Bola, theek|kar diya.", "at": [18.8, 19.12, 19.84, 20.08, 20.74, 21.32, 21.6, 21.76], "gap": 0.4},
+ {"src": "y", "from": 22.3, "to": 27.75, "who": "you", "cap": "Ek rakam padhi|nai gayi.|AI ne andaaza|~nai lagaya,|sawaal ka nishaan|likha.", "at": [22.4, 22.72, 23.12, 23.52, 23.76, 24.38, 24.72, 24.92, 25.48, 25.68, 26.35, 26.72, 26.88, 27.28], "gap": 1.95},
+ {"src": "y", "from": 27.9, "to": 30.72, "who": "you", "cap": "Page ke total se|nikli:|~do sau bees!", "at": [27.989, 28.28, 28.48, 28.8, 28.96, 29.6, 29.84, 30.12], "gap": 0.5},
+ {"src": "y", "from": 30.86, "to": 33.78, "who": "you", "cap": "Ab poocho:|sabse zyada|udhaar kiska?", "at": [30.94, 31.2, 31.85, 32.48, 32.88, 33.253], "gap": 1.1},
+ {"src": "c", "from": 12.56, "to": 15.28, "who": "chicha", "cap": "Ye toh...|mera saala hai!", "at": [12.7, 13.12, 13.95, 14.5, 14.96], "gap": 0.9},
+ {"src": "c", "from": 15.6, "to": 18.05, "who": "chicha", "cap": "~Biwi dekh legi!|Delete ka button|kidhar hai?", "at": [15.673, 15.92, 16.08, 16.82, 17.2, 17.32, 17.6, 17.84], "gap": 0.3},
+ {"src": "y", "from": 33.98, "to": 36.05, "who": "you", "cap": "Poore steps hona?|KHATA likho!", "at": [34.05, 34.32, 34.64, 35.26, 35.6], "gap": 0.15}]}
