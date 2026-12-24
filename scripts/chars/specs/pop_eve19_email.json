@@ -1,0 +1,180 @@
+{
+ "out": "19 Dec 7.30 PM - Same work, one gets promoted.mp4",
+ "beats": [
+  {
+   "say": "Same work. Same team. Only one of them gets promoted.",
+   "scene": {
+    "type": "hook",
+    "bg": [
+     255,
+     210,
+     63
+    ],
+    "l1": "SAME WORK.",
+    "l2": "ONE GETS PROMOTED",
+    "card": {
+     "kind": "bubble",
+     "from": "Manager",
+     "text": "Great update. Let's put you on the leadership project.",
+     "who": "w",
+     "y": 720
+    }
+   }
+  },
+  {
+   "say": "Guess the difference. A, B, or C?",
+   "gap": 1.4,
+   "scene": {
+    "type": "quiz",
+    "q": "GUESS THE DIFFERENCE",
+    "timer": true,
+    "cap_y": 1560,
+    "opts": [
+     [
+      "A",
+      "Works late every day"
+     ],
+     [
+      "B",
+      "How they write emails"
+     ],
+     [
+      "C",
+      "Knows the boss"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "It's B. The way they write emails.",
+   "scene": {
+    "type": "quiz",
+    "q": "GUESS THE DIFFERENCE",
+    "reveal": "B",
+    "stamp": "IT'S B",
+    "cap_y": 1560,
+    "opts": [
+     [
+      "A",
+      "Works late every day"
+     ],
+     [
+      "B",
+      "How they write emails"
+     ],
+     [
+      "C",
+      "Knows the boss"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Line one. Don't just list options. Say, here's what I recommend. Your manager only has to say yes.",
+   "scene": {
+    "type": "card",
+    "title": "LINE 1",
+    "sub": "\"Here's what I recommend\"",
+    "card": {
+     "kind": "doc",
+     "title": "Re: Vendor shortlist",
+     "rows": [
+      [
+       "Option A",
+       "₹4.2 lakh"
+      ],
+      [
+       "Option B",
+       "₹3.6 lakh"
+      ],
+      [
+       "I recommend",
+       "Option B"
+      ]
+     ],
+     "hi": 2,
+     "y": 560
+    },
+    "char": "m",
+    "cap_y": 1500
+   }
+  },
+  {
+   "say": "Line two. Put a date on every promise. By Friday, I'll share the fix.",
+   "scene": {
+    "type": "card",
+    "bg": [
+     27,
+     53,
+     214
+    ],
+    "dark": true,
+    "title": "LINE 2",
+    "sub": "\"By Friday, I'll...\"",
+    "card": {
+     "kind": "calendar",
+     "cal": [
+      "FRI",
+      "DEADLINE",
+      "root cause + fix"
+     ],
+     "y": 560
+    },
+    "char": "m",
+    "char_x": 820,
+    "cap_y": 1500
+   }
+  },
+  {
+   "say": "But wait. Line three is the one leaders notice most.",
+   "scene": {
+    "type": "rehook",
+    "word": "WAIT.",
+    "sub": "leaders notice line 3",
+    "cap_y": 1100,
+    "char": "w"
+   }
+  },
+  {
+   "say": "Lead with the summary. Busy leaders often read only the first line.",
+   "scene": {
+    "type": "card",
+    "title": "LINE 3",
+    "sub": "Lead with the summary",
+    "card": {
+     "kind": "doc",
+     "title": "Q1 launch: on track",
+     "rows": [
+      [
+       "Summary",
+       "On track for 12 Jan"
+      ],
+      [
+       "Risk",
+       "1, already handled"
+      ],
+      [
+       "Need from you",
+       "Nothing"
+      ]
+     ],
+     "hi": 0,
+     "y": 560
+    },
+    "char": "w",
+    "cap_y": 1500
+   }
+  },
+  {
+   "say": "Which one will you try tomorrow? Comment one, two, or three. Follow HR Insider.",
+   "scene": {
+    "type": "cta",
+    "l1": "1, 2 OR 3?",
+    "l2": "Comment the line you'll try",
+    "word": "2",
+    "reply": "Trying it tomorrow",
+    "cap_y": 1480
+   }
+  }
+ ]
+}
