@@ -44,7 +44,7 @@ export function iraniCafe() {
   part(grp(at(chair(), TX, 0, -.42), at(chair(), 1.72, 0, .55, 0, -PI / 2 + .25)));
   part(grp(box(2.5, .56, .1, '#8E1F16', .06), at(print(2.4, .48, 400, (x, w, h) => { x.fillStyle = '#7A150E'; x.fillRect(0, 0, w, h); x.strokeStyle = '#FFD25A'; x.lineWidth = 8; x.strokeRect(14, 14, w - 28, h - 28); say(x, 'IRANI CAFE', w / 2, h / 2 + 6, 108, '#FFD25A'); }, 1), 0, 0, .053)), -.35, 2.34, -1.8);
   const hands = [[.14, .035], [.2, .022]].map(([l, w]) => grp(at(new THREE.Mesh(new THREE.BoxGeometry(w, l, .01), new THREE.MeshBasicMaterial({ color: '#1A1210' })), 0, l / 2, 0))); hands[0].position.z = .062; hands[1].position.z = .07;
-  part(grp(at(cyl(.33, .33, .09, '#6B3B22', {}, 48), 0, 0, 0, PI / 2), at(new THREE.Mesh(new THREE.CircleGeometry(.28, 48), new THREE.MeshBasicMaterial({ map: tex(400, 400, x => { x.fillStyle = '#FFF8EA'; x.fillRect(0, 0, 400, 400); for (let i = 1; i < 13; i++) { const a = i * PI / 6; say(x, String(i), 200 + Math.sin(a) * 155, 200 - Math.cos(a) * 155, 42, '#1A1210', 800); } }) })), 0, 0, .05), ...hands), 1.72, 2.22, -1.83);
+  const clockP = part(grp(at(cyl(.33, .33, .09, '#6B3B22', {}, 48), 0, 0, 0, PI / 2), at(new THREE.Mesh(new THREE.CircleGeometry(.28, 48), new THREE.MeshBasicMaterial({ map: tex(400, 400, x => { x.fillStyle = '#FFF8EA'; x.fillRect(0, 0, 400, 400); for (let i = 1; i < 13; i++) { const a = i * PI / 6; say(x, String(i), 200 + Math.sin(a) * 155, 200 - Math.cos(a) * 155, 42, '#1A1210', 800); } }) })), 0, 0, .05), ...hands), 1.72, 2.22, -1.83);
   part(at(grp(box(.94, .62, .03, '#1C3A2E', .02), at(print(.9, .58, 500, (x, w, h) => { x.fillStyle = '#17352A'; x.fillRect(0, 0, w, h); say(x, 'UDHAAR', w / 2, h * .32, 74, '#FFF3D6'); say(x, 'KAL MILEGA', w / 2, h * .68, 52, '#FFD25A'); }), 0, 0, .02)), 0, 0, 0, 0, 0, -.03), -1.42, .5, -.36);
   // people: a body, a head that can turn and talk, and arms that reach for a point
   const people = [], V = (x, y, z) => new THREE.Vector3(x, y, z);
@@ -86,7 +86,7 @@ export function iraniCafe() {
 
   const col = new THREE.Color(), sitY = -.2;
   function update(t, st, cam, gl) {
-    const { build = 1, fan: fk = 1, colour = 1, light = 1, chai = 1, pour = 0, dip = null, night = 0, cups = 0, hour = 5.1, rent = 0, bowed = 0, talk = {}, look = 0, friendX = null, dim = 0, chairSpot = 0, wave = 0, pouring = 1 } = st, n = ease(clamp(colour)), li = ease(clamp(light)), N3 = N + 3;
+    const { build = 1, fan: fk = 1, colour = 1, light = 1, chai = 1, pour = 0, dip = null, night = 0, cups = 0, hour = 5.1, rent = 0, bowed = 0, talk = {}, look = 0, friendX = null, dim = 0, clockFall = 0, chairSpot = 0, wave = 0, pouring = 1 } = st, n = ease(clamp(colour)), li = ease(clamp(light)), N3 = N + 3;
     parts.forEach((p, i) => { const k = clamp((build * N3 - i) / 3); p.visible = k > 0; p.position.y = p.userData.home + (1 - back(k)) * 5; p.scale.set(1, 1 + .16 * Math.sin(k * PI) * (k > .6 ? -1 : 1), 1); });
     const all = clamp(build * N3 - N - 1.2); for (const o of [cup, cup2, plate]) { o.visible = all > 0; o.scale.setScalar(Math.max(.01, back(all))); }
     paint.forEach((m, i) => { m.color.copy(CLAY).lerp(m.userData.to, ease(clamp(colour * 2.2 - (i / paint.length) * 1.2))); }); prints.forEach(m => { m.material.opacity = n; }); hands.forEach(h => { h.visible = true; });
@@ -94,7 +94,8 @@ export function iraniCafe() {
     const D = 1 - dim * .86; hemi.intensity = lerp(1.7, lerp(.85, .55, night), n) * D; hemi.color.set('#ffffff').lerp(new THREE.Color('#c9a0b8').lerp(new THREE.Color('#7f95d8'), night), n); hemi.groundColor.set('#c9a88f').lerp(new THREE.Color('#3a1c26'), n); sun.intensity = lerp(2.1, lerp(1.15, .4, night), n) * D; sun.color.set('#fff4e6').lerp(new THREE.Color('#FFB27A').lerp(new THREE.Color('#8fa8ff'), night), n);
     fill.intensity = 7 * li * (1 - dim); const flick = 1 + .03 * Math.sin(t * 23); lights.forEach(l => { l.intensity = l.userData.power * li * flick * D; }); halos.forEach(([h, a]) => { h.material.opacity = a * li * flick * D; h.visible = li > .01; }); bulbM.color.set('#CDB9A8').lerp(new THREE.Color('#FFF3CF'), li).multiplyScalar(D);
     bulbs.forEach((b, i) => { b.visible = light > i * .08 && build >= 1; });
-    // clock and fan
+    // clock and fan; clockFall 0..1: the clock tips and drops off the wall
+    if (clockFall > 0) { const k = clamp(clockFall * 1.6 - .35); clockP.position.y = clockP.userData.home - 2.05 * k * k + .22 * Math.abs(Math.sin(clamp(clockFall * 2.6 - 1.6) * PI)); clockP.rotation.z = -.5 * clamp(clockFall * 4) - 2.2 * k; clockP.position.z = -1.83 + .3 * k; } else { clockP.rotation.z = 0; clockP.position.z = -1.83; }
     hands[0].rotation.z = -hour / 12 * PI * 2; hands[1].rotation.z = -(hour % 1) * PI * 2;
     fan.visible = fk > 0; fan.position.set(.55, 3.72 + (1 - back(clamp(fk))) * 4, .0); blades.rotation.y = t * 9 * clamp(fk * 2 - 1); swing.rotation.z = .13 * Math.sin(t * 7) * (1 + 1.5 * bump(fk)); swing.rotation.x = .07 * Math.sin(t * 5.3);
     // people

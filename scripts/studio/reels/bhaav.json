@@ -1,0 +1,14 @@
+{"out": "Bhaav-taav practice.mp4", "beat": "folk", "tempo": 1.12, "tail": 2.9, "takes": "work/bhaav/el", "lines": [
+ {"src": "n", "from": 0.02, "to": 3.06, "who": "you", "cap": "~Miyan,|~Laad Bazaar mein|~har baar|~loot jaata hoon!", "at": [0.1, 0.88, 1.2, 1.52, 1.84, 2.1, 2.37, 2.6, 2.9], "gap": 0.3},
+ {"src": "c", "from": 0.1, "to": 1.5, "who": "chicha", "cap": "Shakal hi|aisi hai.", "at": [0.2, 0.66, 0.85, 1.17], "gap": 0.55},
+ {"src": "n", "from": 3.42, "to": 5.56, "who": "you", "cap": "Is baar AI se|practice karke|jaunga.", "at": [3.5, 3.76, 4.12, 4.4, 4.57, 4.91, 5.16], "gap": 2.35},
+ {"src": "a", "from": 0.02, "to": 2.0, "who": "ai bhaiya", "cap": "Pandra sau.|Last price!", "at": [0.08, 0.5, 1.13, 1.5], "gap": 0.2},
+ {"src": "n", "from": 5.86, "to": 6.46, "who": "you", "cap": "Paanch sau!", "at": [5.95, 6.2], "gap": 0.25},
+ {"src": "a", "from": 2.22, "to": 4.88, "who": "ai bhaiya", "cap": "Paanch sau mein|dabba aata,|choodi nai!", "at": [2.3, 2.6, 2.86, 3.03, 3.45, 4.02, 4.48], "gap": 0.4},
+ {"src": "n", "from": 6.86, "to": 9.16, "who": "you", "cap": "Achha...|theek hai,|de do.", "at": [6.96, 8.12, 8.4, 8.8, 8.95], "gap": 1.0},
+ {"src": "c", "from": 1.82, "to": 3.92, "who": "chicha", "cap": "Itni jaldi|maan gaye?|~Kaiku?!", "at": [1.95, 2.24, 2.53, 2.74, 3.42], "gap": 0.35},
+ {"src": "g", "from": 0.7, "to": 7.04, "who": "you", "cap": "AI ne galti pakdi.|~Beech ka bhaav nai bola,|~jaane ka naatak nai kiya.", "at": [0.8, 1.16, 1.68, 2.04, 3.12, 3.44, 3.6, 4.08, 4.36, 5.12, 5.48, 5.68, 6.16, 6.44], "gap": 0.45},
+ {"src": "n", "from": 14.04, "to": 16.94, "who": "you", "cap": "Dobara!|Paanch sau.|Nai?|Toh main chala!", "at": [14.23, 14.97, 15.2, 15.76, 16.35, 16.46, 16.63], "gap": 0.45},
+ {"src": "a", "from": 5.1, "to": 7.2, "who": "bhaiya", "cap": "Arre suno suno!|Chhe sau,|le jao!", "at": [5.18, 5.36, 5.6, 6.1, 6.4, 6.72, 6.88], "gap": 0.6},
+ {"src": "c", "from": 4.56, "to": 7.98, "who": "chicha", "cap": "Wah!|Bas mere bill pe|try nakko karo.", "at": [4.7, 5.58, 6.32, 6.71, 6.96, 7.13, 7.36, 7.69], "gap": 0.45},
+ {"src": "n", "from": 17.18, "to": 18.78, "who": "you", "cap": "Prompt hona?|BHAAV likho!", "at": [17.27, 17.62, 18.15, 18.4], "gap": 0.15}]}

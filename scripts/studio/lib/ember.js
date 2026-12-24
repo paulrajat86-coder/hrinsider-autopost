@@ -85,3 +85,8 @@ export function reel(scenes, cues) {
   }
   return { draw, S, cues: { S, ev: cues } };
 }
+// the page's mark: Chicha over the AI CAFE sign, in a gold ring. (cx, cy) is the middle, h the height. Waits for the picture before a reel starts.
+const chicha = new Image(); chicha.src = 'assets/chicha-mark.jpg'; await chicha.decode().catch(() => {});
+export function cafeMark(x, cx, cy, h, { glowPx = 0, spark = 1 } = {}) {
+  const r = h / 2 * (1 + (spark - 1) * .25); x.save(); x.translate(cx, cy); x.beginPath(); x.arc(0, 0, r, 0, 7); x.fillStyle = '#FFC46B'; if (glowPx) { x.shadowColor = '#FF8A2A'; x.shadowBlur = glowPx; } x.fill(); x.shadowBlur = 0; x.beginPath(); x.arc(0, 0, r * .945, 0, 7); x.clip(); x.drawImage(chicha, -r, -r, r * 2, r * 2); x.restore();
+}
