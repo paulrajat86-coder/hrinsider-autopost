@@ -1,0 +1,25 @@
+// Shared parts of the Muse and Claude widget reels: the camera runner, a phone drawn large, people who visit, and the card that stands where a real phone recording goes.
+import * as K from './kit.js'; import * as R from './reel.js'; import * as M from './ember.js'; import * as U from './cafe2d.js'; import { std, mk, cyl, box, V, actor } from './props.js';
+const { THREE, W, H, g2: x, lerp, prog, outBack, outCubic } = K, { E, put, big, body, logo } = M, { rr } = U;
+export const ease = k => k * k * (3 - 2 * k), GREEN = '#2FA36B', RED = '#E3261B', TEAL = '#1F7F7C', SKY = '#3E7BD6', SUN = '#FFC533';
+// shots: [[start, camera from, camera to, look at]]; jolts: [[time, size]]
+export const camera = (shots, total, jolts = []) => t => {
+  const i = Math.max(0, shots.findLastIndex(s => t >= s[0])), s = shots[i], q = (shots[i + 1]?.[0] ?? total) - s[0], u = prog(t, s[0], q), k = outCubic(u) * .6 + u * .4, p = s[1].map((a, n) => lerp(a, s[2][n], k)), j = jolts.reduce((a, [b, z]) => a + R.shake(t, b, z), 0);
+  K.camera.position.set(p[0], p[1] + j, p[2]); K.camera.up.set(0, 1, 0); K.camera.lookAt(s[3][0], s[3][1] + j * .5, s[3][2]);
+};
+export const NEAR = [[-.1, 2.0, 2.7], [-.28, 1.95, 2.15], [-.6, 1.75, .7]], WIDE = [[.7, 2.4, 5.4], [.4, 2.3, 4.9], [.1, 1.55, .4]], YOU = [[.5, 1.8, 3.3], [.5, 1.75, 2.9], [.5, 1.6, 0]];
+export const flash = (t, a, k = .6) => { const f = 1 - prog(t, a, .22); if (t >= a && f > 0) { x.save(); x.globalAlpha = f * k; x.fillStyle = '#fff'; x.fillRect(0, 0, W, H); x.restore(); } };
+// two lines of big type: a small one over a glowing one
+export const duo = (t, a, b, one, two, { y = 370, px = 170, col = E.gold, rot = -.02, from = 2 } = {}) => { if (t < a || t >= b) return; y = Math.max(y, 262 + px * .62); U.stamp(t, a, b - a + .1, () => { put(x, one, 0, -px * .62, Math.min(130, px * .8), E.white, 940); U.glowText(two, px * .5, px, col); }, W / 2, y, rot, from); };
+export const chip = (t, a, b, s, px, bg, fg, y = 340, rot = -.03) => { if (t >= a && t < b) U.stamp(t, a, b - a + .1, () => U.pill(s, px, bg, fg), W / 2, y, rot, 2.2); };
+// a phone drawn flat and large; fn draws its screen in a 0,0,w,h box
+export function phone(cx, y, w, h, bg, fn, rot = 0) { x.save(); x.translate(cx, y + h / 2); x.rotate(rot); x.shadowColor = 'rgba(0,0,0,.6)'; x.shadowBlur = 60; rr(-w / 2 - 22, -h / 2 - 22, w + 44, h + 44, 90, '#0E0D12'); x.shadowBlur = 0; x.beginPath(); x.roundRect(-w / 2, -h / 2, w, h, 70); x.clip(); x.translate(-w / 2, -h / 2); x.fillStyle = bg; x.fillRect(0, 0, w, h); fn(w, h); x.restore(); }
+// where a result from Rajat's phone goes. It must never reach a finished video: the reel's READY flag draws the real thing in its place
+export function testCard(t, a, b, title, what) { const k = outBack(prog(t, a, .2), 1.2); if (t < a || t >= b) return; U.veil(.55); x.save(); x.translate(W / 2, 720); x.scale(k, k); rr(-470, -330, 940, 660, 50, E.bone); x.setLineDash([34, 22]); x.lineWidth = 10; x.strokeStyle = E.ember; x.beginPath(); x.roundRect(-440, -300, 880, 600, 36); x.stroke(); x.setLineDash([]); put(x, 'DRAFT', 0, -210, 60, E.ember, 800); put(x, title, 0, -95, 92, E.ink, 820); what.forEach((s, i) => put(x, s, 0, 20 + i * 84, 58, '#5b4c44', 820, p => body(p, 700))); x.restore(); }
+export const draftTag = () => { x.save(); x.translate(W - 128, 126); rr(-88, -34, 176, 68, 34, RED); put(x, 'DRAFT', 0, 2, 34, E.white, 150); x.restore(); };
+// people: Begum in a scarf, Sharma ji with grey hair, Lakshmi with a plait
+export function begum(cafe) { const p = actor(cafe, { shirt: '#B32B6E', hair: '#1A1210' }); p.userData.head.add(mk(new THREE.SphereGeometry(.255, 28, 18, 0, 7, 0, 1.9), std('#F06AA8', { side: 2 }), 0, .03, -.05, -.5), ...[-1, 1].map(q => mk(box(.1, .026, .02, .008), std('#1A1210'), q * .08, .095, .215, 0, 0, q * .45))); p.add(mk(cyl(.3, .46, .75, 30), std('#B32B6E'), 0, .45, 0)); cafe.scene.add(p); return p; }
+export function sharma(cafe) { const p = actor(cafe, { shirt: '#8FB8A0', hair: '#D8D4CE', glasses: 1, vest: '#4F6F63' }); cafe.scene.add(p); return p; }
+export function lakshmi(cafe) { const p = actor(cafe, { shirt: '#2A9D8F', hair: '#17100E' }), h = p.userData.head; h.add(mk(new THREE.CapsuleGeometry(.055, .42, 6, 14), std('#17100E'), .2, -.24, -.06, .1, 0, .12), mk(new THREE.SphereGeometry(.06, 14, 10), std('#FFF6DC'), .2, .02, -.12), mk(new THREE.SphereGeometry(.013, 10, 8), std('#C8102E'), 0, .07, .215), ...[-1, 1].map(q => mk(new THREE.SphereGeometry(.024, 10, 8), std('#FFD25A', { metalness: .4, roughness: .25 }), q * .225, -.07, .03))); p.add(mk(cyl(.3, .42, .7, 30), std('#2A9D8F'), 0, .45, 0), mk(new THREE.TorusGeometry(.2, .055, 12, 36), std('#FFC46B', { roughness: .8 }), 0, 1.47, .02, Math.PI / 2 + .2)); cafe.scene.add(p); return p; }
+export const credit = (app, s) => y => { if (app) { logo(x, app, -378, y, app === 'muse' ? 46 : 66); put(x, s, -330, y + 3, 44, '#6b5f58', 740, p => body(p, 700), 'left'); } else put(x, s, 0, y + 3, 44, '#6b5f58', 830, p => body(p, 700)); };
+export const v = V;

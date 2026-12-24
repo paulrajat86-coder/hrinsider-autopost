@@ -1,0 +1,16 @@
+{"out": "Do AI ka rishta.mp4", "beat": "folk", "tempo": 1.1, "tail": 3.0, "takes": "work/rishta/el", "lines": [
+ {"src": "y", "from": 0.2, "to": 5.95, "who": "you", "cap": "~Doston ka plan|~kabhi final|~nahi hota?|Apne AI ku|unke AI se|~baat karwao!", "at": [0.24, 0.68, 0.88, 1.36, 1.68, 2.0, 2.16, 3.0, 3.56, 3.88, 4.24, 4.64, 4.92, 5.08, 5.28], "gap": 0.25},
+ {"src": "y", "from": 6.18, "to": 7.88, "who": "you", "cap": "Srinu,|biryani kab?", "at": [6.224, 6.92, 7.36], "gap": 0.12},
+ {"src": "s", "from": 0.2, "to": 1.38, "who": "srinu", "cap": "~Dekhte miyan!", "at": [0.23, 0.64], "gap": 0.2},
+ {"src": "c", "from": 0.18, "to": 2.82, "who": "chicha", "cap": "~Do saal se|~dekh raa!|Chashma doon?", "at": [0.24, 0.48, 0.8, 0.96, 1.24, 1.84, 2.24], "gap": 0.3},
+ {"src": "y", "from": 7.96, "to": 11.2, "who": "you", "cap": "~Is baar|~mera Muse,|~iske Muse se|baat karega.", "at": [8.0, 8.24, 8.64, 8.96, 9.56, 9.92, 10.16, 10.28, 10.48], "gap": 0.15},
+ {"src": "c", "from": 2.92, "to": 6.12, "who": "chicha", "cap": "~Achha,|~rishta hai?|Samosa laun?", "at": [2.96, 4.0, 4.4, 5.04, 5.44], "gap": 0.25},
+ {"src": "y", "from": 11.33, "to": 16.36, "who": "you", "cap": "Muse mein|~Network kholo.|Dost ku|~invite bhejo.|Woh accept|~kare, bas!", "at": [11.36, 11.68, 11.92, 12.32, 13.04, 13.36, 13.64, 14.04, 14.667, 14.8, 15.2, 15.8], "gap": 0.2},
+ {"src": "y", "from": 16.44, "to": 17.86, "who": "you", "cap": "Phir ye prompt.", "at": [16.467, 16.88, 17.12], "gap": 6.6},
+ {"src": "c", "from": 6.27, "to": 9.4, "who": "chicha", "cap": "~Ladka-ladki|~raazi!|~Time pakka!", "at": [6.32, 7.2, 8.08, 8.52], "gap": 0.25},
+ {"src": "s", "from": 1.48, "to": 4.58, "who": "srinu", "cap": "~Arey!|Mereku pooche bagair|haan bol diya?", "at": [1.52, 2.32, 2.8, 3.12, 3.48, 3.68, 3.84], "gap": 0.2},
+ {"src": "y", "from": 18.03, "to": 20.78, "who": "you", "cap": "~Nai re,|final karne se|~pehle poochta.", "at": [18.057, 18.24, 18.82, 19.2, 19.48, 19.64, 19.92], "gap": 0.45},
+ {"src": "c", "from": 9.55, "to": 11.68, "who": "chicha", "cap": "Toh biryani ka|~bill kaun dega?", "at": [9.573, 10.12, 10.6, 10.827, 11.04, 11.24], "gap": 0.9},
+ {"src": "s", "from": 4.84, "to": 6.08, "who": "srinu", "cap": "~Dekhte miyan!", "at": [4.88, 5.36], "gap": 0.05},
+ {"src": "y", "from": 20.92, "to": 21.85, "who": "you", "cap": "~Dekhte miyan!", "at": [20.947, 21.36], "gap": 0.7},
+ {"src": "y", "from": 22.12, "to": 26.16, "who": "you", "cap": "\"Dekhte\" bolne wale|dost ku bhejo.|~Prompt hona?|~RISHTA likho!", "at": [22.147, 22.56, 22.88, 23.2, 23.44, 23.6, 24.267, 24.6, 25.2, 25.6], "gap": 0.15}]}

@@ -1,0 +1,12 @@
+{"out": "Dhaniya muft.mp4", "beat": "folk", "tempo": 1.1, "tail": 3.0, "takes": "work/sauda/el", "lines": [
+ {"src": "y", "from": 0.06, "to": 5.7, "who": "you", "cap": "~Ek hi saaman,|~teen app,|~teen bhaav?|AI se poocho,|~sasta kaun!", "at": [0.08, 0.36, 0.56, 1.28, 1.68, 2.24, 2.48, 3.36, 3.68, 3.84, 4.56, 4.96], "gap": 0.25},
+ {"src": "y", "from": 5.87, "to": 9.38, "who": "you", "cap": "Lakshmi,|Chicha ku doodh,|~shakkar,|~chai patti|hona.", "at": [5.907, 6.56, 6.84, 7.12, 7.68, 8.32, 8.48, 8.76], "gap": 0.15},
+ {"src": "c", "from": 0.05, "to": 1.45, "who": "chicha", "cap": "~Aur dhaniya|~muft!", "at": [0.08, 0.32, 0.8], "gap": 0.2},
+ {"src": "y", "from": 9.53, "to": 11.12, "who": "you", "cap": "~Dhaniya?|~Chai mein?!", "at": [9.573, 10.32, 10.56], "gap": 0.2},
+ {"src": "c", "from": 1.79, "to": 4.0, "who": "chicha", "cap": "Muft hai toh|~chai mein bhi|~chalta!", "at": [1.84, 2.24, 2.48, 2.8, 3.04, 3.2, 3.32], "gap": 0.35},
+ {"src": "y", "from": 11.24, "to": 14.09, "who": "you", "cap": "~Muse mein|~teeno app jodo.|Phir ye prompt.", "at": [11.28, 11.6, 11.92, 12.24, 12.4, 13.0, 13.2, 13.44], "gap": 7.0},
+ {"src": "l", "from": 0.13, "to": 4.72, "who": "lakshmi", "cap": "~Arey,|delivery ka kharcha|kaun jodta?|~Asli bhaav|~wahi hai.", "at": [0.16, 0.88, 1.28, 1.48, 1.84, 2.08, 2.88, 3.36, 3.84, 4.2], "gap": 2.6},
+ {"src": "c", "from": 4.28, "to": 5.18, "who": "chicha", "cap": "~Aur dhaniya?", "at": [4.32, 4.48], "gap": 2.4},
+ {"src": "y", "from": 14.12, "to": 16.82, "who": "you", "cap": "Order se pehle|~Muse poochta.|Haan boloon?", "at": [14.16, 14.4, 14.6, 14.96, 15.28, 16.027, 16.2], "gap": 0.25},
+ {"src": "c", "from": 5.32, "to": 8.88, "who": "chicha", "cap": "~Nakko!|Main mandi ja raa.|Wahan|~dhaniya muft!", "at": [5.36, 6.24, 6.4, 6.72, 6.88, 7.4, 7.68, 8.16], "gap": 0.6},
+ {"src": "y", "from": 16.9, "to": 20.16, "who": "you", "cap": "Ghar ke group|mein bhejo.|~Prompt hona?|~SAUDA likho!", "at": [16.937, 17.04, 17.227, 17.44, 17.56, 18.213, 18.52, 19.12, 19.52], "gap": 0.15}]}
