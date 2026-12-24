@@ -1,0 +1,20 @@
+{"out": "Apna dimaag AI ku.mp4", "beat": "folk", "tempo": 1.1, "tail": 3.1, "takes": "work/dimaag/el", "lines": [
+ {"src": "y", "from": 0.115, "to": 6.63, "who": "you", "cap": "~Dukaan,|~coaching,|~clinic:|~customer ku jawab|~AI dega!|~Bas usku dimaag do.", "at": [0.16, 0.88, 1.52, 2.36, 2.8, 2.96, 3.52, 3.84, 4.6, 5.0, 5.4, 5.84], "gap": 0.25},
+ {"src": "c", "from": 0.115, "to": 3.03, "who": "chicha", "cap": "~Khaali hai!|~Mere saale jaisa!", "at": [0.16, 0.56, 1.28, 1.68, 2.0], "gap": 0.4},
+ {"src": "f", "from": 0.115, "to": 2.88, "who": "faizan", "cap": "Do chai,|chaar Osmania,|~kitne ka?", "at": [0.16, 0.4, 1.04, 1.28, 2.2, 2.48], "gap": 0.25},
+ {"src": "a", "from": 0.035, "to": 1.23, "who": "ai", "cap": "~Assi rupaye!", "at": [0.08, 0.4], "gap": 0.3},
+ {"src": "c", "from": 3.212, "to": 6.63, "who": "chicha", "cap": "~Saath hote!|Mere cafe mein|~GST laga diya kya?", "at": [3.257, 3.52, 4.48, 4.8, 5.067, 5.28, 5.72, 5.92, 6.16], "gap": 0.3},
+ {"src": "f", "from": 3.395, "to": 5.28, "who": "faizan", "cap": "~Aur udhaar chalega?", "at": [3.44, 4.24, 4.72], "gap": 0.25},
+ {"src": "a", "from": 1.635, "to": 4.13, "who": "ai", "cap": "Jaan-pehchaan hai|toh adjust|ho jayega!", "at": [1.68, 2.4, 2.8, 2.92, 3.24, 3.36], "gap": 0.35},
+ {"src": "c", "from": 6.987, "to": 9.08, "who": "chicha", "cap": "~Poora Hyderabad|~jaan-pehchaan hai!", "at": [7.032, 7.36, 7.88, 8.48], "gap": 0.6},
+ {"src": "y", "from": 6.648, "to": 9.96, "who": "you", "cap": "Usku rate pata|hi nai the.|~Khud se bana liya!", "at": [6.693, 6.96, 7.32, 7.56, 7.68, 7.84, 8.44, 8.72, 8.88, 9.12], "gap": 0.3},
+ {"src": "y", "from": 10.008, "to": 13.4, "who": "you", "cap": "~Claude Code mein|~ek file banao:|~Chicha ka dimaag.", "at": [10.053, 10.24, 10.52, 10.76, 10.987, 11.24, 11.96, 12.24, 12.48], "gap": 0.3},
+ {"src": "y", "from": 13.395, "to": 16.28, "who": "you", "cap": "AI sawaal poochega.|Tum jawab do.", "at": [13.44, 13.84, 14.16, 14.987, 15.28, 15.68], "gap": 0.6},
+ {"src": "c", "from": 9.315, "to": 13.18, "who": "chicha", "cap": "~Chai bees,|~Osmania paanch,|~udhaar kisi ku nai!", "at": [9.36, 9.68, 10.4, 11.04, 11.84, 12.24, 12.48, 12.6], "gap": 0.4},
+ {"src": "f", "from": 5.955, "to": 9.71, "who": "faizan", "cap": "Do chai,|chaar Osmania?|~Aur... udhaar?", "at": [6.0, 6.24, 6.96, 7.16, 8.16, 8.96], "gap": 0.3},
+ {"src": "a", "from": 4.355, "to": 7.97, "who": "ai", "cap": "~Saath rupaye!|~Udhaar kisi ku nai,|~saale ku bhi nai!", "at": [4.4, 4.72, 5.44, 5.84, 6.08, 6.24, 6.72, 7.04, 7.16, 7.28], "gap": 0.45},
+ {"src": "y", "from": 16.328, "to": 19.0, "who": "you", "cap": "Ab mushkil sawaal|pooch ke test karo.", "at": [16.373, 16.68, 17.12, 17.48, 17.76, 18.0, 18.32], "gap": 1.1},
+ {"src": "c", "from": 13.395, "to": 16.03, "who": "chicha", "cap": "Beta, mereku|ek chai udhaar?", "at": [13.44, 14.24, 14.8, 15.2, 15.48], "gap": 0.55},
+ {"src": "a", "from": 8.195, "to": 10.51, "who": "ai", "cap": "~Kisi ku nai|~bole toh|~kisi ku nai!", "at": [8.24, 8.56, 8.68, 8.88, 9.52, 9.733, 10.0, 10.12], "gap": 0.65},
+ {"src": "y", "from": 18.995, "to": 21.23, "who": "you", "cap": "Teeno prompt hona?|DIMAAG likho!", "at": [19.04, 19.36, 19.64, 20.4, 20.72], "gap": 0}
+]}
