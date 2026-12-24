@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="hi-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chicha ka udhaar khata</title>
+<meta name="claude:search" content="A searchable credit ledger (udhaar khata) for a cafe, made from photos of handwritten pages. Type a name to find someone, see who owes the most, open their entries, and tap an entry to see that line on the original page photo. Teal and white, big rupee amounts. The names and pages are made-up samples.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--wall:#0b5450;--bg:light-dark(#ffffff,#0c2624);--ink:light-dark(#10211f,#eef7f4);--soft:light-dark(#53706c,#9dbdb8);--line:light-dark(#d5e4e1,#23504b);--bar:light-dark(#bfe3dc,#1c5d56);--red:light-dark(#c4271d,#ff8a7d);--sun:#ffc533}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 17px/1.45 "Baloo 2","Noto Sans",system-ui,sans-serif;overflow-x:clip}
+.in{max-width:1120px;margin:auto;padding:0 18px}
+header{background:var(--wall);color:#fff;padding:22px 0 26px}
+h1{font-size:clamp(30px,6vw,44px);line-height:1.05;margin:0 0 14px;font-weight:800}
+.sum{display:flex;flex-wrap:wrap;gap:8px 34px;align-items:end;margin-bottom:18px}
+.sum b{display:block;font-size:clamp(40px,10vw,64px);line-height:1;font-weight:800;color:var(--sun)}
+.sum span{font-size:18px}
+label{display:block;font-size:17px;margin-bottom:6px}
+input{width:100%;font-family:inherit;font-weight:700;font-size:20px;line-height:1.2;padding:13px 16px;border:0;border-radius:10px;background:#fff;color:#10211f}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+main.in{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:34px;padding-top:24px;padding-bottom:30px}
+h2{font-size:24px;line-height:1.1;margin:0 0 12px}
+ol{list-style:none;margin:0;padding:0}
+li.p{border-bottom:1px solid var(--line)}
+button{font:inherit;color:inherit;background:none;border:0;text-align:start;cursor:pointer;width:100%;min-height:44px}
+.who{position:relative;display:grid;grid-template-columns:1fr auto;align-items:center;gap:0 12px;padding:9px 10px;isolation:isolate}
+.who i{position:absolute;inset:5px auto 5px 0;background:var(--bar);border-radius:0 8px 8px 0;z-index:-1}
+.who strong{font-size:21px;line-height:1.2}.who em{font-style:normal;font-size:26px;font-weight:800}
+.who small{grid-column:1/-1;font-size:15px;color:var(--soft)}
+.first .who i{background:var(--sun)}.first .who,.first .who small{color:#10211f}
+.first .who strong{font-size:28px}.first .who em{font-size:36px}.first .who small{font-size:16px}
+.first .who i{width:100%!important;inset:0;border-radius:10px}
+.first{border:0!important;margin-bottom:6px}
+.neg em{color:var(--red)}
+table{width:100%;border-collapse:collapse;margin:4px 0 12px}
+td{padding:0;border-top:1px solid var(--line)}
+td button{display:grid;grid-template-columns:58px 1fr auto;gap:10px;align-items:center;padding:7px 10px}
+td button:hover,td button.on{background:var(--bar)}
+.j{color:var(--soft)}.x{text-decoration:line-through;color:var(--soft)}.q{color:var(--red);font-weight:800}
+td small{display:block;color:var(--soft);font-size:14px;line-height:1.25}
+aside{position:sticky;top:16px;align-self:start}
+.photo{position:relative;border-radius:10px;overflow:hidden;background:#3b2417}
+.photo img{display:block;width:100%}
+.photo u{position:absolute;left:5%;width:91%;height:5%;border:4px solid var(--red);border-radius:8px;box-shadow:0 0 0 999px rgb(0 0 0/.42)}
+.close{display:none}
+.chk{background:var(--wall);color:#fff;padding:26px 0 30px}
+.chk ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:12px}
+.chk li{background:rgb(255 255 255/.1);border-radius:10px;padding:12px 14px;font-size:16px}
+.chk li b{display:block;font-size:20px}.chk li.bad{background:#fff;color:#a51910}
+.chk p,.none{margin:14px 0 0;font-size:16px}
+@media(max-width:820px){main.in{display:block}aside{align-self:stretch;position:fixed;inset:0;z-index:5;background:rgb(0 0 0/.86);display:none;padding:14px;overflow:auto}aside.open{display:grid;align-content:center;color:#fff}.close{display:block;text-align:center;background:#fff;color:#10211f;border-radius:10px;font-weight:700;margin-top:12px}}
+</style>
+</head>
+<body>
+<header><div class="in">
+<h1>Chicha ka udhaar khata</h1>
+<div class="sum"><div><b id="total"></b><span>kul udhaar baaki</span></div><span id="count"></span></div>
+<label for="s">Naam se dhoondo</label>
+<input id="s" type="search" placeholder="Saleem" autocomplete="off">
+</div></header>
+<main class="in">
+<section><h2>Sabse zyada udhaar kiska?</h2><ol id="list"></ol><p class="none" id="none" hidden>Is naam ki koi entry nahi mili.</p></section>
+<aside id="side"><h2 id="cap"></h2><div class="photo"><img id="img" alt=""><u id="mark"></u></div><button class="close" id="close">Band karo</button></aside>
+</main>
+<section class="chk"><div class="in"><h2>Page ka total photo se milaya</h2><ul id="chk"></ul>
+<p>Namoona khata hai. Naam aur rakam farzi hain. AI likhai galat bhi padh sakta hai, isliye paisa maangne se pehle photo dekho.</p></div></section>
+<script>
+{
+const D = /*DATA*/null;
+const $ = id => document.getElementById(id);
+const esc = t => String(t).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
+const rs = n => (n < 0 ? '−' : '') + '₹' + Math.abs(n).toLocaleString('en-IN');
+// Har page par pehli line kahan hai aur lines ke beech kitni jagah hai (photo ki oonchai ka %)
+const LINE = {1:[18.9,4.5],2:[20.3,4.48],3:[20.2,4.43],4:[18.8,4.45],5:[19.8,4.39],6:[20,4.45]};
+const num = r => r.kata || r.rakam === '?' ? 0 : +r.rakam * (r.type === 'jama' ? -1 : 1);
+
+const people = {};
+D.rows.forEach((r, i) => {
+  const who = D.names[r.naam] || r.naam;
+  const p = people[who] ??= {who, due: 0, rows: [], names: new Set(), paid: ''};
+  p.due += num(r); p.rows.push(i); p.names.add(r.naam);
+  if (r.type === 'jama' && !r.kata) p.paid = r.tareekh;
+});
+const all = Object.values(people).sort((a, b) => b.due - a.due), top = all[0].due;
+$('total').textContent = rs(all.reduce((a, p) => a + p.due, 0));
+$('count').textContent = `${all.length} naam, ${D.rows.length} entry, ${D.totals.length} page`;
+let open = null, shown = null;
+
+const entry = i => {
+  const r = D.rows[i], cls = r.kata ? 'x' : r.type === 'jama' ? 'j' : '';
+  const amt = r.rakam === '?' ? '<span class="q">?</span>' : (r.type === 'jama' ? '−' : '') + '₹' + esc(r.rakam);
+  return `<tr><td><button data-i="${i}" class="${i === shown ? 'on' : ''}"><span class="${cls}">${esc(r.tareekh)}</span><span class="${cls}">${esc(r.type === 'jama' ? 'Paisa diya' : r.cheez)}<small>${esc(r.naam)}${r.kata ? ', kata hua, gina nahi' : ''}${r.note ? ', ' + esc(r.note) : ''}</small></span><b class="${cls}">${amt}</b></button></td></tr>`;
+};
+const draw = () => {
+  const q = $('s').value.trim().toLowerCase();
+  const hit = all.filter(p => !q || [p.who, ...p.names].some(n => n.toLowerCase().includes(q)));
+  $('none').hidden = hit.length > 0;
+  $('list').innerHTML = hit.map(p => {
+    const more = p.names.size > 1 ? `, ${p.names.size} spelling` : '';
+    return `<li class="p ${p === all[0] ? 'first' : ''} ${p.due < 0 ? 'neg' : ''}"><button class="who" data-p="${esc(p.who)}" aria-expanded="${open === p.who}"><i style="width:${Math.max(0, p.due / top * 100)}%"></i><strong>${esc(p.who)}</strong><em>${rs(p.due)}</em><small>${p.rows.length} entry${more}${p.paid ? ', aakhri baar diya ' + esc(p.paid) : ', kabhi nahi diya'}</small></button>${open === p.who ? `<table>${p.rows.map(entry).join('')}</table>` : ''}</li>`;
+  }).join('');
+};
+const show = (i, pop) => {
+  shown = i;
+  const r = D.rows[i], [a, step] = LINE[r.page];
+  $('cap').textContent = `Page ${r.page}, ${r.tareekh}: ${r.naam}`;
+  $('img').src = D.photos[r.page]; $('img').alt = `Khata page ${r.page} ki photo`;
+  $('mark').style.top = a + step * (r.line - 1) - 2.5 + '%';
+  if (pop) $('side').classList.add('open');
+};
+$('list').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  if (b.dataset.p) { open = open === b.dataset.p ? null : b.dataset.p; if (open) show(people[open].rows[0]); }
+  else show(+b.dataset.i, true);
+  draw();
+});
+$('close').addEventListener('click', () => $('side').classList.remove('open'));
+addEventListener('keydown', e => { if (e.key === 'Escape') $('side').classList.remove('open'); });
+$('s').addEventListener('input', draw);
+
+$('chk').innerHTML = D.totals.map(t => {
+  const got = k => D.rows.filter(r => r.page === t.page && r.type === k).reduce((a, r) => a + Math.abs(num(r)), 0);
+  const u = got('udhaar'), j = got('jama'), ok = u === +t.udhaar && j === +t.jama;
+  return `<li class="${ok ? '' : 'bad'}"><b>Page ${esc(t.page)} ${ok ? 'mil gaya' : 'nahi mila'}</b>Khata: ${rs(+t.udhaar)}<br>AI: ${rs(u)}${ok ? '' : `<br>Farak: ${rs(+t.udhaar - u)}`}</li>`;
+}).join('');
+show(all[0].rows[0]); draw();
+}
+</script>
+</body>
+</html>
