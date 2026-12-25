@@ -1,0 +1,176 @@
+{
+ "out": "23 Dec 1 PM - Put on a PIP, first 24 hours.mp4",
+ "beats": [
+  {
+   "say": "HR just put you on a P.I.P. Don't reply yet.",
+   "cap": "HR just put you on a PIP. Don't reply yet.",
+   "scene": {
+    "type": "hook",
+    "bg": [
+     14,
+     14,
+     18
+    ],
+    "dark": true,
+    "l1": "HR PUT YOU ON A PIP",
+    "l2": "DON'T REPLY YET",
+    "c2": [
+     255,
+     210,
+     63
+    ],
+    "cap_y": 1560,
+    "card": {
+     "kind": "bubble",
+     "from": "HR",
+     "text": "We're placing you on a performance improvement plan. Please sign today.",
+     "who": "w",
+     "y": 700
+    }
+   }
+  },
+  {
+   "say": "First, read the line above the signature. Does it say received, or I agree?",
+   "scene": {
+    "type": "card",
+    "title": "1. READ THIS LINE",
+    "sub": "before you sign",
+    "cap_y": 1500,
+    "char": "m",
+    "card": {
+     "kind": "doc",
+     "scale": 1.17,
+     "title": "Improvement plan (sample)",
+     "rows": [
+      [
+       "Goal",
+       "Improve quality"
+      ],
+      [
+       "Review date",
+       "Not set"
+      ],
+      [
+       "Signing means",
+       "Received? Agree?"
+      ]
+     ],
+     "hi": 2,
+     "y": 540
+    }
+   }
+  },
+  {
+   "say": "Ask to sign only for receipt.",
+   "scene": {
+    "type": "card",
+    "bg": [
+     255,
+     210,
+     63
+    ],
+    "title": "SAY THIS",
+    "sub": "word for word",
+    "cap_y": 1500,
+    "char": "m",
+    "char_x": 860,
+    "card": {
+     "kind": "bubble",
+     "from": "You",
+     "text": "I'm signing to confirm I received this.",
+     "who": "m",
+     "y": 560
+    }
+   }
+  },
+  {
+   "say": "Second, turn vague goals into numbers. How many, and by when?",
+   "scene": {
+    "type": "card",
+    "bg": [
+     27,
+     53,
+     214
+    ],
+    "dark": true,
+    "title": "2. GET NUMBERS",
+    "sub": "how many, by when",
+    "cap_y": 1500,
+    "char": "m",
+    "card": {
+     "kind": "doc",
+     "scale": 1.17,
+     "title": "Example: vague goal, fixed",
+     "rows": [
+      [
+       "They wrote",
+       "Improve quality"
+      ],
+      [
+       "You ask for",
+       "Under 2 errors a week"
+      ],
+      [
+       "By when",
+       "31 January"
+      ]
+     ],
+     "hi": 1,
+     "y": 540
+    }
+   }
+  },
+  {
+   "say": "But wait. What if the plan is really an exit?",
+   "scene": {
+    "type": "rehook",
+    "word": "WAIT.",
+    "sub": "is it really an exit?",
+    "cap_y": 1050,
+    "char": "w"
+   }
+  },
+  {
+   "say": "Ask what passing looks like. If nobody can answer, start your job search quietly.",
+   "scene": {
+    "type": "card",
+    "title": "ASK THIS",
+    "sub": "then watch the answer",
+    "cap_y": 1500,
+    "char": "w",
+    "char_x": 840,
+    "card": {
+     "kind": "bubble",
+     "from": "You",
+     "text": "What exactly would passing this plan look like?",
+     "who": "m",
+     "y": 560
+    }
+   }
+  },
+  {
+   "say": "Tonight, email the goals back to HR. Ask for weekly check-ins. And list your past ratings and wins.",
+   "scene": {
+    "type": "list",
+    "title": "DO THIS TONIGHT",
+    "cap_y": 1300,
+    "items": [
+     "Email the goals back to HR",
+     "Ask for weekly check-ins",
+     "List past ratings and wins"
+    ]
+   }
+  },
+  {
+   "say": "Save this. On Friday, I'll post the exact email to copy. Follow HR Insider.",
+   "scene": {
+    "type": "cta",
+    "l1": "SAVE THIS",
+    "l2": "Email to copy: Friday",
+    "word": "Needed this today",
+    "reply": "Stay calm",
+    "cap_y": 1480
+   }
+  }
+ ]
+}

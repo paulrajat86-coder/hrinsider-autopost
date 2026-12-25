@@ -1,0 +1,12 @@
+{"out": "1 senior or 2 juniors plus AI.mp4", "speed": 1.12, "tail": 0.7, "lines": [
+ {"say": "One senior. Or two juniors, plus AI? Some companies are doing this maths right now.", "cap": "~1 senior. Or|~2 juniors plus AI?|Some companies are|doing this maths|right now.", "gap": 0.3},
+ {"say": "On paper, it looks simple. Thirty lakhs, or twenty two.", "cap": "On paper,|it looks simple.|~30 lakhs, or 22.", "gap": 0.3},
+ {"say": "So who goes first? Often, it's high pay, with impact nobody can see.", "cap": "So who goes first?|Often, it's|high pay,|with impact|nobody can see.", "gap": 0.3},
+ {"say": "And nobody says layoff. They say restructuring.", "cap": "And nobody says|layoff.|They say|~restructuring.", "gap": 0.3},
+ {"say": "But wait. You can flip this maths.", "cap": "~But wait.|You can flip|this maths.", "gap": 0.25},
+ {"say": "One. Get better at AI than anyone on your team.", "cap": "One.|Get better at AI|than anyone|on your team.", "gap": 0.25},
+ {"say": "Two. Own a number the business cares about.", "cap": "Two.|Own a number|the business|cares about.", "gap": 0.25},
+ {"say": "Three. Help your juniors grow.", "cap": "Three.|Help your juniors|grow.", "gap": 0.3},
+ {"say": "Now you're the senior, plus AI. That's harder to cut.", "cap": "~Now you're the|~senior, plus AI.|~That's harder|~to cut.", "gap": 0.3},
+ {"say": "Would your company do this maths? Comment yes or no. And follow HR Insider.", "cap": "Would your company|do this maths?|Comment yes or no.|And follow|HR Insider."}
+]}

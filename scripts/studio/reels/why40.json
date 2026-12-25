@@ -1,0 +1,12 @@
+{"out": "Why 40 is the risky age.mp4", "speed": 1.12, "tail": 0.7, "lines": [
+ {"say": "Why is forty the risky age? It's not your age.", "cap": "~Why is 40|~the risky age?|It's not|your age.", "gap": 0.3},
+ {"say": "Every year, your pay climbs.", "cap": "Every year,|your pay climbs.", "gap": 0.25},
+ {"say": "But if your impact looks the same, a gap opens.", "cap": "But if your impact|looks the same,|a gap opens.", "gap": 0.3},
+ {"say": "And in a cost review, the gap is what they see.", "cap": "And in a|cost review,|the gap is|what they see.", "gap": 0.3},
+ {"say": "But wait. You can close it.", "cap": "~But wait.|You can|close it.", "gap": 0.25},
+ {"say": "One. Put numbers on your work.", "cap": "One.|Put numbers|on your work.", "gap": 0.25},
+ {"say": "Two. Learn one new skill a year.", "cap": "Two.|Learn one new|skill a year.", "gap": 0.25},
+ {"say": "Three. Mentor the next level.", "cap": "Three.|Mentor|the next level.", "gap": 0.3},
+ {"say": "At forty, experience is your edge. If people can see it.", "cap": "At 40,|experience|is your edge.|If people|can see it.", "gap": 0.3},
+ {"say": "Are you near forty? Comment your age band. And follow HR Insider.", "cap": "Are you near 40?|Comment your|age band.|And follow|HR Insider."}
+]}
