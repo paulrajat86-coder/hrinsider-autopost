@@ -30,7 +30,7 @@ def rep(d):
     I=(24,40,110); g=lambda s:ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Oblique.ttf",s)
     try: g(20)
     except OSError: g=lambda s:f(s)
-    d.text((60,50),"VENKAT BIKE POINT",font=f(48,"-Bold"),fill=(150,30,30)); d.text((60,120),"Faizan bhai   100cc bike   2018",font=g(32),fill=I); d.text((60,170),"Complaint: brake se awaaz",font=g(32),fill=I); y=250
+    d.text((60,50),"VENKAT BIKE POINT",font=f(48,"-Bold"),fill=(150,30,30)); d.text((60,120),"Pooja ji   100cc bike   2018",font=g(32),fill=I); d.text((60,170),"Complaint: brake se awaaz",font=g(32),fill=I); y=250
     for a,b in L: d.text((60,y),a,font=g(38),fill=I); d.text((680,y),str(b),font=g(38),fill=I); y+=66
     d.line((60,y,840,y),fill=I,width=3); d.text((60,y+14),"Total",font=f(42,"-Bold"),fill=I); d.text((660,y+14),str(sum(b for _,b in L)),font=f(42,"-Bold"),fill=I)
 photo(900,860,rep,-2.5,(70,74,80),"mechanic/list.jpg")
