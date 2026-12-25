@@ -1,5 +1,5 @@
 {"out": "Do AI ka rishta.mp4", "beat": "folk", "tempo": 1.16, "tail": 3.0, "takes": "work/rishta/el", "lines": [
- {"src": "y4", "from": 0.2, "to": 6.1, "who": "you", "cap": "~Dostan ka plan|~kabhi final-ich|~nai hota?|Apne AI ku|unke AI se|~baat karwao!", "at": [0.24, 0.64, 0.827, 1.36, 1.72, 2.24, 2.4, 3.257, 3.68, 3.96, 4.24, 4.64, 4.88, 5.08, 5.36], "gap": 0.2},
+ {"src": "y5", "from": 0.2, "to": 8.16, "who": "you", "cap": "~Dostan ka plan|~kabhi final-ich|~nai hota?|~Sab ek time pe|~khaali-ich nai rehte!|Apne AI ku|unke AI se|~baat karwao!", "at": [0.24, 0.72, 0.907, 1.28, 1.6, 2.04, 2.213, 3.04, 3.28, 3.44, 3.68, 3.92, 4.36, 4.52, 5.664, 6.08, 6.36, 6.72, 7.12, 7.36, 7.48, 7.68], "gap": 0.2},
  {"src": "y", "from": 6.18, "to": 7.88, "who": "you", "cap": "Srinu,|biryani kab?", "at": [6.224, 6.92, 7.36], "gap": 0.12},
  {"src": "s4", "from": 0.13, "to": 1.96, "who": "srinu", "cap": "~Light lo,|~dekhte miyan!", "at": [0.16, 0.44, 1.04, 1.36], "gap": 0.2},
  {"src": "c4", "from": 0.2, "to": 3.3, "who": "chicha", "cap": "~Do saal se|~dekhra re tu!|Chashma hona kya?", "at": [0.24, 0.56, 0.88, 1.04, 1.4, 1.6, 2.24, 2.6, 2.88], "gap": 0.2},
