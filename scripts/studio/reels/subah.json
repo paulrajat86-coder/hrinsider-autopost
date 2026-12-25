@@ -1,4 +1,4 @@
-{"out": "AI ka murga.mp4", "beat": "folk", "tempo": 1.1, "tail": 3.1, "takes": "work/subah/el", "lines": [
+{"out": "AI ka murga.mp4", "beat": "folk", "tempo": 1.1, "tail": 3.1, "takes": "work/subah/el", "over": [{"src": "c3", "t": 35.27, "from": 2.195, "to": 3.58, "who": "chicha", "cap": "~Arre baap re!", "at": [2.24, 2.64, 3.0], "gap": 0}], "lines": [
  {"src": "z", "from": 11.928, "to": 18.75, "who": "you", "cap": "~Bill ki tareekh|~bhool jaate,|~phir fine bharte?|~Insurance, school fees, bijli:|~AI roz subah|~yaad dilayega!", "at": [11.973, 12.16, 12.4, 12.76, 12.96, 13.44, 13.68, 13.92, 14.72, 15.44, 15.76, 16.16, 16.88, 17.28, 17.56, 17.84, 18.027], "gap": 0.3},
  {"src": "c", "from": 0.115, "to": 3.27, "who": "chicha", "cap": "~Mereku sab|~yaad rehta!|Haula samjhe kya?", "at": [0.16, 0.8, 1.04, 1.28, 2.08, 2.4, 2.747], "gap": 0.3},
  {"src": "b", "from": 0.035, "to": 2.79, "who": "begum", "cap": "~Achcha?|~Aaj kya hai?", "at": [0.08, 1.44, 2.0, 2.24], "gap": 0.8},
