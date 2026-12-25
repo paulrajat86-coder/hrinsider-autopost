@@ -6,6 +6,8 @@ Made-up cafe, made-up names. Run by Claude Code in the cloud, 24 Dec 2026. Reels
 - **ORDER**: prompt 1 built a one-page app (`order/order-v1.html`). The "be a customer and break it" prompt found 5 real faults and fixed them (`order/cafe-order.html`): order lost if the phone or browser dies suddenly (16 of 16 before, 0 of 16 after); after reopening, table 5's bun maska went on table 1's bill; double tap on PAID added Rs 40; sideways phone hid the tables; long orders were cut off. Tested in a desktop browser at phone size, not on a real phone.
 - **DIMAAG**: with an empty folder Claude Code asked for the rates instead of guessing. With the file (`dimaag/dimaag.md`): Rs 60, no credit, "saale ku bhi nahi"; it also refused Chicha credit. Of 10 hard questions, 6 were answered from the file and 4 had parts marked "Chicha se poochke batata hoon". The Rs 80 / "adjust" answers came from an ordinary AI chat test without the file.
 
+Gemini's own replies with the exact prompts for KHANA, REFUND, EMI, CHUTTI and REPORT are in `replies/`.
+
 ## Next set (8 to 16 January), tested 25 Dec 2026, all papers and names made up
 
 - **INTERVIEW** (Gemini, two typed answers): "Boss pagal tha! Teen saal mein ek baar bhi salary nahi badhi. Maine wahan roz 60 call uthaye." got 3/10 and became "Maine wahan teen saal roz 60 call uthaye, lekin salary nahi badhi isliye naukri chhodi." The "zyada mehnat / do alarm" answer got 6/10. Typed, not spoken.
