@@ -11,7 +11,7 @@ export const glowText = (s, y, px, col, fit = 960) => { x.save(); x.shadowColor 
 export function openApp(t, a, z, tap, Y = 800) {
   if (t < a || t >= z) return; veil(.35); const k = outBack(prog(t, a + .04, .28), 1.2), h = prog(t, a + .3, .28), q = prog(t, tap, .5), s = outBack(h, 1.6) * (1 + .12 * Math.sin(PI * prog(t, tap, .2))); x.save(); x.translate(W / 2, Y + (1 - k) * 1300); x.shadowColor = 'rgba(0,0,0,.6)'; x.shadowBlur = 60; rr(-335, -430, 670, 940, 80, '#0E0D12'); x.shadowBlur = 0; const g = x.createLinearGradient(0, -400, 0, 480); g.addColorStop(0, '#5B3FA8'); g.addColorStop(1, '#D9598C'); rr(-310, -405, 620, 890, 62, g);
   ['#FF9A76', '#59C8E8', '#FFD23F', '#5BE39A', '#FF9EC4', '#BFA8FF', '#8FD0FF', '#FFC46B', '#F0521F'].forEach((c, i) => { x.save(); x.globalAlpha = h > 0 ? .22 : .95; rr(-245 + (i % 3) * 180, -330 + Math.floor(i / 3) * 230, 130, 130, 34, c); x.restore(); });
-  if (h > 0) { x.save(); x.scale(s, s); rr(-190, -300, 380, 380, 90, E.white); logo(x, 'gemini', 0, -110, 270); put(x, 'Gemini', 0, 170, 116, E.white, 560, p => body(p, 800)); x.restore(); if (q > 0 && q < 1) { x.save(); x.strokeStyle = E.white; x.globalAlpha = 1 - q; x.lineWidth = 14; x.beginPath(); x.arc(0, -110, 190 + 200 * q, 0, 7); x.stroke(); x.restore(); } } x.restore();
+  if (h > 0) { x.save(); x.scale(s, s); rr(-190, -300, 380, 380, 90, E.white); put(x, 'Gemini', 0, -106, 104, E.ink, 340, p => body(p, 800)); put(x, 'AI APP', 0, 170, 116, E.white, 560, p => body(p, 800)); x.restore(); if (q > 0 && q < 1) { x.save(); x.strokeStyle = E.white; x.globalAlpha = 1 - q; x.lineWidth = 14; x.beginPath(); x.arc(0, -110, 190 + 200 * q, 0, 7); x.stroke(); x.restore(); } } x.restore();
 }
 export const handle = () => { cafeMark(x, 84, 122, 92, { glowPx: 14 }); x.fillStyle = E.white; x.textBaseline = 'middle'; x.textAlign = 'left'; x.font = big(33, 700); x.fillText('ai.with.rajat', 146, 126); };
 export const speaking = t => { const l = R.L.find(l => t >= l.words[0].a - .03 && t < l.b); return l ? { [l.who]: 1 } : {}; };
@@ -20,14 +20,14 @@ export function promptCard(prompt, key, { PX = 56, dur = 1.9, cw = 890 } = {}) {
   const LH = Math.round(PX * 1.4); x.font = body(PX, 700); const LAY = [[]]; let X = 0, i = 0; for (const wd of prompt.split(' ')) { const l = x.measureText(wd).width; if (X + l > cw) { LAY.push([]); X = 0; } LAY.at(-1).push({ s: wd, X, l, i, key: key.find(([s]) => { const p = prompt.indexOf(s); return p >= 0 && p <= i && i < p + s.length; }) }); X += l + 13; i += wd.length + 1; }
   return (t, a, b) => {
     const k = prog(t, a, .25), o = prog(t, b - .16, .16); if (k <= 0 || o >= 1) return; const h = 150 + LAY.length * LH + 34, y = 230 - (1 - outBack(k, 1.2)) * 620 - o * 900, len = prompt.length, typed = len * prog(t, a + .2, dur);
-    x.save(); x.shadowColor = 'rgba(20,8,4,.5)'; x.shadowBlur = 50; x.shadowOffsetY = 18; rr(50, y, 980, h, 44, E.bone); x.restore(); rr(90, y + 34, 300, 66, 33, E.ember); put(x, 'EK PROMPT', 240, y + 67, 38, E.white, 270); rr(410, y + 29, 76, 76, 18, '#fff'); logo(x, 'gemini', 448, y + 67, 56); put(x, 'Gemini pe test kiya', 502, y + 69, 38, '#6b5f58', 370, p => body(p, 700), 'left'); cafeMark(x, 950, y + 74, 116); x.textAlign = 'left'; x.textBaseline = 'middle'; let cx = 90, cy = y + 172;
+    x.save(); x.shadowColor = 'rgba(20,8,4,.5)'; x.shadowBlur = 50; x.shadowOffsetY = 18; rr(50, y, 980, h, 44, E.bone); x.restore(); rr(90, y + 34, 300, 66, 33, E.ember); put(x, 'EK PROMPT', 240, y + 67, 38, E.white, 270); put(x, 'Gemini pe test kiya', 418, y + 69, 42, '#6b5f58', 450, p => body(p, 700), 'left'); cafeMark(x, 950, y + 74, 116); x.textAlign = 'left'; x.textBaseline = 'middle'; let cx = 90, cy = y + 172;
     LAY.forEach((ln, r) => ln.forEach(d => { if (d.i >= typed) return; const s = d.s.slice(0, Math.ceil(typed - d.i)), Y = y + 172 + r * LH, on = d.key ? prog(t, a + .2 + d.key[1], .12) : 0; if (on) { x.fillStyle = '#FFC9B0'; x.fillRect(90 + d.X - 6, Y - PX * .62, (d.l + 14) * on, PX * 1.24); } x.font = body(PX, 700); x.fillStyle = on ? E.deep : E.ink; x.fillText(s, 90 + d.X, Y, d.l + 1); cx = 90 + d.X + x.measureText(s).width; cy = Y; }));
     if (typed < len || t % .5 < .28) rr(cx + 6, cy - 26, 7, 52, 3, E.ember);
   };
 }
 // the end. CM: comment bar and bill start, WA: the comment word is said, SENT: it is sent, LO: logo and FOLLOW
 // prompt is one text, or a list of step lines. by draws who made or tested it, at the left of the credit row
-const byGemini = y => { rr(-415, y - 37, 74, 74, 18, '#fff'); logo(x, 'gemini', -378, y, 62); put(x, 'Gemini pe test kiya', -330, y + 3, 44, '#6b5f58', 600, p => body(p, 700), 'left'); };
+const byGemini = y => { put(x, 'Gemini pe test kiya', -410, y + 3, 48, '#6b5f58', 600, p => body(p, 700), 'left'); };
 export function ending({ prompt, no, word, CM, WA, SENT, LO, tag = 'FREE', by = byGemini }) {
   const BPX = 51, BLH = 67, steps = Array.isArray(prompt); x.font = body(BPX, 700); const BL = steps ? prompt : ['']; if (!steps) for (const wd of prompt.split(' ')) { const n = (BL.at(-1) + ' ' + wd).trim(); if (x.measureText(n).width > 830) BL.push(wd); else BL[BL.length - 1] = n; }
   return t => {

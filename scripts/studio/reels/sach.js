@@ -55,7 +55,7 @@ function cut(t) {
   shade(520, .8); stamp(t, CG + .06, w(3, 3) - CG - .1, () => pill('CHARMINAR', 104, E.gold, E.ink), W / 2, 290, -.03, 2); stamp(t, w(3, 3) - .04, w(3, 5) - w(3, 3) - .06, () => pill('GOLCONDA', 104, E.bone, E.ink), W / 2, 290, .03, 2); stamp(t, w(3, 5) - .06, 3, () => glowText('SURANG?!', 0, 170, E.ember), W / 2, 290, -.03, 2);
 }
 // an honest note on where these answers came from
-const note = (t, a, b) => stamp(t, a, b - a, () => { rr(-400, -46, 800, 92, 46, E.bone); logo(x, 'gemini', -345, 0, 58); put(x, 'Test mein yahi bola', 38, 2, 52, E.ink, 660, q => body(q, 700)); }, W / 2, 1520, 0, 1.2);
+const note = (t, a, b) => stamp(t, a, b - a, () => { rr(-400, -46, 800, 92, 46, E.bone); put(x, 'Gemini test mein yahi bola', 0, 2, 54, E.ink, 740, q => body(q, 700)); }, W / 2, 1520, 0, 1.2);
 function answer(t, a, b, n, col) { stamp(t, a, b - a, () => { x.save(); x.shadowColor = 'rgba(0,0,0,.5)'; x.shadowBlur = 50; rr(-440, -190, 880, 380, 80, col); x.beginPath(); x.moveTo(20, 170); x.lineTo(150, 170); x.lineTo(70, 280); x.fill(); x.restore(); put(x, n, 0, 8, 290, E.white, 800); }, W / 2, 470, -.03, 2.6); note(t, a + .15, b); }
 const USES = [['REPORT', E.bone, E.ink, -.3], ['ASSIGNMENT', E.gold, E.ink, w(0, 2) - .1], ['       FORWARD', '#8FE3B0', E.ink, w(0, 4) + .1]];
 function texts(t) {
