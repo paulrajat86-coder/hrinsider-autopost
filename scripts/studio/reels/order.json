@@ -1,5 +1,5 @@
 {"out": "Apna app bina coding.mp4", "beat": "folk", "tempo": 1.1, "tail": 3.1, "takes": "work/order/el", "lines": [
- {"src": "y", "from": 0.008, "to": 5.63, "who": "you", "cap": "~Tuition ki fees,|~dukaan ke order,|~society ka register:|~apna app banao!", "at": [0.053, 0.4, 0.64, 1.2, 1.6, 1.84, 2.48, 2.96, 3.12, 4.0, 4.64, 4.8], "gap": 0.15},
+ {"src": "z2", "from": 20.275, "to": 24.43, "who": "you", "cap": "~Order parchi pe likhte,|~aur parchi gum jaati?|~Apna khud ka|~app banao!", "at": [20.32, 20.64, 20.92, 21.04, 21.6, 21.8, 22.12, 22.32, 22.96, 23.36, 23.56, 23.68, 23.88], "gap": 0.2},
  {"src": "s", "from": 0.035, "to": 2.15, "who": "srinu", "cap": "Arre, pehle|~meri chai banao!", "at": [0.08, 0.56, 0.827, 1.12, 1.32], "gap": 0.3},
  {"src": "n1", "from": 0.099, "to": 1.59, "who": "chicha", "cap": "~Parchiyaan kidhar gaye ki?", "at": [0.144, 0.64, 0.92, 1.12], "gap": 0.3},
  {"src": "y", "from": 5.779, "to": 9.33, "who": "you", "cap": "~Pankha order le gaya!|~App banate,|~bina coding.", "at": [5.824, 6.24, 6.48, 6.72, 7.44, 7.68, 8.4, 8.72], "gap": 0.2},

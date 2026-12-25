@@ -1,6 +1,6 @@
 {"out": "Apna dimaag AI ku.mp4", "beat": "folk", "tempo": 1.1, "tail": 3.1, "takes": "work/dimaag/el", "lines": [
- {"src": "y", "from": 0.115, "to": 6.63, "who": "you", "cap": "~Dukaan,|~coaching,|~clinic:|~customer ku jawab|~AI dega!|~Bas usku dimaag do.", "at": [0.16, 0.88, 1.52, 2.36, 2.8, 2.96, 3.52, 3.84, 4.6, 5.0, 5.4, 5.84], "gap": 0.25},
- {"src": "n2", "from": 0.035, "to": 3.31, "who": "chicha", "cap": "~Ekdum khaali hai!|~Mere saale ke jaisa!", "at": [0.08, 0.8, 1.2, 1.92, 2.4, 2.76, 2.88], "gap": 0.4},
+ {"src": "z2", "from": 10.675, "to": 15.71, "who": "you", "cap": "~Customer roz wo-ich|~sawaal poochte?|~Ek baar AI ku sikha do,|~jawab uno dega!", "at": [10.72, 11.36, 11.68, 11.92, 12.28, 13.2, 13.4, 13.6, 13.8, 13.96, 14.24, 14.72, 15.12, 15.36], "gap": 0.25},
+ {"src": "z3", "from": 0.915, "to": 5.87, "who": "chicha", "cap": "~Abhi toh iska dimaag|~ekdum khaali hai!|~Mere saale ke jaisa!", "at": [0.96, 1.28, 1.4, 1.76, 2.24, 3.0, 3.4, 4.16, 4.64, 5.0, 5.16], "gap": 0.4},
  {"src": "f", "from": 0.115, "to": 2.88, "who": "faizan", "cap": "Do chai,|chaar Osmania,|~kitne ka?", "at": [0.16, 0.4, 1.04, 1.28, 2.2, 2.48], "gap": 0.25},
  {"src": "a", "from": 0.035, "to": 1.23, "who": "ai", "cap": "~Assi rupaye!", "at": [0.08, 0.4], "gap": 0.3},
  {"src": "n2", "from": 3.715, "to": 6.99, "who": "chicha", "cap": "~Saath hote!|Mere cafe mein|~GST kaiku lagaya re?", "at": [3.76, 4.08, 4.88, 5.2, 5.493, 5.76, 6.16, 6.44, 6.76], "gap": 0.3},

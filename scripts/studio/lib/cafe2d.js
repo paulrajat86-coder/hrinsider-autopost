@@ -7,6 +7,12 @@ export const pill = (s, px, bg, fg) => { x.font = big(px, 800); let l = x.measur
 export const shade = (h, a) => { const g = x.createLinearGradient(0, 0, 0, h); g.addColorStop(0, `rgba(14,6,14,${a})`); g.addColorStop(.6, `rgba(14,6,14,${a * .75})`); g.addColorStop(1, 'rgba(14,6,14,0)'); x.fillStyle = g; x.fillRect(0, 0, W, h); };
 export const veil = a => { x.save(); x.globalAlpha = a; x.fillStyle = '#0B0608'; x.fillRect(0, 0, W, H); x.restore(); };
 export const glowText = (s, y, px, col, fit = 960) => { x.save(); x.shadowColor = '#FF5A20'; x.shadowBlur = 46; put(x, s, 0, y, px, col, fit); x.restore(); };
+// step for someone who has never used AI: the phone's home screen, then the Gemini app, tapped at tap
+export function openApp(t, a, z, tap, Y = 800) {
+  if (t < a || t >= z) return; veil(.35); const k = outBack(prog(t, a + .04, .28), 1.2), h = prog(t, a + .3, .28), q = prog(t, tap, .5), s = outBack(h, 1.6) * (1 + .12 * Math.sin(PI * prog(t, tap, .2))); x.save(); x.translate(W / 2, Y + (1 - k) * 1300); x.shadowColor = 'rgba(0,0,0,.6)'; x.shadowBlur = 60; rr(-335, -430, 670, 940, 80, '#0E0D12'); x.shadowBlur = 0; const g = x.createLinearGradient(0, -400, 0, 480); g.addColorStop(0, '#5B3FA8'); g.addColorStop(1, '#D9598C'); rr(-310, -405, 620, 890, 62, g);
+  ['#FF9A76', '#59C8E8', '#FFD23F', '#5BE39A', '#FF9EC4', '#BFA8FF', '#8FD0FF', '#FFC46B', '#F0521F'].forEach((c, i) => { x.save(); x.globalAlpha = h > 0 ? .22 : .95; rr(-245 + (i % 3) * 180, -330 + Math.floor(i / 3) * 230, 130, 130, 34, c); x.restore(); });
+  if (h > 0) { x.save(); x.scale(s, s); rr(-190, -300, 380, 380, 90, E.white); logo(x, 'gemini', 0, -110, 270); put(x, 'Gemini', 0, 170, 116, E.white, 560, p => body(p, 800)); x.restore(); if (q > 0 && q < 1) { x.save(); x.strokeStyle = E.white; x.globalAlpha = 1 - q; x.lineWidth = 14; x.beginPath(); x.arc(0, -110, 190 + 200 * q, 0, 7); x.stroke(); x.restore(); } } x.restore();
+}
 export const handle = () => { cafeMark(x, 84, 122, 92, { glowPx: 14 }); x.fillStyle = E.white; x.textBaseline = 'middle'; x.textAlign = 'left'; x.font = big(33, 700); x.fillText('ai.with.rajat', 146, 126); };
 export const speaking = t => { const l = R.L.find(l => t >= l.words[0].a - .03 && t < l.b); return l ? { [l.who]: 1 } : {}; };
 // the prompt typing itself on a card. key: [[words, seconds after it starts typing]]

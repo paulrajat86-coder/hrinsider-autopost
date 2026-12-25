@@ -1,10 +1,10 @@
 {"out": "Interview ki practice.mp4", "beat": "folk", "tempo": 1.1, "tail": 3.1, "takes": "work/interview/el", "lines": [
- {"src": "y", "from": 0.115, "to": 4.69, "who": "you", "cap": "~Naukri,|~promotion,|~admission:|~interview ki practice|~AI lega!", "at": [0.16, 0.933, 1.72, 2.76, 3.16, 3.36, 3.92, 4.24], "gap": 0.25},
+ {"src": "z1", "from": 20.675, "to": 25.8, "who": "you", "cap": "~Interview mein ghabra ke|~galat bol diye,|~toh naukri gayi!|~Pehle AI ke saath|~practice karo.", "at": [20.72, 21.12, 21.28, 21.6, 21.78, 22.08, 22.24, 22.693, 22.8, 23.2, 23.813, 24.16, 24.4, 24.56, 24.827, 25.28], "gap": 0.25},
  {"src": "r", "from": 0.115, "to": 3.01, "who": "rahul", "cap": "Meri practice ho gayi.|~Haath milana aata!", "at": [0.16, 0.48, 0.92, 1.04, 1.68, 2.0, 2.44], "gap": 0.4},
  {"src": "c2", "from": 0.035, "to": 2.05, "who": "chicha", "cap": "Purani naukri|~kaiku chhode tum?", "at": [0.08, 0.52, 0.96, 1.28, 1.56], "gap": 0.25},
  {"src": "r", "from": 3.235, "to": 4.57, "who": "rahul", "cap": "~Boss pagal tha!", "at": [3.28, 3.76, 4.16], "gap": 0.75},
  {"src": "c2", "from": 2.355, "to": 6.03, "who": "chicha", "cap": "Zara peeche dekho.|~Uno-ich baithke|~chai pira!", "at": [2.4, 2.88, 3.2, 4.08, 4.52, 4.96, 5.28], "gap": 0.7},
- {"src": "y", "from": 4.899, "to": 6.85, "who": "you", "cap": "Isliye pehle|AI ke saamne bolo!", "at": [4.944, 5.32, 5.76, 6.04, 6.2, 6.48], "gap": 0.3},
+ {"src": "z1", "from": 25.848, "to": 29.23, "who": "you", "cap": "~Gemini app kholo.|~Likho: mera interview lo.", "at": [25.893, 26.32, 26.56, 27.253, 27.92, 28.32, 28.72], "gap": 0.35},
  {"src": "y", "from": 7.075, "to": 10.01, "who": "you", "cap": "~Ek sawaal,|~ek jawab,|~dus mein se number.", "at": [7.12, 7.28, 7.96, 8.16, 8.84, 9.04, 9.2, 9.32], "gap": 0.35},
  {"src": "r", "from": 4.742, "to": 9.41, "who": "rahul", "cap": "~Boss pagal tha!|Roz saath call uthaya,|teen saal salary nai badhi.", "at": [4.787, 5.16, 5.52, 6.24, 6.56, 6.88, 7.08, 7.76, 8.08, 8.4, 8.72, 8.88], "gap": 0.85},
  {"src": "a", "from": 0.115, "to": 1.57, "who": "ai", "cap": "~Dus mein se teen!", "at": [0.16, 0.4, 0.56, 0.88], "gap": 0.5},

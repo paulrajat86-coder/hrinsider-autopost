@@ -1,5 +1,5 @@
 {"out": "AI manager ki team.mp4", "beat": "folk", "tempo": 1.1, "tail": 3.1, "takes": "work/manager/el", "lines": [
- {"src": "y", "from": 0.115, "to": 4.13, "who": "you", "cap": "~Dukaan,|~tiffin,|~online order:|~raat ka hisaab|~kaun karta?", "at": [0.16, 0.8, 1.44, 1.84, 2.56, 2.84, 2.96, 3.32, 3.52], "gap": 0.15},
+ {"src": "z2", "from": 16.115, "to": 20.03, "who": "you", "cap": "~Dukaan band,|~phir bhi aadhi raat tak|~hisaab?|~Thak gaye na?", "at": [16.16, 16.72, 17.28, 17.52, 17.68, 18.0, 18.32, 18.453, 19.28, 19.44, 19.64], "gap": 0.3},
  {"src": "n2", "from": 0.035, "to": 3.39, "who": "chicha", "cap": "Hisaab main karrun,|~aur mera saala sora!", "at": [0.08, 0.72, 0.96, 1.92, 2.08, 2.48, 2.96], "gap": 0.45},
  {"src": "y", "from": 4.275, "to": 6.23, "who": "you", "cap": "~Ab AI ki|~team karegi!", "at": [4.32, 4.8, 5.12, 5.28, 5.48], "gap": 0.3},
  {"src": "n2", "from": 3.715, "to": 6.13, "who": "chicha", "cap": "~Chaar logaan?|~Tankhwah kaato re!", "at": [3.76, 4.08, 5.0, 5.32, 5.6], "gap": 0.25},
