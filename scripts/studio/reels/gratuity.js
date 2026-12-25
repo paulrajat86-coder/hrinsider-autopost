@@ -25,7 +25,7 @@ const scenes = [
   } },
   { from: 4, bg: C.coral, build(s) {
     const st = Array.from({ length: 10 }, (_, i) => { const c = R.coins(i + 1, .24, .3); s.add(c); return c; }), n = R.live(5, 1.6, (x, v, W, H) => R.write(x, R.inr(v), W / 2, H / 2, 280, C.white, 'center', 125, W - 60)), l = txt('× 10 YEARS', 4.2, 1, C.yellow); add(s, n, l);
-    return (t, q, E) => { const Y = w(4, 4), k = prog(q, .1, Y - w(4) + .1); st.forEach((c, i) => { c.set((i + 1) * outCubic(prog(q, .08 + i * .12, .4))); at(c, (i - 4.5) * .54, -1.7, .3); }); n.set(Math.round(TOTAL * inOut(k))); at(n, 0, 3.0, .5); n.scale.setScalar(1 + .15 * bump(t, Y)); pop(l, t, Y - .15); at(l, -.3, 1.95, .8, 0, 0, .04); cam(lerp(3, -2.6, inOut(prog(q, 0, 2))), 1 + shake(t, Y, .3), lerp(16.4, 15.2, prog(q, 0, 1.8)), 0, .5); return 1 + 9 * k; };
+    return (t, q, E) => { const Y = w(4, 4), k = prog(q, .1, Y - w(4) + .1); st.forEach((c, i) => { c.set((i + 1) * outCubic(prog(q, .08 + i * .12, .4))); at(c, (i - 4.5) * .54, -1.7, .3); }); n.set(k >= 1 ? TOTAL : Math.round(28846.2 * (1 + 9 * inOut(k)))); at(n, 0, 3.0, .5); n.scale.setScalar(1 + .15 * bump(t, Y)); pop(l, t, Y - .15); at(l, -.3, 1.95, .8, 0, 0, .04); cam(lerp(3, -2.6, inOut(prog(q, 0, 2))), 1 + shake(t, Y, .3), lerp(16.4, 15.2, prog(q, 0, 1.8)), 0, .5); return 1 + 9 * inOut(k); };
   } },
   waitScene(5, 2, 'WHO?', 10),
   { from: 6, bg: C.pink, build(s) {
@@ -41,7 +41,7 @@ const scenes = [
     return (t, q) => { const W = [w(8, 4), w(8, 7), w(8, 10)]; pop(h, t, w(8, 1) - .1); at(h, 0, 3.0, .3, 0, .12 * Math.sin(q * 3)); T.forEach((g, i) => { const a = .25 + i * .15; g.visible = q > a; at(g, 0, 1.55 - i * 1.4 + fall(q, a, .4, -7), .4 + .8 * bump(t, W[i] + .1, .4), 0, .12 * Math.sin(q * 3 + i)); pop(g.userData.k, t, W[i] + .1); }); cam(lerp(-3, 3, inOut(prog(q, 0, 5))), .8 + W.reduce((a, x) => a + shake(t, x + .1, .15), 0), lerp(16.4, 15.2, prog(q, 0, 4.6)), 0, .5); return 10; };
   } },
   { from: 9, bg: C.mint, build(s) {
-    const a = txt('SAVE THIS', 4.6, 1.3, C.coral), c = block('× 15 ÷ 26 × YEARS', 'BASIC + DA', C.white, C.ink, 4.8, 2), fo = txt('FOLLOW', 4.2, 1.6, C.yellow), st = [0, 1, 2].map(i => { const k = R.coins(9, .55, .14); s.add(k); return k; }); add(s, a, c, fo);
+    const a = txt('SAVE THIS', 4.6, 1.3, C.coral), c = R.slab(4.8, 2, .7, C.white, (x, W, H) => { R.write(x, 'BASIC + DA', W / 2, H * .32, H * .3, C.ink, 'center', 125, W - 50); R.write(x, '× 15 ÷ 26 × YEARS', W / 2, H * .7, H * .24, C.ink, 'center', 112, W - 50); }, .2), fo = txt('FOLLOW', 4.2, 1.6, C.yellow), st = [0, 1, 2].map(i => { const k = R.coins(9, .55, .14); s.add(k); return k; }); add(s, a, c, fo);
     return (t, q, E) => { const F = w(9, 8); pop(a, t, w(9)); at(a, 0, 3.0, .5, 0, .15 * Math.sin(q * 3)); gone(a, t, F - .1); at(c, 0, .95 + fall(q, .1) + .2 * bump(t, w(9, 4)), 0, 0, .2 * Math.sin(q * 2)); st.forEach((k, i) => { k.set(9 * prog(q, .4 + i * .3, .7)); at(k, (i - 1) * 1.6, -1.75, .5, 0, q); }); pop(fo, t, F, 1, .6); at(fo, 0, 2.9, 1, 0, .25 * Math.sin((t - F) * 4), .04); cam(lerp(-3.2, 3.2, inOut(prog(q, 0, E - w(9)))), .9 + shake(t, F, .3), 16, 0, .45); return 10; };
   } },
 ];
