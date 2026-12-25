@@ -1,0 +1,18 @@
+{"out": "AI ka murga.mp4", "beat": "folk", "tempo": 1.1, "tail": 3.1, "takes": "work/subah/el", "lines": [
+ {"src": "z", "from": 11.928, "to": 18.75, "who": "you", "cap": "~Bill ki tareekh|~bhool jaate,|~phir fine bharte?|~Insurance, school fees, bijli:|~AI roz subah|~yaad dilayega!", "at": [11.973, 12.16, 12.4, 12.76, 12.96, 13.44, 13.68, 13.92, 14.72, 15.44, 15.76, 16.16, 16.88, 17.28, 17.56, 17.84, 18.027], "gap": 0.3},
+ {"src": "c", "from": 0.115, "to": 3.27, "who": "chicha", "cap": "~Mereku sab|~yaad rehta!|Haula samjhe kya?", "at": [0.16, 0.8, 1.04, 1.28, 2.08, 2.4, 2.747], "gap": 0.3},
+ {"src": "b", "from": 0.035, "to": 2.79, "who": "begum", "cap": "~Achcha?|~Aaj kya hai?", "at": [0.08, 1.44, 2.0, 2.24], "gap": 0.8},
+ {"src": "c", "from": 3.635, "to": 6.563, "who": "chicha", "cap": "~Aaj...|~Sanichar hai na,|aur kya!", "at": [3.68, 4.64, 5.16, 5.28, 5.84, 6.0], "gap": 0.7},
+ {"src": "y", "from": 5.222, "to": 9.03, "who": "you", "cap": "~Chicha,|~khatra hai!|Ek file banao:|~kaam aur tareekh.", "at": [5.267, 5.84, 6.16, 6.8, 6.96, 7.2, 7.813, 8.24, 8.4], "gap": 0.4},
+ {"src": "y", "from": 9.201, "to": 12.47, "who": "you", "cap": "Claude Code ku bolo:|roz subah aath baje padho.", "at": [9.246, 9.52, 9.84, 10.0, 10.72, 11.04, 11.52, 11.76, 12.0], "gap": 0.8},
+ {"src": "c", "from": 7.475, "to": 9.35, "who": "chicha", "cap": "~AI ka murga|~bolo na seedha!", "at": [7.52, 7.84, 8.08, 8.4, 8.64, 8.8], "gap": 0.4},
+ {"src": "a", "from": 3.795, "to": 7.27, "who": "ai", "cap": "~Kukdu ku!|PUC ki tareekh|~nikal gayi!", "at": [3.84, 4.4, 5.44, 5.92, 6.12, 6.48, 6.72], "gap": 0.4},
+ {"src": "a", "from": 7.475, "to": 10.47, "who": "ai", "cap": "Aaj Mallesh ka hisaab.|Parson bijli ka bill.", "at": [7.52, 7.84, 8.24, 8.32, 9.12, 9.627, 9.92, 10.08], "gap": 0.45},
+ {"src": "c", "from": 9.715, "to": 12.03, "who": "chicha", "cap": "~Waah re murge!|~Bas itta-ich?", "at": [9.76, 10.08, 10.24, 11.04, 11.28], "gap": 0.35},
+ {"src": "a", "from": 10.675, "to": 12.99, "who": "ai", "cap": "~Ek aur.|~Sirf aapku|~bolna hai...", "at": [10.72, 11.04, 11.68, 12.0, 12.32, 12.64], "gap": 0.3},
+ {"src": "a", "from": 13.235, "to": 14.99, "who": "ai", "cap": "~Aaj shaadi ki|~saalgirah hai!", "at": [13.28, 13.44, 13.76, 13.96, 14.48], "gap": 1.3},
+ {"src": "y", "from": 12.755, "to": 16.75, "who": "you", "cap": "~Laptop chalu|~rakhna.|~Laptop soya,|~toh murga bhi soya!", "at": [12.8, 13.36, 13.68, 14.4, 14.92, 15.44, 15.64, 16.0, 16.16], "gap": 0.6},
+ {"src": "c", "from": 12.275, "to": 16.43, "who": "chicha", "cap": "~Begum, saalgirah|~mubarak!|~Mereku|~yaad-ich tha!", "at": [12.32, 13.36, 13.92, 15.04, 15.44, 15.92], "gap": 0.5},
+ {"src": "b", "from": 3.075, "to": 5.71, "who": "begum", "cap": "~Tumku yaad tha...|~ya murge ku?", "at": [3.12, 3.52, 3.88, 4.64, 4.88, 5.28], "gap": 1.5},
+ {"src": "y", "from": 16.895, "to": 18.75, "who": "you", "cap": "Prompt hona?|SUBAH likho!", "at": [16.94, 17.227, 17.84, 18.12], "gap": 0}
+]}
