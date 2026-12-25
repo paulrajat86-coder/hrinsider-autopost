@@ -1,4 +1,4 @@
-// node render.mjs <reel> sheet [t1 t2 ...] | cover | video [from to] | stills
+// node render.mjs <reel> sheet [t1 t2 ...] | cover | video [from to | resume] | stills
 import { createRequire } from 'module'; import http from 'http'; import fs from 'fs'; import path from 'path'; import { spawn } from 'child_process'; import { fileURLToPath } from 'url';
 const require = createRequire('/opt/node22/lib/node_modules/'); let pw; try { pw = require('playwright'); } catch { pw = createRequire(import.meta.url)('playwright'); }
 const HERE = path.dirname(fileURLToPath(import.meta.url)), [reel, mode, ...rest] = process.argv.slice(2), WK = `${HERE}/work/${reel}`, FPS = 30, N = 4;
@@ -12,9 +12,9 @@ if (mode === 'sheet') { const p = await open(); fs.mkdirSync(`${WK}/st`, { recur
 else if (mode === 'stills') { fs.mkdirSync(WK, { recursive: true }); const p = await open('&still=1'), n = await p.evaluate('STILLS'); for (let i = 0; i < n; i++) fs.writeFileSync(`${WK}/slide_${i + 1}.jpg`, await p.evaluate(i => { still(i); return document.getElementById('out').toDataURL('image/jpeg', .95); }, i).then(s => Buffer.from(s.split(',')[1], 'base64'))); }
 else if (mode === 'cover') { const p = await open(); fs.writeFileSync(`${WK}/cover.jpg`, await shot(p, 0, .95, true)); }
 else {
-  const n = Math.round(total * FPS), D = `${WK}/fr`, part = rest.length === 2; if (!part) { fs.rmSync(D, { recursive: true, force: true }); fs.mkdirSync(D); } let next = part ? Math.floor(rest[0] * FPS) : 0; const end = part ? Math.min(n, Math.ceil(rest[1] * FPS)) : n; const t0 = Date.now();
+  const n = Math.round(total * FPS), D = `${WK}/fr`, part = rest.length === 2, more = rest[0] === 'resume'; if (!part && !more) { fs.rmSync(D, { recursive: true, force: true }); fs.mkdirSync(D); } let next = part ? Math.floor(rest[0] * FPS) : 0; const end = part ? Math.min(n, Math.ceil(rest[1] * FPS)) : n; const t0 = Date.now();
   const pages = await Promise.all(Array.from({ length: N }, () => open())); fs.writeFileSync(`${WK}/cues.json`, JSON.stringify(await pages[0].evaluate('CUES')));
-  await Promise.all(pages.map(async p => { while (next < end) { const i = next++; fs.writeFileSync(`${D}/${String(i).padStart(5, '0')}.jpg`, await shot(p, i / FPS)); if (i % 150 === 0) console.log(i, '/', n, ((Date.now() - t0) / 1000).toFixed(0) + 's'); } }));
+  await Promise.all(pages.map(async p => { while (next < end) { const i = next++; if (more && fs.existsSync(`${D}/${String(i).padStart(5, '0')}.jpg`)) continue; fs.writeFileSync(`${D}/${String(i).padStart(5, '0')}.jpg`, await shot(p, i / FPS)); if (i % 150 === 0) console.log(i, '/', n, ((Date.now() - t0) / 1000).toFixed(0) + 's'); } }));
   await new Promise(r => spawn('ffmpeg', ['-y', '-loglevel', 'error', '-framerate', FPS, '-i', `${D}/%05d.jpg`, '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-vf', 'scale=in_color_matrix=bt601:in_range=pc:out_color_matrix=bt709:out_range=tv', `${WK}/video.mp4`], { stdio: 'inherit' }).on('close', r));
 }
 await browser.close(); srv.close();

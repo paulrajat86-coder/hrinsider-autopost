@@ -1,0 +1,19 @@
+{"out": "Misc kya hai.mp4", "beat": "folk", "tempo": 1.1, "tail": 3.1, "takes": "work/mechanic/el", "lines": [
+ {"src": "z", "from": 5.868, "to": 11.73, "who": "you", "cap": "~Repair ki list|~samajh nai aati,|~phir bhi poora|~paisa dete?|~Bike ho ya AC,|~AI samjhayega!", "at": [5.913, 6.24, 6.48, 6.8, 7.04, 7.2, 7.76, 7.92, 8.08, 8.32, 8.56, 9.36, 9.68, 9.84, 10.0, 10.64, 10.96], "gap": 0.25},
+ {"src": "p", "from": 0.115, "to": 2.15, "who": "pooja", "cap": "~Sirf brake se|~awaaz aa rahi thi!", "at": [0.16, 0.56, 0.88, 1.0, 1.34, 1.44, 1.68], "gap": 0.4},
+ {"src": "v", "from": 0.115, "to": 2.71, "who": "venkat", "cap": "~Madam, dil ka|~operation lagega!", "at": [0.16, 1.12, 1.36, 1.52, 2.0], "gap": 0.35},
+ {"src": "c", "from": 6.835, "to": 9.75, "who": "chicha", "cap": "~Bike hai ki|~dulhan?|Itta saamaan kaiku?", "at": [6.88, 7.24, 7.36, 7.56, 8.4, 8.8, 9.2], "gap": 0.45},
+ {"src": "z1", "from": 7.475, "to": 8.83, "who": "you", "cap": "Gemini app kholo.", "at": [7.52, 8.0, 8.24], "gap": 0.2},
+ {"src": "y", "from": 6.099, "to": 8.75, "who": "you", "cap": "~List ki photo lo,|~apni dikkat likho.", "at": [6.144, 6.4, 6.6, 6.96, 7.36, 7.733, 8.08], "gap": 0.7},
+ {"src": "y", "from": 8.755, "to": 11.11, "who": "you", "cap": "~Awaaz se judi cheez?|~Sirf ek!", "at": [8.8, 9.2, 9.36, 9.6, 10.24, 10.64], "gap": 0.4},
+ {"src": "v", "from": 2.995, "to": 5.03, "who": "venkat", "cap": "~Baaki sab...|~sehat ke liye!", "at": [3.04, 3.44, 4.08, 4.4, 4.52], "gap": 0.4},
+ {"src": "y", "from": 11.315, "to": 14.62, "who": "you", "cap": "~Shayad zaroori ho.|~Poocho: abhi|~karna hai kya?", "at": [11.36, 11.84, 12.24, 12.84, 13.52, 13.76, 14.04, 14.16], "gap": 0.35},
+ {"src": "p", "from": 2.435, "to": 4.79, "who": "pooja", "cap": "~Aur ye misc. kya hai,|~chhe sau ka?", "at": [2.48, 2.64, 2.88, 3.28, 3.52, 3.92, 4.16, 4.32], "gap": 0.7},
+ {"src": "v", "from": 5.395, "to": 7.75, "who": "venkat", "cap": "~Misc. matlab...|~mera chai samosa!", "at": [5.44, 5.84, 6.48, 6.8, 7.04], "gap": 0.45},
+ {"src": "c", "from": 10.115, "to": 13.83, "who": "chicha", "cap": "Arre, ino-ich toh|apna sabse pakka|~customer hai!", "at": [10.16, 10.88, 11.32, 11.44, 11.92, 12.48, 12.88, 13.36], "gap": 0.4},
+ {"src": "y", "from": 14.746, "to": 18.27, "who": "you", "cap": "~Mechanic chor|~nai hota.|~Sawaal poochne mein|~sharam nai!", "at": [14.791, 15.36, 15.64, 15.84, 16.48, 16.92, 17.28, 17.52, 17.84], "gap": 0.6},
+ {"src": "v", "from": 8.022, "to": 10.19, "who": "venkat", "cap": "~Theek hai madam,|~abhi sirf brake!", "at": [8.067, 8.293, 8.4, 9.04, 9.36, 9.68], "gap": 0.7},
+ {"src": "p", "from": 5.075, "to": 7.87, "who": "pooja", "cap": "~Awaaz toh...|~abhi bhi aa rahi!", "at": [5.12, 5.84, 6.64, 6.96, 7.12, 7.28], "gap": 0.9},
+ {"src": "c", "from": 14.035, "to": 16.63, "who": "chicha", "cap": "~Kaiku dhoondre?|~Meri chappal hai wo!", "at": [14.08, 14.4, 15.36, 15.68, 16.08, 16.24], "gap": 0.9},
+ {"src": "y", "from": 18.475, "to": 20.43, "who": "you", "cap": "Prompt hona?|MECHANIC likho!", "at": [18.52, 18.8, 19.44, 19.947], "gap": 0}
+]}
