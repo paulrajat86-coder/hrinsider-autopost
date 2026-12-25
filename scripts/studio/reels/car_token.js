@@ -3,7 +3,6 @@
 // support.claude.com 11647753 (long chats use more of the limit). Word splits counted with Google's open Gemma 3 tokenizer (github.com/google/gemma_pytorch).
 import * as C from '../lib/cafe.js'; import * as D from '../lib/dishes.js';
 const { THREE, W, x, E, V, at, box, mesh, put, big, body, sheet, title, shade, foot, header, card, list, scene, TABLE: [TX, TY, TZ] } = C, INK = '10,20,52', GOLD = '#FFC94A', SKY = '#7FD1FF', BLUE = '#2456C8', N = 7;
-const gem = new Image(); gem.src = 'assets/logo_gemini.png'; await gem.decode();
 const top = (a, b, col, n) => { shade(400, 640, .97, INK); header(`${n}/${N}`); title(a, 206, 128, E.white, 940); title(b, 340, 160, col, 940); }, say2 = (t, o) => card(t, { col: BLUE, ...o });
 const serve = (props, mood, more) => scene({ mood, clear: true, pose: a => { const { chicha, bot, say, add } = a; props.forEach(([o, dx, dy, dz, k = 1, ry = 0, rx = 0]) => add(o, TX + dx, TY + dy, TZ + dz, rx, ry, 0).scale.setScalar(k)); say(chicha, 1.1, .9); chicha.userData.head.rotation.set(0, .22, .06); chicha.reach(1, V(.12, 1.3, .55)); bot.reach(0, V(-.45, 1.55, .3)); more?.(a); } });
 const stand = (bot, X) => { bot.position.set(X, -.06, -.3); for (const k of [-1, 1]) bot.add(at(mesh(new THREE.CylinderGeometry(.085, .08, .56, 28), '#C98A2C'), k * .13, .3, 0), at(box(.18, .1, .28, '#5A3A1A', .04), k * .13, .1, .05)); };
@@ -20,7 +19,7 @@ const S = [
     shade(440, 700, .97, INK); foot(1080, .97); header(`1/${N}`); title('AI KA BILL', 214, 130, E.white); title('KAISE BANTA?', 344, 150, GOLD); put(x, 'Chicha se samjho: token kya hai', W / 2, 454, 54, SKY, 950, p => body(p, 800)); put(x, 'Swipe karo  →', W / 2, 1272, 58, E.white, 940, p => body(p, 800)); },
   () => { serve([[D.biscuits(), 0, .005, .12, .98]], 'happy'); top('TOKEN', 'KYA HAI?', GOLD, 2); say2('[[Token = lafz ka tukda.]] AI poora lafz nahi, tukde padhta.'); },
   () => { serve([[D.biryani(), 0, .005, .12, .74]], 'happy'); top('EK PLATE', 'BIRYANI', GOLD, 3); say2('4 lafz, par [[5 token.]]', { y1: 1300, note: 'Biryani ke 2 tukde: bir + yani' }); tiles([['Ek'], ['plate'], ['bir', 'yani'], ['dena']], 878); },
-  () => { serve([[letters('CHAI'), 0, .005, .2, 1.05]], 'happy'); top('EK TOKEN', 'KITNA BADA?', GOLD, 4); say2('English mein [[1 token = lagbhag 4 letter.]]', { logo: { img: gem, text: 'Gemini ka hisaab:' } }); },
+  () => { serve([[letters('CHAI'), 0, .005, .2, 1.05]], 'happy'); top('EK TOKEN', 'KITNA BADA?', GOLD, 4); say2('English mein [[1 token = lagbhag 4 letter.]]', { note: 'Google ke Gemini ka hisaab' }); },
   () => { serve([[pile(26), 0, 0, 0]], 'shock', ({ bot }) => { bot.reach(0, V(-.42, 1.5, .5)); bot.reach(1, V(.42, 1.5, .5)); }); top('LAMBI CHAT', 'LAMBA BILL', '#FF7A5C', 5); say2('Har naye sawaal pe AI [[purani chat phir se padhta.]]'); },
   () => { serve([[battery(), 0, .005, .15, 1.05]], 'shy'); top('TUMKU KYA', 'FARAK?', GOLD, 6); say2('Lambi chat mein tumhari [[limit jaldi khatam]] ho sakti.'); },
   () => { scene({ mood: 'happy', clear: true, cam: [[.5, 2.2, 10.5], [.02, 3.2, 0]], pose: ({ chicha, bot, say, add }) => { say(chicha); chicha.reach(1, V(.44, 1.72, .35)); bot.reach(0, V(-.5, 1.62, .25)); add(D.chaiGlass(), TX, TY, TZ + .2).scale.setScalar(.8); } }); shade(300, 1000, .97, INK); header(`7/${N}`); title('TOKEN BACHAO', 206, 130, GOLD, 940);
