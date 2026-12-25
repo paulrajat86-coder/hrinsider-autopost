@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-18",
+  "style": "agency-motion-v2",
+  "post": {
+    "pillar": "Appraisals",
+    "title_lines": [
+      "Your manager",
+      "isn't the",
+      "[[only]] judge"
+    ],
+    "sub": "Your rating is often decided in a calibration room you're not in.",
+    "mock": {
+      "type": "list",
+      "title": "Before review season",
+      "items": [
+        "Send a short wins list",
+        "Add a number to every win",
+        "Link each win to a goal"
+      ],
+      "cross": false
+    },
+    "caption": "Here's what many employees don't know: in many companies, your rating gets discussed (and sometimes changed) in a calibration meeting you're not part of.\n\nYour manager has to defend your rating with facts. Make that easy: send a short list of your wins, with numbers, before review season.\n\nHow calibration really works, on YouTube: youtube.com/@fluentin15 (link in bio)\nMore appraisal tips on our Facebook page: The HR Insider (link in bio)\n\nSave this for appraisal season. Tag a colleague who needs it.",
+    "hashtags": "#HRInsider #Appraisal #PerformanceReview #Calibration #CareerGrowth #HRTips #CorporateLife #SalaryHike #WorkplaceIndia"
+  },
+  "carousel": {
+    "pillar": "Resignation & notice",
+    "title_lines": [
+      "Resign",
+      "[[without]]",
+      "burning",
+      "bridges"
+    ],
+    "slides": [
+      {
+        "h_lines": [
+          "Tell your",
+          "manager [[first]]"
+        ],
+        "b": "Before any email. Nobody likes hearing it second-hand."
+      },
+      {
+        "h_lines": [
+          "Keep the",
+          "letter [[short]]"
+        ],
+        "b": "Last day, a thank-you and a handover plan. No complaints."
+      },
+      {
+        "h_lines": [
+          "Plan the",
+          "[[handover]]"
+        ],
+        "b": "List open work and owners. A clean handover is remembered."
+      },
+      {
+        "h_lines": [
+          "Skip the",
+          "counter-offer",
+          "[[drama]]"
+        ],
+        "b": "Decide before resigning whether you'd stay. Then stay consistent."
+      },
+      {
+        "h_lines": [
+          "Leave on a",
+          "[[good]] note"
+        ],
+        "b": "Thank people and collect your relieving letter."
+      }
+    ],
+    "caption": "The way you leave a job follows you to the next one.\n\nSwipe for 5 steps to resign professionally, and save it for the day you need it.\n\nFull resignation guide on YouTube: youtube.com/@fluentin15 (link in bio)\nJoin the conversation on our Facebook page: The HR Insider (link in bio)\n\nShare this with a friend who's about to switch jobs.",
+    "hashtags": "#HRInsider #Resignation #NoticePeriod #JobSwitch #CareerAdvice #HRTips #RelievingLetter #CorporateLife #JobSearchIndia"
+  },
+  "story": {
+    "kicker": "Quick question",
+    "q_lines": [
+      "Would you",
+      "accept a",
+      "[[counter-offer]]?"
+    ],
+    "options": [
+      "Yes, if the money's right",
+      "No, once I decide I leave"
+    ],
+    "cta": "Counter-offer video on YouTube"
+  },
+  "reel": {
+    "pillar": "Workplace etiquette",
+    "hook_lines": [
+      "3 email",
+      "lines that",
+      "sound",
+      "[[senior]]"
+    ],
+    "hook_sub": "Use one of these tomorrow.",
+    "step_label": "Line",
+    "scenes": [
+      {
+        "h_lines": [
+          "“Here's what",
+          "I [[recommend]]”"
+        ],
+        "fix": "Offer a next step your manager can simply approve.",
+        "mock": {
+          "type": "email",
+          "to": "manager@company.com",
+          "subject": "Re: Vendor shortlist",
+          "button": "Send",
+          "stamp": "",
+          "typed": "Here's what I recommend: Vendor B. Cheaper, and live in 2 weeks."
+        }
+      },
+      {
+        "h_lines": [
+          "“By [[Friday]],",
+          "I'll…”"
+        ],
+        "fix": "A date with every commitment builds trust fast.",
+        "mock": {
+          "type": "chat",
+          "from": "Manager",
+          "q": "Can you look into the client issue?",
+          "a": "Yes. By Friday, I'll share the root cause and a fix."
+        }
+      },
+      {
+        "h_lines": [
+          "Lead with",
+          "the [[summary]]"
+        ],
+        "fix": "Put the key point in line one. Leaders read line one.",
+        "mock": {
+          "type": "email",
+          "to": "leadership@company.com",
+          "subject": "Q3 launch: on track",
+          "button": "Send",
+          "stamp": "",
+          "typed": "Summary: launch is on track for 12 Jan. One risk, already handled."
+        }
+      }
+    ],
+    "caption": "Small changes in how you write emails can change how seniors see you.\n\nWhich of these do you already use? Tell us in the comments\n\nMore workplace tips on YouTube: youtube.com/@fluentin15 (link in bio)\nMore tips on our Facebook page: The HR Insider (link in bio)\n\nSave this and try one line tomorrow.",
+    "hashtags": "#HRInsider #EmailTips #WorkplaceEtiquette #CareerGrowth #CorporateLife #ProfessionalSkills #HRTips #Reels #Freshers"
+  },
+  "times": {
+    "reel": "10:00"
+  }
+}
