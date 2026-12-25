@@ -9,10 +9,9 @@
  {"src": "c", "from": 4.5, "to": 7.58, "who": "chicha", "cap": "~Gym?|Ino toh seedhiyaan|~dekhke-ich baith jaate!", "at": [4.545, 5.28, 5.6, 5.8, 6.24, 6.693, 6.92], "gap": 0.35},
  {"src": "s", "from": 2.747, "to": 4.53, "who": "srinu", "cap": "~Gym ka card|~roz use karta!", "at": [2.792, 3.0, 3.16, 3.56, 3.84, 4.06], "gap": 0.6},
  {"src": "y", "from": 11.235, "to": 14.81, "who": "you", "cap": "~Photo wala app|~November se chalu.|~Yaad bhi nai!", "at": [11.28, 11.72, 12.08, 12.32, 12.8, 12.96, 13.76, 14.12, 14.28], "gap": 0.3},
- {"src": "y", "from": 14.836, "to": 19.58, "who": "you", "cap": "Mahine ke do hazaar|chhiyalees.|Saal ke saade|chaubees hazaar!", "at": [14.881, 15.281, 15.601, 15.761, 16.161, 17.281, 17.601, 17.921, 18.321, 18.801], "gap": 0.7},
+ {"src": "y2", "from": 0.035, "to": 6.16, "who": "you", "cap": "~Paanchon mila ke,|mahine ke do hazaar|chhiyalees.|Saal ke saade|chaubees hazaar!", "at": [0.08, 0.56, 0.88, 1.44, 1.84, 2.08, 2.32, 2.72, 3.84, 4.16, 4.56, 5.04, 5.44], "gap": 0.6},
  {"src": "s", "from": 4.755, "to": 7.43, "who": "srinu", "cap": "~Sab band karrun!|Aur bolo,|~aur kaun chor hai?", "at": [4.8, 5.04, 5.24, 5.92, 6.04, 6.56, 6.72, 6.88, 7.12], "gap": 0.35},
- {"src": "a", "from": 4.995, "to": 8.09, "who": "ai", "cap": "~Ek jagah...|ek sau satattar|~baar gaye!", "at": [5.04, 5.36, 6.32, 6.48, 6.8, 7.36, 7.52], "gap": 0.15},
- {"src": "s", "from": 7.627, "to": 8.33, "who": "srinu", "cap": "~Kidhar?!", "at": [7.672], "gap": 0.75},
+ {"src": "a2", "from": 0.115, "to": 7.44, "who": "ai", "cap": "~Teen mahine mein|~ek sau satattar baar|~Chicha ke cafe gaye!|~Poore teen hazaar|~paanch sau chaalees rupaye!", "at": [0.16, 0.4, 0.8, 1.44, 1.68, 1.92, 2.48, 3.04, 3.36, 3.6, 4.0, 4.709, 5.12, 5.44, 5.92, 6.16, 6.4, 6.8], "gap": 0.7},
  {"src": "c", "from": 8.025, "to": 11.53, "who": "chicha", "cap": "Usku leak nai|bolte miyan...|~mohabbat bolte!", "at": [8.07, 8.4, 8.72, 8.96, 9.32, 10.32, 10.88], "gap": 0.9},
  {"src": "y", "from": 19.618, "to": 21.53, "who": "you", "cap": "Prompt hona?|KHARCHA likho!", "at": [19.663, 19.921, 20.561, 20.921], "gap": 0}
 ]}
