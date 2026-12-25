@@ -1,0 +1,18 @@
+{"out": "Salary kidhar gayi.mp4", "beat": "folk", "tempo": 1.1, "tail": 3.1, "takes": "work/kharcha/el", "lines": [
+ {"src": "y", "from": 0.115, "to": 4.51, "who": "you", "cap": "~Salary aayi,|~salary gayi.|~Kidhar gayi?|~AI pakdega!", "at": [0.16, 0.72, 1.2, 1.68, 2.427, 2.72, 3.44, 3.84], "gap": 0.2},
+ {"src": "s", "from": 0.035, "to": 2.53, "who": "srinu", "cap": "~Pehli ku nawab,|~dus ku fakeer!", "at": [0.08, 0.44, 0.64, 1.36, 1.6, 1.76], "gap": 0.35},
+ {"src": "c", "from": 0.195, "to": 4.2, "who": "chicha", "cap": "Dus kaiku bolre?|~Teen tareekh ku-ich|~udhaar maange tum!", "at": [0.24, 0.56, 0.96, 2.08, 2.44, 2.784, 3.013, 3.32, 3.6], "gap": 0.4},
+ {"src": "y", "from": 4.835, "to": 8.31, "who": "you", "cap": "Bank ka statement lo.|~Naam aur account|~number hatao.", "at": [4.88, 5.16, 5.28, 5.8, 6.36, 6.8, 7.04, 7.36, 7.68], "gap": 0.3},
+ {"src": "y", "from": 8.332, "to": 11.21, "who": "you", "cap": "~Claude Code ku bolo:|Paisa kidhar leak ho raha?", "at": [8.377, 8.64, 8.84, 8.96, 9.64, 10, 10.32, 10.507, 10.64], "gap": 0.9},
+ {"src": "a", "from": 0.185, "to": 2.21, "who": "ai", "cap": "Do sau adsath|kharche padh liye!", "at": [0.23, 0.4, 0.68, 1.04, 1.52, 1.68], "gap": 0.3},
+ {"src": "a", "from": 2.419, "to": 4.61, "who": "ai", "cap": "Paanch cheez har mahine|khud kat rahi!", "at": [2.464, 2.8, 3.12, 3.28, 3.72, 3.96, 4.12], "gap": 0.55},
+ {"src": "c", "from": 4.5, "to": 7.58, "who": "chicha", "cap": "~Gym?|Ino toh seedhiyaan|~dekhke-ich baith jaate!", "at": [4.545, 5.28, 5.6, 5.8, 6.24, 6.693, 6.92], "gap": 0.35},
+ {"src": "s", "from": 2.747, "to": 4.53, "who": "srinu", "cap": "~Gym ka card|~roz use karta!", "at": [2.792, 3.0, 3.16, 3.56, 3.84, 4.06], "gap": 0.6},
+ {"src": "y", "from": 11.235, "to": 14.81, "who": "you", "cap": "~Photo wala app|~November se chalu.|~Yaad bhi nai!", "at": [11.28, 11.72, 12.08, 12.32, 12.8, 12.96, 13.76, 14.12, 14.28], "gap": 0.3},
+ {"src": "y", "from": 14.836, "to": 19.58, "who": "you", "cap": "Mahine ke do hazaar|chhiyalees.|Saal ke saade|chaubees hazaar!", "at": [14.881, 15.281, 15.601, 15.761, 16.161, 17.281, 17.601, 17.921, 18.321, 18.801], "gap": 0.7},
+ {"src": "s", "from": 4.755, "to": 7.43, "who": "srinu", "cap": "~Sab band karrun!|Aur bolo,|~aur kaun chor hai?", "at": [4.8, 5.04, 5.24, 5.92, 6.04, 6.56, 6.72, 6.88, 7.12], "gap": 0.35},
+ {"src": "a", "from": 4.995, "to": 8.09, "who": "ai", "cap": "~Ek jagah...|ek sau satattar|~baar gaye!", "at": [5.04, 5.36, 6.32, 6.48, 6.8, 7.36, 7.52], "gap": 0.15},
+ {"src": "s", "from": 7.627, "to": 8.33, "who": "srinu", "cap": "~Kidhar?!", "at": [7.672], "gap": 0.75},
+ {"src": "c", "from": 8.025, "to": 11.53, "who": "chicha", "cap": "Usku leak nai|bolte miyan...|~mohabbat bolte!", "at": [8.07, 8.4, 8.72, 8.96, 9.32, 10.32, 10.88], "gap": 0.9},
+ {"src": "y", "from": 19.618, "to": 21.53, "who": "you", "cap": "Prompt hona?|KHARCHA likho!", "at": [19.663, 19.921, 20.561, 20.921], "gap": 0}
+]}
