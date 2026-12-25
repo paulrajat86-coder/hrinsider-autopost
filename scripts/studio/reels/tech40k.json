@@ -1,5 +1,5 @@
 {"out": "40000 tech jobs gone in 2026.mp4", "speed": 1.12, "tail": 0.7, "lines": [
- {"say": "Forty thousand tech people in India lost their jobs in twenty twenty six.", "cap": "~40,000 tech people|in India lost|their jobs in 2026.", "gap": 0.3},
+ {"say": "About forty thousand tech people in India lost their jobs in twenty twenty six.", "cap": "~About 40,000|tech people|in India lost|their jobs in 2026.", "gap": 0.3},
  {"say": "January to November, says TeamLease Digital. Last year, it was seventy thousand.", "cap": "January|to November,|says TeamLease|Digital.|~Last year,|~it was 70,000.", "gap": 0.3},
  {"say": "Around fifteen thousand were quiet cuts. No announcement.", "cap": "~Around 15,000|were quiet cuts.|No announcement.", "gap": 0.3},
  {"say": "Most exposed? Repetitive work, like testing and generic support.", "cap": "Most exposed?|Repetitive work,|like testing and|generic support.", "gap": 0.3},

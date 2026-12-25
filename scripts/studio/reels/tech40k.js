@@ -6,7 +6,7 @@ const cloud = col => { const g = new THREE.Group(); [[0, 0, .62], [-.6, -.15, .4
 const scenes = [
   { bg: C.coral, hook: true, over: 'TECH JOBS, 2026', build(s) {
     const n = txt('40,000', 5, 1.9, C.yellow), l = txt('TECH JOBS LOST', 5, 1.05, C.white), D = Array.from({ length: 12 }, (_, i) => { const c = P.chair([C.blue, C.sky, C.lilac][i % 3]); c.scale.setScalar(.48); s.add(c); return c; }); add(s, n, l);
-    return t => { const L = w(0, 6); at(n, 0, 2.95, .3, 0, .1 * Math.sin(t * 3)); n.scale.setScalar(1 + .1 * bump(t, .08, .3)); at(l, 0, 1.75, .4); l.scale.setScalar(1 + .1 * bump(t, L)); D.forEach((c, i) => { const go = prog(t, L - .5 + i * .16, .5), x = (i % 4 - 1.5) * 1.25, y = .35 - Math.floor(i / 4) * .95; c.visible = go < 1; at(c, x + 1.5 * go * go * (i % 2 ? 1 : -1), y - 6 * go * go, -.6 + Math.floor(i / 4) * .7, 0, .3 * Math.sin(t * 2 + i) + go * 6, go * 3); });
+    return t => { const L = w(0, 7); at(n, 0, 2.95, .3, 0, .1 * Math.sin(t * 3)); n.scale.setScalar(1 + .1 * bump(t, .08, .3)); at(l, 0, 1.75, .4); l.scale.setScalar(1 + .1 * bump(t, L)); D.forEach((c, i) => { const go = prog(t, L - .5 + i * .16, .5), x = (i % 4 - 1.5) * 1.25, y = .35 - Math.floor(i / 4) * .95; c.visible = go < 1; at(c, x + 1.5 * go * go * (i % 2 ? 1 : -1), y - 6 * go * go, -.6 + Math.floor(i / 4) * .7, 0, .3 * Math.sin(t * 2 + i) + go * 6, go * 3); });
       cam(lerp(2.8, -2.8, inOut(prog(t, 0, 4))), .9 + shake(t, L, .3), lerp(16.4, 15.4, prog(t, 0, 3.8)), 0, .45); };
   } },
   { from: 1, bg: C.yellow, build(s) {
@@ -41,5 +41,5 @@ const scenes = [
   ctaScene(9, C.yellow, 'WHICH SKILL?', 'COMMENT IT', 6, 9, 3, s => { const B = ['AI', 'CLOUD', 'DATA'].map((n, i) => { const b = P.chip(n, [C.coral, C.blue, C.white][i], i === 2 ? C.ink : C.white, 3.4, .85); s.add(b); return b; }); return (t, q) => B.forEach((b, i) => at(b, .25 * Math.sin(q * 2.4 + i * 1.2), .6 - i * 1.0 + fall(q, i * .1), .3 + .5 * bump(t, w(9, 6) + i * .15), 0, .15 * Math.sin(q * 3 + i))); }),
 ];
 const r = R.reel(scenes, { total: 3, unit: 'MOVES FOR 2027', left: n => n < .5 ? 'WHAT HAPPENED' : `MOVE ${Math.min(3, Math.round(n))}`, note: { 0: SRC, 1: 'TeamLease Digital, via Economic Times', 2: SRC, 3: SRC, 6: 'General career advice' },
-  hits: [w(0, 6), w(2, 6), w(3, 5) + .2, w(3, 7) + .2, w(4, 1), w(5, 3), w(6, 3), w(7, 4), w(8, 3), w(9, 9)], flips: [w(1, 6), w(2, 1), w(4, 5), w(5, 1), w(7, 1)] });
+  hits: [w(0, 7), w(2, 6), w(3, 5) + .2, w(3, 7) + .2, w(4, 1), w(5, 3), w(6, 3), w(7, 4), w(8, 3), w(9, 9)], flips: [w(1, 6), w(2, 1), w(4, 5), w(5, 1), w(7, 1)] });
 export const draw = r.draw, cues = r.cues;
