@@ -1,0 +1,16 @@
+{"out": "Phone pe Chicha ka galla.mp4", "beat": "folk", "tempo": 1.1, "tail": 3.0, "takes": "work/galla/el", "lines": [
+ {"src": "y", "from": 0.1, "to": 5.0, "who": "you", "cap": "~Dukaan ho ya|~ghar ka kharcha,|~hisaab yaad|~nahi rehta?|Phone pe|chipka do!", "at": [0.16, 0.64, 0.96, 1.12, 1.36, 1.56, 2.32, 2.72, 2.907, 3.04, 3.78, 4.04, 4.16, 4.48], "gap": 0.25},
+ {"src": "y", "from": 5.22, "to": 6.89, "who": "you", "cap": "Chicha, kal|kitna kamaye?", "at": [5.264, 5.88, 6.04, 6.32], "gap": 0.2},
+ {"src": "c4", "from": 0.13, "to": 1.2, "who": "chicha", "cap": "~Bhot-ich!", "at": [0.16], "gap": 0.25},
+ {"src": "y", "from": 6.93, "to": 8.42, "who": "you", "cap": "Aur udhaar|kitna?", "at": [6.96, 7.52, 7.88], "gap": 0.15},
+ {"src": "c4", "from": 2.1, "to": 3.72, "who": "chicha", "cap": "~Usse bhi|~bhot-ich!", "at": [2.16, 2.64, 2.84], "gap": 0.35},
+ {"src": "y", "from": 8.6, "to": 11.0, "who": "you", "cap": "Claude ku bolo,|~mera galla|~banao.", "at": [8.64, 8.96, 9.04, 9.76, 10.08, 10.36], "gap": 1.7},
+ {"src": "y", "from": 11.08, "to": 13.52, "who": "you", "cap": "Widget add karo.|~Home Screen pe|~aa gaya!", "at": [11.12, 11.44, 11.64, 12.16, 12.4, 12.72, 12.84, 12.96], "gap": 0.35},
+ {"src": "y", "from": 13.64, "to": 17.1, "who": "you", "cap": "Chai biki?|~Ek tap.|Biscuit?|~Ek tap.", "at": [13.667, 13.88, 14.64, 14.84, 15.52, 16.32, 16.48], "gap": 0.35},
+ {"src": "c4", "from": 3.89, "to": 6.3, "who": "chicha", "cap": "Aur Sharma ji|ka udhaar|~kidhar gaya?", "at": [3.92, 4.64, 5, 5.12, 5.28, 5.64, 5.92], "gap": 0.2},
+ {"src": "y", "from": 17.24, "to": 20.04, "who": "you", "cap": "Alag likhega.|Bikri mein|nahi jodega.", "at": [17.267, 17.52, 18.4, 18.76, 18.88, 19.12], "gap": 0.3},
+ {"src": "c4", "from": 6.61, "to": 9.75, "who": "chicha", "cap": "~Kya baat hai!|Ab toh|~main-ich Ambani!", "at": [6.64, 7.2, 7.52, 8.16, 8.4, 8.72, 9.08], "gap": 0.7},
+ {"src": "y", "from": 20.04, "to": 22.15, "who": "you", "cap": "Galat dab gaya?|~Undo hai.", "at": [20.069, 20.32, 20.48, 21.093, 21.52], "gap": 0.6},
+ {"src": "b4", "from": 0.05, "to": 4.2, "who": "begum", "cap": "~Itte paise?!|Mereku toh bole,|~kuch-ich nai bacha!", "at": [0.08, 0.64, 1.68, 2.12, 2.28, 2.96, 3.4, 3.6], "gap": 0.2},
+ {"src": "c4", "from": 10.04, "to": 12.35, "who": "chicha", "cap": "~Widget nikaalo!|~Jaldi nikaalo re!", "at": [10.08, 10.36, 11.2, 11.48, 11.813], "gap": 0.8},
+ {"src": "y", "from": 22.2, "to": 25.68, "who": "you", "cap": "Dukaan wale|dost ku bhejo.|~Prompt hona?|~GALLA likho!", "at": [22.227, 22.52, 22.8, 23.04, 23.16, 23.84, 24.133, 24.8, 25.12], "gap": 0.15}]}

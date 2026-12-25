@@ -10,11 +10,12 @@ export const glowText = (s, y, px, col, fit = 960) => { x.save(); x.shadowColor 
 export const handle = () => { cafeMark(x, 84, 122, 92, { glowPx: 14 }); x.fillStyle = E.white; x.textBaseline = 'middle'; x.textAlign = 'left'; x.font = big(33, 700); x.fillText('ai.with.rajat', 146, 126); };
 export const speaking = t => { const l = R.L.find(l => t >= l.words[0].a - .03 && t < l.b); return l ? { [l.who]: 1 } : {}; };
 // the prompt typing itself on a card. key: [[words, seconds after it starts typing]]
-export function promptCard(prompt, key, { PX = 56, dur = 1.9, cw = 890 } = {}) {
+// app, said: the logo and the credit in the card's top row
+export function promptCard(prompt, key, { PX = 56, dur = 1.9, cw = 890, app = 'gemini', said = 'Gemini pe test kiya' } = {}) {
   const LH = Math.round(PX * 1.4); x.font = body(PX, 700); const LAY = [[]]; let X = 0, i = 0; for (const wd of prompt.split(' ')) { const l = x.measureText(wd).width; if (X + l > cw) { LAY.push([]); X = 0; } LAY.at(-1).push({ s: wd, X, l, i, key: key.find(([s]) => { const p = prompt.indexOf(s); return p >= 0 && p <= i && i < p + s.length; }) }); X += l + 13; i += wd.length + 1; }
   return (t, a, b) => {
     const k = prog(t, a, .25), o = prog(t, b - .16, .16); if (k <= 0 || o >= 1) return; const h = 150 + LAY.length * LH + 34, y = 230 - (1 - outBack(k, 1.2)) * 620 - o * 900, len = prompt.length, typed = len * prog(t, a + .2, dur);
-    x.save(); x.shadowColor = 'rgba(20,8,4,.5)'; x.shadowBlur = 50; x.shadowOffsetY = 18; rr(50, y, 980, h, 44, E.bone); x.restore(); rr(90, y + 34, 300, 66, 33, E.ember); put(x, 'EK PROMPT', 240, y + 67, 38, E.white, 270); rr(410, y + 29, 76, 76, 18, '#fff'); logo(x, 'gemini', 448, y + 67, 56); put(x, 'Gemini pe test kiya', 502, y + 69, 38, '#6b5f58', 370, p => body(p, 700), 'left'); cafeMark(x, 950, y + 74, 116); x.textAlign = 'left'; x.textBaseline = 'middle'; let cx = 90, cy = y + 172;
+    x.save(); x.shadowColor = 'rgba(20,8,4,.5)'; x.shadowBlur = 50; x.shadowOffsetY = 18; rr(50, y, 980, h, 44, E.bone); x.restore(); rr(90, y + 34, 300, 66, 33, E.ember); put(x, 'EK PROMPT', 240, y + 67, 38, E.white, 270); rr(410, y + 29, 76, 76, 18, '#fff'); logo(x, app, 448, y + 67, 56); put(x, said, 502, y + 69, 38, '#6b5f58', 370, p => body(p, 700), 'left'); cafeMark(x, 950, y + 74, 116); x.textAlign = 'left'; x.textBaseline = 'middle'; let cx = 90, cy = y + 172;
     LAY.forEach((ln, r) => ln.forEach(d => { if (d.i >= typed) return; const s = d.s.slice(0, Math.ceil(typed - d.i)), Y = y + 172 + r * LH, on = d.key ? prog(t, a + .2 + d.key[1], .12) : 0; if (on) { x.fillStyle = '#FFC9B0'; x.fillRect(90 + d.X - 6, Y - PX * .62, (d.l + 14) * on, PX * 1.24); } x.font = body(PX, 700); x.fillStyle = on ? E.deep : E.ink; x.fillText(s, 90 + d.X, Y, d.l + 1); cx = 90 + d.X + x.measureText(s).width; cy = Y; }));
     if (typed < len || t % .5 < .28) rr(cx + 6, cy - 26, 7, 52, 3, E.ember);
   };

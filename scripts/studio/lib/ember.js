@@ -88,7 +88,7 @@ export function reel(scenes, cues) {
 // the page's mark: Chicha over the AI CAFE sign, in a gold ring. (cx, cy) is the middle, h the height. Waits for the picture before a reel starts.
 const chicha = new Image(); chicha.src = 'assets/chicha-mark.jpg'; await chicha.decode().catch(() => {});
 // real app logos, never redrawn or recoloured: logo(x, 'gemini', cx, cy, h)
-const APPS = {}; for (const n of ['gemini', 'whatsapp']) { const i = APPS[n] = new Image(); i.src = `assets/logo_${n}.png`; await i.decode().catch(() => {}); }
+const APPS = {}; for (const [n, src] of Object.entries({ gemini: 'assets/logo_gemini.png', whatsapp: 'assets/logo_whatsapp.png', claude: 'khata/claude-logo.svg', muse: 'assets/logo_muse.png', instamart: 'assets/logo_instamart.png', bigbasket: 'assets/logo_bigbasket.png' })) { const i = APPS[n] = new Image(); i.src = src; await i.decode().catch(() => {}); }
 export const logo = (x, n, cx, cy, h) => { const i = APPS[n], q = i.naturalWidth / i.naturalHeight; if (q) x.drawImage(i, cx - h * q / 2, cy - h / 2, h * q, h); };
 export function cafeMark(x, cx, cy, h, { glowPx = 0, spark = 1 } = {}) {
   const r = h / 2 * (1 + (spark - 1) * .25); x.save(); x.translate(cx, cy); x.beginPath(); x.arc(0, 0, r, 0, 7); x.fillStyle = '#FFC46B'; if (glowPx) { x.shadowColor = '#FF8A2A'; x.shadowBlur = glowPx; } x.fill(); x.shadowBlur = 0; x.beginPath(); x.arc(0, 0, r * .945, 0, 7); x.clip(); x.drawImage(chicha, -r, -r, r * 2, r * 2); x.restore();
