@@ -1,0 +1,15 @@
+{"out": "Phone full.mp4", "beat": "folk", "tempo": 1.1, "tail": 3.1, "takes": "work/storage/el", "lines": [
+ {"src": "y1", "from": 21.188, "to": 24.119, "who": "you", "cap": "~Phone full!|~Ek photo lene ki bhi|~jagah nahi.", "at": [21.233, 21.681, 22.321, 22.561, 22.881, 23.121, 23.201, 23.361, 23.601], "gap": 0.3},
+ {"src": "r", "from": 0.035, "to": 2.03, "who": "rahul", "cap": "~Kaun roz ye|~phool bhejta?", "at": [0.08, 0.56, 0.88, 1.08, 1.32], "gap": 0.35},
+ {"src": "c1", "from": 10.517, "to": 11.899, "who": "chicha", "cap": "~Mereku kya maalum!", "at": [10.562, 11.042, 11.282], "gap": 0.5},
+ {"src": "y1", "from": 24.116, "to": 26.839, "who": "you", "cap": "Haath se delete karoge|~toh subah ho jayegi.", "at": [24.161, 24.481, 24.641, 24.961, 25.361, 25.601, 25.921, 26.081], "gap": 0.4},
+ {"src": "y1", "from": 26.828, "to": 30.36, "who": "you", "cap": "Pehle photos ki|~copy computer ke|~ek folder mein rakho.", "at": [26.873, 27.241, 27.681, 27.841, 28.241, 28.801, 29.041, 29.241, 29.601, 29.761], "gap": 0.35},
+ {"src": "y1", "from": 30.356, "to": 35.72, "who": "you", "cap": "Phir Claude Code ko bolo:|same photo, dhundhli photo|aur good morning alag karo.", "at": [30.401, 30.641, 31.001, 31.241, 31.361, 32.081, 32.401, 33.041, 33.481, 34.001, 34.241, 34.481, 34.961, 35.201], "gap": 0.4},
+ {"src": "y1", "from": 35.716, "to": 38.442, "who": "you", "cap": "Aur ek line zaroor:|~delete mat karna!", "at": [35.761, 36.081, 36.281, 36.561, 37.281, 37.601, 37.841], "gap": 0.45},
+ {"src": "a1", "from": 11.235, "to": 16.51, "who": "ai", "cap": "57 photo dekhi.|~8 same,|~5 dhundhli,|~7 good morning.", "at": [11.28, 11.84, 12.12, 12.96, 13.28, 13.96, 14.32, 15.12, 15.6, 15.76], "gap": 0.4},
+ {"src": "y1", "from": 38.543, "to": 43.642, "who": "you", "cap": "57 mein se|~20 photo alag.|List dekho, phir phone se|~khud delete karo.", "at": [38.588, 39.041, 39.241, 39.561, 39.881, 40.241, 40.881, 41.201, 41.841, 42.081, 42.361, 42.641, 42.841, 43.161], "gap": 0.35},
+ {"src": "r", "from": 2.275, "to": 4.07, "who": "rahul", "cap": "~Ab toh|~jagah hi jagah!", "at": [2.32, 2.64, 2.88, 3.24, 3.44], "gap": 1.1},
+ {"src": "r", "from": 4.355, "to": 6.057, "who": "rahul", "cap": "~Ye toh cafe ke|~number se aaya!", "at": [4.4, 4.52, 4.72, 5.04, 5.16, 5.44, 5.6], "gap": 0.45},
+ {"src": "c1", "from": 12.094, "to": 14.232, "who": "chicha", "cap": "~Kal se good night|~bhejtun, bas!", "at": [12.139, 12.322, 12.562, 12.762, 13.002, 13.682], "gap": 0.9},
+ {"src": "y1", "from": 43.636, "to": 46.031, "who": "you", "cap": "Poora tareeqa hona?|STORAGE likho!", "at": [43.681, 43.961, 44.321, 44.961, 45.441], "gap": 0}
+]}

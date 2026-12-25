@@ -1,0 +1,14 @@
+{"out": "Report mein kya likha.mp4", "beat": "folk", "tempo": 1.1, "tail": 3.1, "takes": "work/report/el", "lines": [
+ {"src": "y4", "from": 0.115, "to": 2.963, "who": "you", "cap": "Lab report aayi,|aur ek lafz|~samajh nahi aaya?", "at": [0.16, 0.453, 0.8, 1.36, 1.52, 1.68, 1.92, 2.24, 2.4], "gap": 0.3},
+ {"src": "h", "from": 0.195, "to": 3.71, "who": "sharma ji", "cap": "Laao! Main dekhta hoon.|Bas,|~haldi doodh piyo!", "at": [0.24, 0.96, 1.2, 1.6, 2.08, 2.64, 2.96, 3.2], "gap": 0.35},
+ {"src": "c2", "from": 11.546, "to": 14.43, "who": "chicha", "cap": "Tum pair ki moch pe bhi|~haldi doodh bole the!", "at": [11.591, 11.92, 12.24, 12.48, 12.76, 12.92, 13.04, 13.36, 13.6, 13.84], "gap": 0.45},
+ {"src": "y4", "from": 3.146, "to": 6.39, "who": "you", "cap": "Pehle naam aur|phone number chhupao,|~phir photo lo.", "at": [3.191, 3.52, 4, 4.24, 4.48, 4.8, 5.52, 5.72, 6], "gap": 0.35},
+ {"src": "y4", "from": 6.595, "to": 10.91, "who": "you", "cap": "Gemini mein daalo.|Likho: har test aasaan|Hindi mein samjhao.", "at": [6.64, 7.12, 7.24, 7.92, 8.64, 8.88, 9.36, 9.84, 10.16, 10.32], "gap": 0.35},
+ {"src": "y4", "from": 11.075, "to": 14.83, "who": "you", "cap": "Aur ye bhi:|~bimari ka naam mat batao,|~dawai mat batao.", "at": [11.12, 11.28, 11.44, 12.08, 12.56, 12.76, 12.96, 13.2, 13.84, 14.16, 14.36], "gap": 0.4},
+ {"src": "a2", "from": 17.955, "to": 21.4, "who": "ai", "cap": "~Saat test hain.|~Paanch range mein,|~do range se bahar.", "at": [18.0, 18.32, 18.56, 19.173, 19.44, 19.76, 20.24, 20.4, 20.64, 20.8], "gap": 0.4},
+ {"src": "a2", "from": 21.395, "to": 28.92, "who": "ai", "cap": "Haemoglobin 10.4,|report mein range|12 se 15.|Vitamin D 14,|report mein range|30 se 100.", "at": [21.44, 22.16, 23.253, 23.6, 23.76, 24.16, 24.4, 24.64, 25.413, 25.84, 26.08, 26.8, 27.147, 27.32, 27.8, 28.08, 28.32], "gap": 0.45},
+ {"src": "y4", "from": 14.995, "to": 19.56, "who": "you", "cap": "Aur doctor se poochne ke|~chaar sawaal.|Ye leke|doctor ke paas jao.", "at": [15.04, 15.28, 15.68, 15.88, 16.32, 16.64, 16.88, 17.68, 17.88, 18.28, 18.6, 18.76, 18.96], "gap": 0.45},
+ {"src": "h", "from": 4.035, "to": 5.31, "who": "sharma ji", "cap": "Aur meri fees?", "at": [4.08, 4.32, 4.64], "gap": 0.35},
+ {"src": "c2", "from": 14.595, "to": 16.43, "who": "chicha", "cap": "~Lo!|~Haldi doodh piyo!", "at": [14.64, 15.2, 15.52, 15.76], "gap": 1.0},
+ {"src": "y4", "from": 19.545, "to": 21.557, "who": "you", "cap": "Prompt hona?|REPORT likho!", "at": [19.59, 19.893, 20.533, 20.88], "gap": 0}
+]}

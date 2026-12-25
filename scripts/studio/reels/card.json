@@ -1,0 +1,15 @@
+{"out": "200 card.mp4", "beat": "folk", "tempo": 1.1, "tail": 3.1, "takes": "work/card/el", "lines": [
+ {"src": "y2", "from": 19.955, "to": 24.361, "who": "you", "cap": "~200 mehmaan,|~200 card.|Har card pe naam|haath se likhoge?", "at": [20, 20.4, 21.013, 21.44, 22.16, 22.4, 22.68, 22.88, 23.2, 23.44, 23.547], "gap": 0.3},
+ {"src": "s", "from": 0.177, "to": 2.31, "who": "srinu", "cap": "Chaudah hue,|~haath gaya!", "at": [0.222, 0.64, 1.44, 1.84], "gap": 0.35},
+ {"src": "c1", "from": 19.557, "to": 22.112, "who": "chicha", "cap": "Mere kurte pe|~“Sharma ji”|kaiku likha re?", "at": [19.602, 19.922, 20.242, 20.522, 20.882, 21.042, 21.322, 21.602], "gap": 0.45},
+ {"src": "y2", "from": 24.408, "to": 27.241, "who": "you", "cap": "Naam ki list banao,|Excel ya Google Sheet mein.", "at": [24.453, 24.64, 24.8, 25.04, 25.653, 26.04, 26.24, 26.56, 26.8], "gap": 0.35},
+ {"src": "y2", "from": 27.288, "to": 30.71, "who": "you", "cap": "Card ka design|ek baar banao.|~Naam ki jagah khaali.", "at": [27.333, 27.56, 27.72, 28.24, 28.44, 28.64, 29.28, 29.52, 29.68, 30.08], "gap": 0.35},
+ {"src": "y2", "from": 30.755, "to": 34.923, "who": "you", "cap": "Dono Claude Code ko do.|Bolo: har naam ka|alag card banao.", "at": [30.8, 31.147, 31.48, 31.68, 31.84, 32.32, 32.96, 33.2, 33.48, 33.8, 34.08, 34.32], "gap": 0.45},
+ {"src": "s", "from": 2.835, "to": 6.47, "who": "srinu", "cap": "~200 naam,|~198 card!|Do mehmaan bhaage?", "at": [2.88, 3.36, 3.92, 4.72, 5.44, 5.6, 5.96], "gap": 0.35},
+ {"src": "a1", "from": 29.795, "to": 33.47, "who": "ai", "cap": "Do jodi ka|naam ek jaisa tha.|Card ke upar|card ban gaya.", "at": [29.84, 30.04, 30.32, 30.44, 30.8, 30.96, 31.28, 31.92, 32.16, 32.32, 32.6, 32.84, 33.04], "gap": 0.35},
+ {"src": "y2", "from": 34.915, "to": 38.441, "who": "you", "cap": "Isliye bolo:|~ginti milao,|~lamba naam check karo.", "at": [34.96, 35.36, 36, 36.36, 36.96, 37.36, 37.68, 37.92], "gap": 0.35},
+ {"src": "y2", "from": 38.435, "to": 43.16, "who": "you", "cap": "~Ab 200 naam,|~200 card.|Card banne mein|ek second bhi nahi laga.", "at": [38.48, 38.8, 39.2, 39.68, 40.08, 40.72, 41.04, 41.28, 41.6, 41.92, 42.24, 42.36, 42.56], "gap": 0.5},
+ {"src": "s", "from": 6.675, "to": 8.57, "who": "srinu", "cap": "Chicha,|ye daawat kiski hai?", "at": [6.72, 7.36, 7.56, 7.84, 8.16], "gap": 0.4},
+ {"src": "c1", "from": 22.197, "to": 25.712, "who": "chicha", "cap": "~Meri!|Aur khaana|~tumhare taraf se-ich hai!", "at": [22.242, 23.202, 23.442, 23.949, 24.402, 24.802, 25.282], "gap": 1.0},
+ {"src": "y2", "from": 43.145, "to": 45.31, "who": "you", "cap": "Poora tareeqa hona?|CARD likho!", "at": [43.19, 43.44, 43.84, 44.453, 44.72], "gap": 0}
+]}

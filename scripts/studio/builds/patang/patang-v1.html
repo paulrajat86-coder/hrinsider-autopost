@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="hi-Latn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no"><title>Pahada Patang</title>
+<style>
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+body{height:100dvh;overflow:hidden;font-family:system-ui,sans-serif;background:linear-gradient(#2b7de0,#9ed8ff 70%,#ffe2ae);color:#fff;touch-action:manipulation;user-select:none}
+#top{position:absolute;inset:0 0 auto;display:flex;justify-content:space-between;padding:14px 18px;font-weight:800;font-size:22px;z-index:3}
+#q{position:absolute;top:64px;width:100%;text-align:center;font-size:clamp(54px,17vw,96px);font-weight:900;text-shadow:0 5px 0 #0c3a78;z-index:3}
+#say{position:absolute;bottom:26px;width:100%;text-align:center;font-size:30px;font-weight:900;text-shadow:0 3px 0 #0c3a78;z-index:3;min-height:40px}
+.k{position:absolute;width:104px;height:104px;border:0;background:none;cursor:pointer}
+.k i{position:absolute;inset:14px;transform:rotate(45deg);border-radius:8px;border:4px solid #fff}
+.k b{position:absolute;inset:0;display:grid;place-items:center;font-size:36px;font-weight:900;color:#fff;text-shadow:0 2px 4px #0009}
+.k:after{content:"";position:absolute;left:50%;top:92px;height:70vh;border-left:2px solid #fffb}
+.cut{transition:transform 1s ease-in,opacity 1s;transform:translate(120px,70vh) rotate(420deg)!important;opacity:0}.cut:after{display:none}
+.no{animation:s .3s}@keyframes s{25%{margin-left:-10px}75%{margin-left:10px}}
+#m{position:absolute;inset:0;background:#0c3a78ee;z-index:9;display:grid;place-content:center;gap:18px;text-align:center;padding:24px}
+#m h1{font-size:46px}#m p{font-size:22px}#m div{display:grid;grid-template-columns:repeat(3,84px);gap:12px;justify-content:center}
+#m button{height:70px;border:0;border-radius:14px;background:#ffb21e;font-size:30px;font-weight:900}
+</style></head><body>
+<div id="top"><span id="s">Kaati: 0</span><span id="t">60</span></div><div id="q"></div><div id="say"></div>
+<div id="m"><h1 id="h">Pahada Patang</h1><p id="p">Kaunsa pahada?</p><div id="n"></div></div>
+<script>
+const $=i=>document.getElementById(i),C=['#e8313a','#17a34a','#8b3df0','#f07a13'];let N=2,a=0,score=0,left=60,on=false,busy=false,ks=[],timer;
+for(let i=2;i<=10;i++){const b=document.createElement('button');b.textContent=i;b.onclick=()=>start(i);$('n').append(b)}
+function start(n){N=n;score=0;left=60;on=true;$('m').style.display='none';$('s').textContent='Kaati: 0';$('t').textContent=60;clearInterval(timer);timer=setInterval(()=>{$('t').textContent=--left;if(left<=0)end()},1000);next()}
+function end(){on=false;clearInterval(timer);ks.forEach(k=>k.remove());ks=[];$('q').textContent='';$('say').textContent='';$('h').textContent=score+' patang kaati!';$('p').textContent='Phir se? Pahada chuno';$('m').style.display='grid'}
+function next(){busy=false;ks.forEach(k=>k.remove());ks=[];const x=1+Math.floor(Math.random()*10);a=N*x;$('q').textContent=N+' × '+x;const o=[a,a+N,a+1+Math.floor(Math.random()*4)].sort(()=>Math.random()-.5);
+o.forEach((v,i)=>{const k=document.createElement('button');k.className='k';k.innerHTML=`<i style="background:${C[i]}"></i><b>${v}</b>`;k.onclick=()=>hit(k,v);k.d={x:(i+.5)/3,y:.34+.1*i,p:Math.random()*6};document.body.append(k);ks.push(k)})}
+function hit(k,v){if(!on||busy)return;if(v===a){busy=true;score++;$('s').textContent='Kaati: '+score;$('say').textContent='KAATA! 🪁';k.classList.add('cut');setTimeout(()=>on&&next(),900)}else{$('say').textContent='Arre! Dobara socho';k.classList.remove('no');void k.offsetWidth;k.classList.add('no')}}
+function fly(t){t/=1000;ks.forEach(k=>{if(k.classList.contains('cut'))return;k.style.left=k.d.x*innerWidth-52+Math.sin(t+k.d.p)*Math.min(26,innerWidth*.04)+'px';k.style.top=k.d.y*innerHeight+Math.cos(t*1.3+k.d.p)*18+'px'});requestAnimationFrame(fly)}requestAnimationFrame(fly)
+</script></body></html>

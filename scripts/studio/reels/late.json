@@ -1,0 +1,15 @@
+{"out": "Paanch minute mein aara.mp4", "beat": "folk", "tempo": 1.12, "tail": 2.7, "takes": "work/late/el", "lines": [
+ {"src": "y", "from": 0.08, "to": 2.75, "who": "you", "cap": "~Flight ho ya|~meeting,|~har baar late?", "at": [0.16, 0.587, 0.72, 0.88, 1.68, 1.92, 2.16], "gap": 0.15},
+ {"src": "y", "from": 2.95, "to": 5.25, "who": "you", "cap": "Pehle AI se|~ulta plan|~banwao!", "at": [3.027, 3.44, 3.76, 4.08, 4.4, 4.68], "gap": 0.3},
+ {"src": "y", "from": 5.5, "to": 7.22, "who": "you", "cap": "Imran!|Kahan hai?", "at": [5.577, 6.4, 6.72], "gap": 0.2},
+ {"src": "d", "from": 0.15, "to": 2.6, "who": "imran", "cap": "~Bas paanch minute|~mein aara,|miyan!", "at": [0.222, 0.56, 0.96, 1.24, 1.4, 1.92], "gap": 0.25},
+ {"src": "c", "from": 0.08, "to": 3.5, "who": "chicha", "cap": "Paanch minute?|Peeche se cooker ki|seeti aa rahi!", "at": [0.147, 0.48, 1.28, 1.64, 1.84, 2.2, 2.4, 2.76, 2.88], "gap": 0.3},
+ {"src": "y", "from": 7.3, "to": 9.45, "who": "you", "cap": "Har baar biryani|~thandi ho jaati!", "at": [7.36, 7.76, 8.04, 8.48, 8.76, 8.88], "gap": 2.5},
+ {"src": "y", "from": 9.52, "to": 14.15, "who": "you", "cap": "~Aath baje se|~peeche gino.|Faizan saat baje nikle,|main saat bees.", "at": [9.6, 9.84, 10.0, 10.24, 10.56, 11.2, 11.76, 12.0, 12.24, 12.88, 13.32, 13.64], "gap": 0.15},
+ {"src": "y", "from": 14.24, "to": 16.4, "who": "you", "cap": "Aur Imran?|~Chhe pachaas!", "at": [14.32, 14.48, 15.28, 15.6], "gap": 0.25},
+ {"src": "c", "from": 3.6, "to": 5.65, "who": "chicha", "cap": "Usku itna jaldi|kaiku?", "at": [3.68, 4.32, 4.72, 5.04], "gap": 0.25},
+ {"src": "y", "from": 16.5, "to": 19.75, "who": "you", "cap": "Chaalees minute|late aata na.|Utna pehle ka|time diya.", "at": [16.608, 16.88, 17.16, 17.36, 17.6, 18.187, 18.52, 18.8, 18.92, 19.16], "gap": 0.4},
+ {"src": "d", "from": 3.0, "to": 5.68, "who": "imran", "cap": "Sorry miyan,|late ho gaya!", "at": [3.84, 4.12, 4.8, 5.04, 5.12], "gap": 0.25},
+ {"src": "y", "from": 19.78, "to": 22.58, "who": "you", "cap": "Nai re,|~ekdum time pe hai!", "at": [20.267, 20.48, 21.12, 21.68, 21.92, 22.08], "gap": 0.2},
+ {"src": "c", "from": 5.76, "to": 7.28, "who": "chicha", "cap": "Usku batana nakko!", "at": [5.84, 6.24, 6.64], "gap": 0.4},
+ {"src": "y", "from": 22.6, "to": 26.24, "who": "you", "cap": "Apne late wale|dost ku bhejo.|Prompt hona?|LATE likho!", "at": [22.64, 23.04, 23.28, 23.52, 23.76, 23.88, 24.56, 24.84, 25.52, 25.76], "gap": 0.15}]}

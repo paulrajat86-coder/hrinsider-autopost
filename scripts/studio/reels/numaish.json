@@ -1,0 +1,14 @@
+{"out": "Numaish do hazaar mein.mp4", "beat": "folk", "tempo": 1.12, "tail": 2.7, "takes": "work/numaish/el", "lines": [
+ {"src": "y", "from": 0.03, "to": 3.7, "who": "you", "cap": "~Trip ho ya|~shaadi ki shopping,|~paise beech mein|~khatam?", "at": [0.069, 0.4, 0.64, 0.96, 1.28, 1.48, 2.24, 2.56, 2.8, 2.96], "gap": 0.12},
+ {"src": "y", "from": 3.72, "to": 5.32, "who": "you", "cap": "Pehle AI se|~baanto!", "at": [3.76, 4.24, 4.56, 4.68], "gap": 0.35},
+ {"src": "y", "from": 5.36, "to": 8.49, "who": "you", "cap": "~Kal se|~Numaish!|Chaar log,|~do hazaar rupaye.", "at": [5.427, 5.6, 5.76, 6.56, 6.88, 7.333, 7.52, 7.76], "gap": 0.2},
+ {"src": "c", "from": 0.12, "to": 2.89, "who": "chicha", "cap": "Do hazaar?|Gate pe hi|~khatam!", "at": [0.22, 0.4, 1.28, 1.68, 1.84, 2.04], "gap": 0.3},
+ {"src": "y", "from": 8.5, "to": 10.98, "who": "you", "cap": "Pichhli baar|ghar paidal aaya tha.", "at": [8.547, 8.88, 9.44, 9.72, 10.08, 10.32], "gap": 2.9},
+ {"src": "y", "from": 10.98, "to": 14.57, "who": "you", "cap": "Sabse pehle do sau,|~ghar wapsi ke.|~Haath nakko lagao!", "at": [11.04, 11.4, 11.76, 11.92, 12.4, 12.6, 12.96, 13.493, 13.72, 13.96], "gap": 0.2},
+ {"src": "y", "from": 14.58, "to": 19.06, "who": "you", "cap": "~Ticket do sau.|~Khana chhe sau.|~Jhoole chhe sau.|~Shopping chaar sau.", "at": [14.64, 14.96, 15.12, 15.6, 16.04, 16.24, 16.72, 17.16, 17.36, 17.84, 18.32, 18.56], "gap": 0.3},
+ {"src": "c", "from": 2.9, "to": 5.1, "who": "chicha", "cap": "Aur jhoola|mehnga nikla toh?", "at": [2.96, 3.68, 4.08, 4.4, 4.72], "gap": 0.25},
+ {"src": "y", "from": 19.07, "to": 21.56, "who": "you", "cap": "AI bola,|~pehle shopping|~se kaato.", "at": [19.12, 19.4, 20.0, 20.36, 20.72, 20.84], "gap": 0.3},
+ {"src": "c", "from": 5.45, "to": 9.7, "who": "chicha", "cap": "Begum ku ye|tum bologe|ya AI?", "at": [5.52, 6.08, 6.88, 7.28, 7.6, 8.4, 8.96], "gap": 0.3},
+ {"src": "y", "from": 22.16, "to": 23.4, "who": "you", "cap": "AI bolega.", "at": [22.24, 22.56], "gap": 0.75},
+ {"src": "c", "from": 9.86, "to": 12.56, "who": "chicha", "cap": "Samajhdaar robot hai!", "at": [10.88, 11.6, 12.08], "gap": 0.4},
+ {"src": "y", "from": 23.41, "to": 26.72, "who": "you", "cap": "Numaish wale group|mein bhejo.|Prompt hona?|NUMAISH likho!", "at": [23.43, 23.76, 24.0, 24.16, 24.28, 24.88, 25.16, 25.76, 26.16], "gap": 0.15}]}

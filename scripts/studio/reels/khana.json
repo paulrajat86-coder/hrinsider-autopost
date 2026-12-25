@@ -1,0 +1,16 @@
+{"out": "Aaj kya pakaun.mp4", "beat": "folk", "tempo": 1.1, "tail": 3.1, "takes": "work/khana/el", "lines": [
+ {"src": "y1", "from": 0.035, "to": 4.23, "who": "you", "cap": "Fridge bhara hua hai,|phir bhi roz wahi sawaal:|~aaj kya pakaun?", "at": [0.08, 0.48, 0.8, 1.04, 1.52, 1.68, 2, 2.3, 2.56, 3.28, 3.46, 3.68], "gap": 0.35},
+ {"src": "c1", "from": 0.11, "to": 3.632, "who": "chicha", "cap": "Aur us steel ke|dabbe mein kya hai,|~koi nakko poocho!", "at": [0.155, 0.242, 0.442, 0.802, 0.962, 1.322, 1.602, 1.842, 2.482, 2.722, 3.122], "gap": 0.45},
+ {"src": "y1", "from": 4.407, "to": 7.551, "who": "you", "cap": "Fridge kholo,|~ek photo lo.|Saaf roshni mein.", "at": [4.452, 4.721, 5.361, 5.601, 5.921, 6.481, 6.801, 7.201], "gap": 0.3},
+ {"src": "y1", "from": 7.716, "to": 10.031, "who": "you", "cap": "Gemini app kholo,|photo daalo.", "at": [7.761, 8.321, 8.561, 9.201, 9.521], "gap": 0.45},
+ {"src": "y1", "from": 10.186, "to": 15.399, "who": "you", "cap": "Likho: ghar mein|~kitne log,|~kaun kya nahi khata,|~aur teen din ka plan do.", "at": [10.231, 10.961, 11.121, 11.361, 11.681, 12.241, 12.561, 12.801, 13.081, 13.761, 14.001, 14.241, 14.481, 14.641, 14.961], "gap": 0.4},
+ {"src": "a1", "from": 0.091, "to": 2.75, "who": "ai", "cap": "Pehle batao,|is steel ke dabbe mein|~kya hai?", "at": [0.136, 0.32, 1.04, 1.28, 1.52, 1.68, 1.96, 2.107, 2.32], "gap": 0.3},
+ {"src": "c1", "from": 3.957, "to": 6.072, "who": "chicha", "cap": "Dekho!|~AI bhi darra!", "at": [4.002, 4.882, 5.242, 5.442], "gap": 0.6},
+ {"src": "a1", "from": 2.995, "to": 6.43, "who": "ai", "cap": "~Aaj raat:|bache hue chawal ka|~anda fried rice.", "at": [3.04, 3.28, 4, 4.32, 4.56, 4.88, 5.04, 5.52, 5.8], "gap": 0.25},
+ {"src": "a1", "from": 6.725, "to": 11.23, "who": "ai", "cap": "~Kal,|~paneer bhurji.|~Parson,|~gajar aur gobhi ki sabzi.", "at": [6.77, 7.253, 7.52, 8.48, 9.36, 9.76, 9.92, 10.24, 10.4], "gap": 0.35},
+ {"src": "y1", "from": 15.396, "to": 19.071, "who": "you", "cap": "Aur kharidna|~sirf paanch cheez.|Poora bazaar nahi!", "at": [15.441, 15.681, 16.321, 16.721, 17.121, 17.734, 18.081, 18.561], "gap": 0.3},
+ {"src": "l", "from": 0.106, "to": 1.87, "who": "lakshmi", "cap": "Ab dabba kholti hoon!", "at": [0.151, 0.44, 0.88, 1.28], "gap": 0.35},
+ {"src": "b", "from": 0.115, "to": 2.31, "who": "begum", "cap": "~Nakko!|Usme mera sona hai!", "at": [0.16, 0.96, 1.24, 1.52, 1.92], "gap": 0.5},
+ {"src": "c1", "from": 6.277, "to": 10.312, "who": "chicha", "cap": "~Hau?|Main do saal se usku|~sada hua saalan samjha!", "at": [6.322, 7.282, 7.602, 7.842, 8.162, 8.322, 8.722, 9.042, 9.362, 9.762], "gap": 0.9},
+ {"src": "y1", "from": 19.213, "to": 21.111, "who": "you", "cap": "Prompt hona?|KHANA likho!", "at": [19.258, 19.521, 20.161, 20.481], "gap": 0}
+]}

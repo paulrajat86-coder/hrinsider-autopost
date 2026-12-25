@@ -1,0 +1,15 @@
+{"out": "Bill kidhar gaya.mp4", "beat": "folk", "tempo": 1.1, "tail": 3.1, "takes": "work/warranty/el", "lines": [
+ {"src": "y4", "from": 21.555, "to": 25.257, "who": "you", "cap": "Cheez kharab hui,|warranty bhi thi,|~lekin bill kidhar gaya?", "at": [21.6, 22, 22.4, 22.88, 23.32, 23.44, 23.92, 24.32, 24.48, 24.8], "gap": 0.3},
+ {"src": "c2", "from": 16.435, "to": 18.117, "who": "chicha", "cap": "Sambhaal ke|~rakha tha main!", "at": [16.48, 16.96, 17.147, 17.36, 17.56], "gap": 0.6},
+ {"src": "b", "from": 2.515, "to": 4.39, "who": "begum", "cap": "Ye toh|~meri shaadi ka bill hai!", "at": [2.56, 2.8, 3, 3.36, 3.68, 3.84, 4.04], "gap": 0.5},
+ {"src": "y4", "from": 25.395, "to": 29.239, "who": "you", "cap": "Aaj jitne bill milein,|~sabki photo lo.|~Ek folder mein daalo.", "at": [25.44, 25.68, 26.08, 26.32, 26.88, 27.24, 27.52, 28, 28.18, 28.507, 28.64], "gap": 0.35},
+ {"src": "y4", "from": 29.235, "to": 33.646, "who": "you", "cap": "Claude Code ko bolo:|har cheez ki warranty|kab khatam, list banao.", "at": [29.28, 29.6, 29.84, 30, 30.747, 30.96, 31.2, 31.36, 31.92, 32.16, 32.72, 33.04], "gap": 0.5},
+ {"src": "a2", "from": 28.915, "to": 30.59, "who": "ai", "cap": "Charger ki warranty|~khatam.", "at": [28.96, 29.32, 29.48, 29.92], "gap": 0.35},
+ {"src": "a2", "from": 30.595, "to": 32.33, "who": "ai", "cap": "Fridge ki|~kal aakhri tareekh!", "at": [30.64, 30.88, 31.04, 31.28, 31.6], "gap": 0.3},
+ {"src": "c2", "from": 18.115, "to": 19.83, "who": "chicha", "cap": "~Kal?|~Phone lagao re!", "at": [18.16, 18.8, 19, 19.24], "gap": 0.6},
+ {"src": "y4", "from": 33.715, "to": 38.118, "who": "you", "cap": "Water purifier ke|~22 din baaki.|Baaki paanch ki|~warranty abhi hai.", "at": [33.76, 34, 34.6, 34.88, 35.2, 35.36, 36.08, 36.52, 36.8, 36.96, 37.36, 37.64], "gap": 0.35},
+ {"src": "y4", "from": 38.115, "to": 41.801, "who": "you", "cap": "Calendar mein|~reminder lagao,|khatam hone se pehle|pata chalega.", "at": [38.16, 38.56, 38.72, 39.2, 39.84, 40.12, 40.36, 40.52, 40.84, 41.12], "gap": 0.45},
+ {"src": "c2", "from": 19.867, "to": 22.19, "who": "chicha", "cap": "Begum,|~meri warranty kab tak hai?", "at": [19.912, 20.72, 20.96, 21.44, 21.6, 21.76], "gap": 0.35},
+ {"src": "b", "from": 4.58, "to": 7.31, "who": "begum", "cap": "Tumhari toh pehle|~din-ich khatam ho gayi thi!", "at": [4.625, 5.04, 5.32, 5.6, 6.2, 6.48, 6.64, 6.8], "gap": 1.0},
+ {"src": "y4", "from": 41.795, "to": 44.11, "who": "you", "cap": "Poora tareeqa hona?|WARRANTY likho!", "at": [41.84, 42.08, 42.44, 43.093, 43.52], "gap": 0}
+]}
