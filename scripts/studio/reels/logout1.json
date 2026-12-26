@@ -1,0 +1,14 @@
+{"out": "After Logout 1 - The 9% hike.mp4", "takes": "reels/logout1_takes", "tempo": 1.19, "tail": 0.5, "lines": [
+ {"who":"calc","src":"calc","from":0.2,"to":4.95,"cap":"~HA HA HA!|9% hike?|Prices eat|most of it!","at":[0.24,0.48,0.72,1.44,2.32,3.12,3.68,4.0,4.4,4.6],"gap":0.06},
+ {"who":"id","src":"id","from":1.1,"to":4.6,"cap":"I earn 50,000|a month.|I'm rich!","at":[1.28,1.56,1.92,2.8,2.96,3.6,3.92],"gap":0.08},
+ {"who":"calc","src":"calc","from":6.42,"to":9.5,"cap":"So your hike|is 4,500|a month.","at":[6.62,6.72,6.96,7.36,7.6,8.84,8.96],"gap":0.08},
+ {"who":"chai","src":"chai","from":0.2,"to":2.9,"cap":"Wait.|Didn't prices|go up too?","at":[0.24,1.04,1.44,2.0,2.16,2.48],"gap":0.26},
+ {"who":"calc","src":"calc","from":10.6,"to":15.2,"cap":"6% in|one year!|That eats|about 3,100.","at":[10.72,11.56,11.76,12.08,12.8,13.0,13.44,13.76],"gap":0.08},
+ {"who":"calc","src":"calc","from":16.4,"to":22.32,"cap":"What's left?|47 rupees|a day!|~HA HA HA HA!","at":[16.5,17.24,17.92,18.72,19.12,19.36,21.12,21.44,21.68,21.92],"gap":0.75},
+ {"who":"id","src":"id","from":5.48,"to":7.2,"cap":"What can I buy|with that?","at":[5.68,5.92,6.08,6.36,6.56,6.72],"gap":0.12},
+ {"who":"chai","src":"chai","from":3.74,"to":5.9,"cap":"Me.|Without the|biscuit.","at":[3.8,4.64,5.08,5.2],"gap":0.3},
+ {"who":"chair","src":"chair","from":0.1,"to":4.3,"cap":"Hike minus|inflation.|That's your|real hike, kid.","at":[0.16,0.64,1.04,2.32,2.76,2.96,3.28,3.6],"gap":0.12},
+ {"who":"id","src":"id","from":8.1,"to":10.16,"cap":"Can I still tell|my mother|9?","at":[8.3,8.4,8.64,8.96,9.2,9.44,9.68],"gap":0.12},
+ {"who":"chair","src":"chair","from":5.42,"to":6.96,"cap":"Everybody|does.","at":[5.6,6.16],"gap":0.25},
+ {"who":"chai","src":"chai","from":6.85,"to":10.96,"cap":"What was your|last hike?|Comment it,|and follow|HR Insider!","at":[6.88,7.12,7.28,7.48,7.68,8.4,8.8,9.12,9.52,9.92,10.24],"gap":0}
+]}
