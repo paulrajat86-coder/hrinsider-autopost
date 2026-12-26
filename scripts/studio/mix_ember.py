@@ -45,6 +45,8 @@ F |= {"horn": horn, "steam": steam, "pop": F["plop"], "fail": lambda: buzz() * 2
 # cafe sounds: china, a dunked biscuit, a wobbly fan, a phone and a moment of silence
 def clink(f=3100): t = T(.35); f *= rng.uniform(.9, 1.12); return sum(a * np.sin(2 * np.pi * f * m * t) * np.exp(-t * d) for m, a, d in [(1, .14, 22), (1.51, .1, 30), (2.37, .07, 42)])
 def cups(): x = np.zeros(int(.6 * SR)); [np.add.at(x, np.arange(int(a * SR), int(a * SR) + len(y)), y) for a in (0, .08, .19) for y in [clink()]]; return x
+def siren(d): t = T(d); return edge(.16 * np.sin(2 * np.pi * np.cumsum(760 + 260 * np.sin(2 * np.pi * .9 * t)) / SR) + .05 * np.sin(4 * np.pi * np.cumsum(760 + 260 * np.sin(2 * np.pi * .9 * t)) / SR), .05, .3)
+def whistle(): t = T(.55); return .2 * np.sin(2 * np.pi * np.cumsum(2700 + 130 * np.sign(np.sin(2 * np.pi * 26 * t))) / SR) * np.minimum(t / .02, 1) * np.minimum((.55 - t) / .08, 1)
 def plunk(): t = T(.3); return .5 * np.sin(2 * np.pi * np.cumsum(260 + 700 * (t / .3) ** 1.5) / SR) * np.exp(-t * 14) + .2 * band(rng.standard_normal(len(t)), 500, 3000) * np.exp(-t * 30)
 def glug(): x = np.zeros(int(.7 * SR)); [np.add.at(x, np.arange(int(a * SR), int(a * SR) + len(y)), y) for a in (0, .14, .27) for y in [plunk() * .6]]; return x
 def snap(): t = T(.12); return .6 * band(rng.standard_normal(len(t)), 1500, 8000) * np.exp(-t * 60)
@@ -52,8 +54,8 @@ def ring(): t = T(1.0); return .13 * (np.sin(2 * np.pi * 440 * t) + np.sin(2 * n
 def fan(d): t = T(d); return edge(.1 * band(rng.standard_normal(len(t)), 120, 900) * (.55 + .45 * np.sin(2 * np.pi * 5.5 * t)) * 2 + .05 * np.sin(2 * np.pi * 1250 * t) * (np.sin(2 * np.pi * 2.7 * t) > .93), .1, .2)
 def cafe(d): x = load("office_office_ambience", max(d, 1), .1); return edge(np.resize(x, int(d * SR)).copy(), .1, .2)
 def hush(d): t = T(d); return edge(.05 * np.sin(2 * np.pi * 110 * t) + .012 * band(rng.standard_normal(len(t)), 2000, 7000), .1, .1)
-F |= {"cup": lambda: clink() * .8, "cups": cups, "plunk": plunk, "glug": glug, "snap": snap, "ring": ring, "trombone": lambda: load("sting_wah_wah_sad_trombone", 1.8, .34)}
-G = {"fan": fan, "cafe": cafe, "hush": hush, "keys": keys, "rain": rain, "pour": pour, "putt": putt, "rewind": rewind}
+F |= {"whistle": whistle, "cup": lambda: clink() * .8, "cups": cups, "plunk": plunk, "glug": glug, "snap": snap, "ring": ring, "trombone": lambda: load("sting_wah_wah_sad_trombone", 1.8, .34)}
+G = {"fan": fan, "siren": siren, "cafe": cafe, "hush": hush, "keys": keys, "rain": rain, "pour": pour, "putt": putt, "rewind": rewind}
 N = int((total + 2) * SR); fx = np.zeros(N); mem = {}
 for t, k, *d in (c for c in cues if c[1] != "still"):
     d = d[0] if d and d[0] else None; key = (k, d)

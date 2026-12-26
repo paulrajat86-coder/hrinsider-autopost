@@ -1,0 +1,303 @@
+{
+ "out": "Chicha arrest.mp4",
+ "beat": "folk",
+ "tempo": 1.15,
+ "tail": 3.1,
+ "takes": "work/arrest/el",
+ "lines": [
+  {
+   "src": "y",
+   "from": 0.037,
+   "to": 2.712,
+   "who": "you",
+   "cap": "~Chicha ku arrest kar diye!|~Video call pe!",
+   "at": [
+    0.082,
+    0.402,
+    0.562,
+    0.882,
+    1.042,
+    1.682,
+    2.002,
+    2.242
+   ],
+   "gap": 0.1
+  },
+  {
+   "src": "p",
+   "from": 0.041,
+   "to": 2.276,
+   "who": "nakli police",
+   "cap": "Tumhare naam ka|parcel pakde hum!",
+   "at": [
+    0.086,
+    0.566,
+    0.806,
+    1.086,
+    1.446,
+    1.766
+   ],
+   "gap": 0.12
+  },
+  {
+   "src": "c",
+   "from": 0.038,
+   "to": 3.113,
+   "who": "chicha",
+   "cap": "~Parcel?|Main toh khaali|~biryani parcel kartun!",
+   "at": [
+    0.083,
+    1.203,
+    1.443,
+    1.563,
+    1.923,
+    2.363,
+    2.723
+   ],
+   "gap": 0.35
+  },
+  {
+   "src": "y",
+   "from": 2.996,
+   "to": 9.476,
+   "who": "you",
+   "cap": "Apne Hyderabad mein|ek buzurg ke|~64 lakh 50 hazaar gaye,|nakli police ke|video call pe!",
+   "at": [
+    3.041,
+    3.326,
+    3.966,
+    4.326,
+    4.486,
+    4.966,
+    5.286,
+    5.846,
+    6.246,
+    6.646,
+    6.966,
+    7.606,
+    7.926,
+    8.286,
+    8.486,
+    8.806,
+    9.046
+   ],
+   "gap": 0.25
+  },
+  {
+   "src": "z",
+   "from": 0.037,
+   "to": 4.33,
+   "who": "you",
+   "cap": "Isliye asli call|aane se pehle-ch,|~Ammi-Abba ku practice karao!",
+   "at": [
+    0.082,
+    0.642,
+    1.042,
+    1.282,
+    1.522,
+    1.722,
+    2.562,
+    3.122,
+    3.362,
+    3.802
+   ],
+   "gap": 0.28
+  },
+  {
+   "src": "y",
+   "from": 14.366,
+   "to": 19.828,
+   "who": "you",
+   "cap": "~Gemini kholo.|~Likho:|~nakli police bano,|~ek-ek line bolo,|~baad mein score do.",
+   "at": [
+    14.411,
+    14.891,
+    15.531,
+    16.251,
+    16.651,
+    16.971,
+    17.611,
+    17.931,
+    18.171,
+    18.811,
+    18.998,
+    19.131,
+    19.451
+   ],
+   "gap": 0.3
+  },
+  {
+   "src": "a",
+   "from": 0.115,
+   "to": 3.443,
+   "who": "ai",
+   "cap": "Video call pe aao,|nai toh arrest warrant|nikaaltun main!",
+   "at": [
+    0.16,
+    0.48,
+    0.64,
+    0.88,
+    1.36,
+    1.6,
+    1.88,
+    2.24,
+    2.507,
+    2.933
+   ],
+   "gap": 0.2
+  },
+  {
+   "src": "c",
+   "from": 3.558,
+   "to": 6.633,
+   "who": "chicha",
+   "cap": "Arre saab,|arrest nakko karo!|~Kitta paisa hona?",
+   "at": [
+    3.603,
+    3.843,
+    4.403,
+    4.723,
+    5.043,
+    5.603,
+    5.923,
+    6.19
+   ],
+   "gap": 0.18
+  },
+  {
+   "src": "a",
+   "from": 3.707,
+   "to": 4.95,
+   "who": "ai",
+   "cap": "~Pachaas hazaar hona!",
+   "at": [
+    3.752,
+    4.08,
+    4.44
+   ],
+   "gap": 0.16
+  },
+  {
+   "src": "c",
+   "from": 6.987,
+   "to": 10.833,
+   "who": "chicha",
+   "cap": "~Pachaas hazaar?!|Ruko,|bete ku|poochke batatun!",
+   "at": [
+    7.032,
+    7.443,
+    8.563,
+    9.363,
+    9.683,
+    9.843,
+    10.163
+   ],
+   "gap": 0.16
+  },
+  {
+   "src": "a",
+   "from": 5.209,
+   "to": 7.391,
+   "who": "ai",
+   "cap": "Bete ku nakko poocho!|~Secret case hai!",
+   "at": [
+    5.254,
+    5.461,
+    5.601,
+    5.841,
+    6.481,
+    6.881,
+    7.081
+   ],
+   "gap": 0.42
+  },
+  {
+   "src": "a",
+   "from": 7.556,
+   "to": 10.08,
+   "who": "ai",
+   "cap": "~Practice ho gayi!|~Paanch mein se teen aaye.",
+   "at": [
+    7.601,
+    8.028,
+    8.161,
+    8.721,
+    9.041,
+    9.201,
+    9.441,
+    9.681
+   ],
+   "gap": 0.42
+  },
+  {
+   "src": "y",
+   "from": 19.967,
+   "to": 24.66,
+   "who": "you",
+   "cap": "Asli call aaya toh?|~Phone kaato.|~Ghar mein bolo.|~1930 ku call karo.",
+   "at": [
+    20.012,
+    20.332,
+    20.532,
+    20.732,
+    21.292,
+    21.532,
+    22.172,
+    22.332,
+    22.492,
+    23.052,
+    23.772,
+    23.932,
+    24.172
+   ],
+   "gap": 0.35
+  },
+  {
+   "src": "p",
+   "from": 2.608,
+   "to": 4.58,
+   "who": "nakli police",
+   "cap": "Tumhare naam ka|parcel hai!",
+   "at": [
+    2.653,
+    3.173,
+    3.373,
+    3.653,
+    4.053
+   ],
+   "gap": 0.14
+  },
+  {
+   "src": "c",
+   "from": 11.085,
+   "to": 14.98,
+   "who": "chicha",
+   "cap": "~Biryani hai toh bhejo!|~Baaki 1930 ku bolo!",
+   "at": [
+    11.13,
+    11.73,
+    11.93,
+    12.09,
+    12.97,
+    13.45,
+    14.33,
+    14.49
+   ],
+   "gap": 0.9
+  },
+  {
+   "src": "y",
+   "from": 24.689,
+   "to": 26.41,
+   "who": "you",
+   "cap": "Prompt hona?|ARREST likho!",
+   "at": [
+    24.734,
+    25.054,
+    25.667,
+    26.014
+   ],
+   "gap": 0
+  }
+ ]
+}

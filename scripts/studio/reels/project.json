@@ -1,0 +1,282 @@
+{
+ "out": "Kal project jama karna hai.mp4",
+ "beat": "folk",
+ "tempo": 1.15,
+ "tail": 3.1,
+ "takes": "work/project/el",
+ "lines": [
+  {
+   "src": "k",
+   "from": 0.119,
+   "to": 2.49,
+   "who": "munni",
+   "cap": "~Abba! Kal project|~jama karna hai!",
+   "at": [
+    0.164,
+    0.884,
+    1.124,
+    1.564,
+    1.844,
+    2.164
+   ],
+   "gap": 0.08
+  },
+  {
+   "src": "b",
+   "from": 0.195,
+   "to": 2.56,
+   "who": "abba",
+   "cap": "~Hain?!|Raat ke das baje|bol ra?!",
+   "at": [
+    0.24,
+    1.04,
+    1.36,
+    1.56,
+    1.76,
+    1.96,
+    2.16
+   ],
+   "gap": 0.16
+  },
+  {
+   "src": "y",
+   "from": 0.115,
+   "to": 3.21,
+   "who": "you",
+   "cap": "Dukaanaan sab band!|Ab saamaan|kidhar se laana?",
+   "at": [
+    0.16,
+    0.72,
+    1.04,
+    1.76,
+    2.0,
+    2.44,
+    2.693,
+    2.84
+   ],
+   "gap": 0.2
+  },
+  {
+   "src": "y",
+   "from": 3.544,
+   "to": 6.11,
+   "who": "you",
+   "cap": "Tension nakko lo.|~Gemini kholo.",
+   "at": [
+    3.589,
+    4.08,
+    4.4,
+    5.04,
+    5.52
+   ],
+   "gap": 0.2
+  },
+  {
+   "src": "y",
+   "from": 6.276,
+   "to": 11.73,
+   "who": "you",
+   "cap": "Ghar mein jo pada hai,|~wo likho:|~bottle,|~akhbaar,|~meetha soda,|~sirka.",
+   "at": [
+    6.321,
+    6.561,
+    6.801,
+    7.041,
+    7.361,
+    7.761,
+    7.921,
+    8.641,
+    9.361,
+    10.161,
+    10.481,
+    11.121
+   ],
+   "gap": 0.12
+  },
+  {
+   "src": "c",
+   "from": 0.041,
+   "to": 2.46,
+   "who": "chicha",
+   "cap": "Arre!|Meri sirke ki bottle|kidhar gayi?",
+   "at": [
+    0.086,
+    0.726,
+    1.126,
+    1.446,
+    1.606,
+    1.926,
+    2.166
+   ],
+   "gap": 0.22
+  },
+  {
+   "src": "y",
+   "from": 11.877,
+   "to": 15.46,
+   "who": "you",
+   "cap": "Aur bolo:|~khaali isi se,|~ek ghante ka plan do.",
+   "at": [
+    11.922,
+    12.082,
+    12.882,
+    13.282,
+    13.602,
+    14.082,
+    14.322,
+    14.562,
+    14.802,
+    15.122
+   ],
+   "gap": 0.22
+  },
+  {
+   "src": "a",
+   "from": 0.037,
+   "to": 4.53,
+   "who": "ai",
+   "cap": "~Ek ghante ka plan!|~Gatta bade kaatte,|~tape bachcha chipkaata.",
+   "at": [
+    0.082,
+    0.322,
+    0.642,
+    0.802,
+    1.682,
+    2.162,
+    2.482,
+    3.282,
+    3.602,
+    3.962
+   ],
+   "gap": 0.14
+  },
+  {
+   "src": "c",
+   "from": 2.921,
+   "to": 4.71,
+   "who": "chicha",
+   "cap": "Arre!|Mera akhbaar|bhi gaya?!",
+   "at": [
+    2.966,
+    3.606,
+    3.846,
+    4.246,
+    4.406
+   ],
+   "gap": 0.2
+  },
+  {
+   "src": "a",
+   "from": 4.997,
+   "to": 8.16,
+   "who": "ai",
+   "cap": "Ab teacher ka sawaal:|~ye phatta kaisa hai?",
+   "at": [
+    5.042,
+    5.602,
+    5.922,
+    6.002,
+    6.882,
+    7.202,
+    7.522,
+    7.842
+   ],
+   "gap": 0.12
+  },
+  {
+   "src": "k",
+   "from": 2.999,
+   "to": 5.93,
+   "who": "munni",
+   "cap": "Meetha soda aur sirka|mile toh|~gas banti!",
+   "at": [
+    3.044,
+    3.444,
+    3.924,
+    4.084,
+    4.484,
+    4.804,
+    5.124,
+    5.444
+   ],
+   "gap": 0.25
+  },
+  {
+   "src": "y",
+   "from": 15.744,
+   "to": 18.21,
+   "who": "you",
+   "cap": "~Bachcha khud banaya,|~aur samjha bhi!",
+   "at": [
+    15.789,
+    16.162,
+    16.402,
+    17.122,
+    17.362,
+    17.762
+   ],
+   "gap": 0.2
+  },
+  {
+   "src": "c",
+   "from": 5.242,
+   "to": 7.08,
+   "who": "chicha",
+   "cap": "Ye toh poora|mera-ich saamaan hai!",
+   "at": [
+    5.287,
+    5.447,
+    5.687,
+    6.007,
+    6.487,
+    6.847
+   ],
+   "gap": 0.75
+  },
+  {
+   "src": "k",
+   "from": 6.362,
+   "to": 9.73,
+   "who": "munni",
+   "cap": "Chicha,|kal naya project hai!|~Aapka fridge hona!",
+   "at": [
+    6.407,
+    7.154,
+    7.287,
+    7.567,
+    8.007,
+    8.487,
+    8.887,
+    9.167
+   ],
+   "gap": 0.1
+  },
+  {
+   "src": "c",
+   "from": 7.562,
+   "to": 9.6,
+   "who": "chicha",
+   "cap": "~Nakko!|~Fridge nakko!",
+   "at": [
+    7.607,
+    8.407,
+    8.727
+   ],
+   "gap": 0.55
+  },
+  {
+   "src": "y",
+   "from": 18.35,
+   "to": 20.16,
+   "who": "you",
+   "cap": "Prompt hona?|PROJECT likho!",
+   "at": [
+    18.395,
+    18.671,
+    19.324,
+    19.684
+   ],
+   "gap": 0
+  }
+ ]
+}
