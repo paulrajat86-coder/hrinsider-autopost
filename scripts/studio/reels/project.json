@@ -1,280 +1,309 @@
 {
  "out": "Kal project jama karna hai.mp4",
  "beat": "folk",
- "tempo": 1.15,
- "tail": 3.1,
+ "tempo": 1.2,
+ "tail": 2.3,
  "takes": "work/project/el",
  "lines": [
   {
    "src": "k",
-   "from": 0.119,
-   "to": 2.49,
-   "who": "munni",
-   "cap": "~Abba! Kal project|~jama karna hai!",
+   "from": 0.047,
+   "to": 2.709,
+   "who": "bachcha",
+   "cap": "~Abba!|~Kal subah|~project|~jama karna hai!",
    "at": [
-    0.164,
-    0.884,
-    1.124,
-    1.564,
-    1.844,
-    2.164
+    0.092,
+    0.892,
+    1.132,
+    1.452,
+    1.852,
+    2.092,
+    2.412
    ],
-   "gap": 0.08
+   "gap": 0.1
   },
   {
    "src": "b",
-   "from": 0.195,
-   "to": 2.56,
+   "from": 0.044,
+   "to": 2.039,
    "who": "abba",
-   "cap": "~Hain?!|Raat ke das baje|bol ra?!",
+   "cap": "~Kal?!|~Teacher|~kab bole the?",
+   "at": [
+    0.089,
+    0.969,
+    1.329,
+    1.476,
+    1.689
+   ],
+   "gap": 0.14
+  },
+  {
+   "src": "k",
+   "from": 3.007,
+   "to": 4.482,
+   "who": "bachcha",
+   "cap": "~Pandrah din|~pehle!",
+   "at": [
+    3.052,
+    3.532,
+    3.852
+   ],
+   "gap": 0.6
+  },
+  {
+   "src": "y",
+   "from": 0.195,
+   "to": 3.67,
+   "who": "you",
+   "cap": "~Raat ke das baje,|~dukaanaan band!|~Gemini kholo.",
    "at": [
     0.24,
-    1.04,
-    1.36,
-    1.56,
-    1.76,
-    1.96,
-    2.16
+    0.48,
+    0.72,
+    0.96,
+    1.44,
+    2.0,
+    2.72,
+    3.16
+   ],
+   "gap": 0.2
+  },
+  {
+   "src": "y",
+   "from": 3.879,
+   "to": 8.914,
+   "who": "you",
+   "cap": "Ghar mein jo pada hai|wo likho:|~bottle,|~akhbaar,|~meetha soda,|~sirka.",
+   "at": [
+    3.924,
+    4.164,
+    4.404,
+    4.644,
+    4.964,
+    5.204,
+    5.364,
+    6.084,
+    6.724,
+    7.444,
+    7.844,
+    8.404
    ],
    "gap": 0.16
   },
   {
-   "src": "y",
-   "from": 0.115,
-   "to": 3.21,
-   "who": "you",
-   "cap": "Dukaanaan sab band!|Ab saamaan|kidhar se laana?",
-   "at": [
-    0.16,
-    0.72,
-    1.04,
-    1.76,
-    2.0,
-    2.44,
-    2.693,
-    2.84
-   ],
-   "gap": 0.2
-  },
-  {
-   "src": "y",
-   "from": 3.544,
-   "to": 6.11,
-   "who": "you",
-   "cap": "Tension nakko lo.|~Gemini kholo.",
-   "at": [
-    3.589,
-    4.08,
-    4.4,
-    5.04,
-    5.52
-   ],
-   "gap": 0.2
-  },
-  {
-   "src": "y",
-   "from": 6.276,
-   "to": 11.73,
-   "who": "you",
-   "cap": "Ghar mein jo pada hai,|~wo likho:|~bottle,|~akhbaar,|~meetha soda,|~sirka.",
-   "at": [
-    6.321,
-    6.561,
-    6.801,
-    7.041,
-    7.361,
-    7.761,
-    7.921,
-    8.641,
-    9.361,
-    10.161,
-    10.481,
-    11.121
-   ],
-   "gap": 0.12
-  },
-  {
    "src": "c",
    "from": 0.041,
-   "to": 2.46,
+   "to": 2.809,
    "who": "chicha",
-   "cap": "Arre!|Meri sirke ki bottle|kidhar gayi?",
+   "cap": "~Arre!|~Meri sirke ki|~bottle kaun uthaya?!",
    "at": [
     0.086,
     0.726,
-    1.126,
+    1.086,
     1.446,
-    1.606,
-    1.926,
-    2.166
+    1.566,
+    1.886,
+    2.086
    ],
-   "gap": 0.22
+   "gap": 0.35
   },
   {
    "src": "y",
-   "from": 11.877,
-   "to": 15.46,
+   "from": 9.083,
+   "to": 13.798,
    "who": "you",
-   "cap": "Aur bolo:|~khaali isi se,|~ek ghante ka plan do.",
+   "cap": "Aur bolo:|~volcano ka model,|~khaali isi se,|~ek ghante ka plan do.",
    "at": [
-    11.922,
-    12.082,
-    12.882,
-    13.282,
-    13.602,
-    14.082,
-    14.322,
-    14.562,
-    14.802,
-    15.122
+    9.128,
+    9.288,
+    10.008,
+    10.528,
+    10.648,
+    11.288,
+    11.608,
+    11.848,
+    12.408,
+    12.568,
+    12.888,
+    13.048,
+    13.288
    ],
-   "gap": 0.22
+   "gap": 0.3
   },
   {
    "src": "a",
-   "from": 0.037,
-   "to": 4.53,
+   "from": 0.116,
+   "to": 4.471,
    "who": "ai",
-   "cap": "~Ek ghante ka plan!|~Gatta bade kaatte,|~tape bachcha chipkaata.",
+   "cap": "~Ye lo|~volcano ka plan!|~Gatta bade kaatte,|~tape bachcha chipkaata.",
    "at": [
-    0.082,
-    0.322,
-    0.642,
-    0.802,
-    1.682,
-    2.162,
-    2.482,
-    3.282,
-    3.602,
-    3.962
+    0.161,
+    0.321,
+    0.441,
+    0.841,
+    0.988,
+    1.761,
+    2.161,
+    2.441,
+    3.201,
+    3.441,
+    3.761
    ],
    "gap": 0.14
   },
   {
    "src": "c",
-   "from": 2.921,
-   "to": 4.71,
+   "from": 3.008,
+   "to": 6.043,
    "who": "chicha",
-   "cap": "Arre!|Mera akhbaar|bhi gaya?!",
+   "cap": "~Mera akhbaar?!|~Khabar aadhi-ch|~padha tha main!",
    "at": [
-    2.966,
-    3.606,
-    3.846,
-    4.246,
-    4.406
+    3.053,
+    3.373,
+    4.413,
+    4.813,
+    5.213,
+    5.453,
+    5.613
    ],
-   "gap": 0.2
+   "gap": 0.35
   },
   {
    "src": "a",
-   "from": 4.997,
-   "to": 8.16,
+   "from": 4.684,
+   "to": 7.21,
    "who": "ai",
-   "cap": "Ab teacher ka sawaal:|~ye phatta kaisa hai?",
+   "cap": "~Teacher poochenge:|~ye phatta kaisa?",
    "at": [
-    5.042,
-    5.602,
-    5.922,
-    6.002,
-    6.882,
-    7.202,
-    7.522,
-    7.842
+    4.729,
+    5.089,
+    6.009,
+    6.209,
+    6.569
    ],
-   "gap": 0.12
+   "gap": 0.16
   },
   {
    "src": "k",
-   "from": 2.999,
-   "to": 5.93,
-   "who": "munni",
-   "cap": "Meetha soda aur sirka|mile toh|~gas banti!",
+   "from": 4.999,
+   "to": 8.082,
+   "who": "bachcha",
+   "cap": "~Meetha soda|~aur sirka mile toh|~gas banti!",
    "at": [
-    3.044,
-    3.444,
-    3.924,
-    4.084,
-    4.484,
-    4.804,
-    5.124,
-    5.444
+    5.044,
+    5.372,
+    5.852,
+    6.092,
+    6.492,
+    6.812,
+    7.132,
+    7.452
+   ],
+   "gap": 0.85
+  },
+  {
+   "src": "c",
+   "from": 6.294,
+   "to": 8.889,
+   "who": "chicha",
+   "cap": "~Gas?!|~Arre mera cylinder|~toh nai le gaye na?!",
+   "at": [
+    6.339,
+    7.139,
+    7.299,
+    7.539,
+    7.939,
+    8.059,
+    8.179,
+    8.339,
+    8.499
+   ],
+   "gap": 0.4
+  },
+  {
+   "src": "y",
+   "from": 13.966,
+   "to": 16.65,
+   "who": "you",
+   "cap": "~Bachcha saath mein|~banaya,|~aur samjha bhi!",
+   "at": [
+    14.011,
+    14.411,
+    14.731,
+    14.891,
+    15.531,
+    15.771,
+    16.251
    ],
    "gap": 0.25
   },
   {
-   "src": "y",
-   "from": 15.744,
-   "to": 18.21,
-   "who": "you",
-   "cap": "~Bachcha khud banaya,|~aur samjha bhi!",
+   "src": "k",
+   "from": 8.255,
+   "to": 11.562,
+   "who": "bachcha",
+   "cap": "~Chicha!|~Agla project|~fridge ka hai!",
    "at": [
-    15.789,
-    16.162,
-    16.402,
-    17.122,
-    17.362,
-    17.762
+    8.3,
+    9.532,
+    9.852,
+    10.412,
+    10.772,
+    10.972
    ],
    "gap": 0.2
   },
   {
    "src": "c",
-   "from": 5.242,
-   "to": 7.08,
+   "from": 9.101,
+   "to": 11.496,
    "who": "chicha",
-   "cap": "Ye toh poora|mera-ich saamaan hai!",
+   "cap": "~Nakko!|~Pehle mera sirka|~wapas do!",
    "at": [
-    5.287,
-    5.447,
-    5.687,
-    6.007,
-    6.487,
-    6.847
-   ],
-   "gap": 0.75
-  },
-  {
-   "src": "k",
-   "from": 6.362,
-   "to": 9.73,
-   "who": "munni",
-   "cap": "Chicha,|kal naya project hai!|~Aapka fridge hona!",
-   "at": [
-    6.407,
-    7.154,
-    7.287,
-    7.567,
-    8.007,
-    8.487,
-    8.887,
-    9.167
-   ],
-   "gap": 0.1
-  },
-  {
-   "src": "c",
-   "from": 7.562,
-   "to": 9.6,
-   "who": "chicha",
-   "cap": "~Nakko!|~Fridge nakko!",
-   "at": [
-    7.607,
-    8.407,
-    8.727
+    9.146,
+    9.946,
+    10.186,
+    10.426,
+    10.746,
+    11.066
    ],
    "gap": 0.55
   },
   {
-   "src": "y",
-   "from": 18.35,
-   "to": 20.16,
+   "src": "z",
+   "from": 0.038,
+   "to": 2.313,
    "who": "you",
-   "cap": "Prompt hona?|PROJECT likho!",
+   "cap": "~Prompt ye raha,|~screenshot lelo!",
    "at": [
-    18.395,
-    18.671,
-    19.324,
-    19.684
+    0.083,
+    0.483,
+    0.643,
+    1.203,
+    1.723
+   ],
+   "gap": 0.3
+  },
+  {
+   "src": "c",
+   "from": 11.901,
+   "to": 16.33,
+   "who": "chicha",
+   "cap": "~Ye us Abba ku bhejo,|~jisku project|~raat ke das baje|~pata chalta!",
+   "at": [
+    11.946,
+    12.266,
+    12.466,
+    12.746,
+    12.906,
+    13.706,
+    14.079,
+    14.586,
+    14.866,
+    15.146,
+    15.386,
+    15.626,
+    15.866
    ],
    "gap": 0
   }
