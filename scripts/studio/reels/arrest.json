@@ -350,9 +350,9 @@
   {
    "src": "c",
    "from": 25.873,
-   "to": 32.055,
+   "to": 28.735,
    "who": "chicha",
-   "cap": "Secret case hai kate?|Toh sab ku bolo!|~Pehle us Chacha ku bhejo,|jo har anjaan|call uthate!",
+   "cap": "Secret case hai kate?|Toh sab ku bolo!",
    "at": [
     25.918,
     26.345,
@@ -361,17 +361,31 @@
     27.358,
     27.545,
     27.785,
-    27.945,
-    28.745,
-    29.025,
-    29.265,
-    29.625,
-    29.745,
-    30.345,
-    30.585,
-    30.785,
-    31.185,
-    31.385
+    27.945
+   ],
+   "gap": 0.12
+  },
+  {
+   "src": "w",
+   "from": 0.051,
+   "to": 5.77,
+   "who": "chicha",
+   "cap": "~Ammi, Abba,|~Mummy, Papa,|~Uncle, Aunty,|~sab ku bhejo!|~WhatsApp group|~mein bhi daalo!",
+   "at": [
+    0.096,
+    0.576,
+    1.056,
+    1.616,
+    2.176,
+    2.816,
+    3.376,
+    3.616,
+    3.736,
+    4.416,
+    4.816,
+    5.056,
+    5.176,
+    5.296
    ],
    "gap": 0
   }
