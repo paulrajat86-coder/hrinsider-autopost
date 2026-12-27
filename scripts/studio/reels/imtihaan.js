@@ -63,9 +63,8 @@ function hook(t) {
   if (t >= Q1.a) return; shade(1000, .97); stamp(t, -1, 9, () => put(x, 'ChatGPT KA', 0, 0, 130, E.white, 960), W / 2, 292, -.02); stamp(t, -1, 9, () => glowText('HYDERABADI', 0, 150, E.gold, 980), W / 2, 448, -.02); stamp(t, -1, 9, () => pill('IMTIHAAN', 142, RED, E.white), W / 2, 640, -.03); stamp(t, HK, 9, () => { rr(-440, -66, 880, 132, 66, PAPER); put(x, 'Tum pass hote kya?', 0, 3, 82, INK, 800, p => body(p, 800)); }, W / 2, 850, .02, 2.2);
 }
 function finale(t) {
-  if (t < END) return; shade(1500, .95); stamp(t, END, 9, () => put(x, 'PAPER 2?', 0, 0, 130, E.white, 940), W / 2, 330, -.03, 2.2); stamp(t, w(14, 2) - .06, 9, () => glowText('PARSON!', 0, 210, E.gold), W / 2, 505, -.03, 2.6);
-  stamp(t, w(14, 3) - .1, 9, () => { x.save(); x.shadowColor = 'rgba(0,0,0,.5)'; x.shadowBlur = 40; rr(-470, -190, 940, 380, 50, PAPER); x.restore(); put(x, 'Ye us dost ku bhejo', 0, -110, 74, INK, 860, p => body(p, 800)); put(x, 'jo hamesha bolta:', 0, -22, 74, INK, 860, p => body(p, 800)); const b = 1 + .03 * Math.sin(t * 9); x.save(); x.translate(0, 98); x.scale(b, b); pill('"5 MINUTE MEIN AARA"', 58, E.ember, E.white); x.restore(); }, W / 2, 850, .015, 1.8);
-  x.save(); x.globalAlpha = prog(t, w(14, 9), .25); cafeMark(x, 270, 165, 110, { glowPx: 24 }); put(x, 'ai.with.rajat', 345, 169, 58, E.white, 620, big, 'left'); x.restore();
+  if (t < END) return; shade(1500, .95); stamp(t, END + .06, 9, () => put(x, 'AI KA AGLA', 0, 0, 124, E.white, 940), W / 2, 300, -.02, 2.2); stamp(t, w(14, 3) - .06, 9, () => glowText('IMTIHAAN', 0, 170, E.gold, 960), W / 2, 460, -.02, 2.4); stamp(t, w(14, 4) - .06, 9, () => put(x, 'DEKHNA HAI?', 0, 0, 110, E.white, 940), W / 2, 612, -.02, 2);
+  const F = w(14, 6) - .08, k = outBack(prog(t, F, .25), 1.5); if (k > 0) { const b = k * (1 + .04 * Math.sin((t - F) * 9)); x.save(); x.translate(W / 2, 840); x.scale(b, b); x.save(); x.shadowColor = '#FF5A20'; x.shadowBlur = 60; rr(-440, -105, 880, 210, 105, E.ember); x.restore(); put(x, 'FOLLOW KARO', 0, 2, 106, E.white, 780); x.restore(); stamp(t, F + .25, 9, () => { cafeMark(x, -345, 0, 140, { glowPx: 26 }); put(x, '@ai.with.rajat', -255, 3, 76, E.white, 640, big, 'left'); }, W / 2, 1035, 0, 1.6); }
 }
 const marks = t => Q.filter(q => q.ok && t >= q.m).length;
 function people(t) {
@@ -81,5 +80,5 @@ export const draw = (t, cover) => base(cover ? 1.5 : t);
 // ---- sounds ----
 hit(0, 'bell'); hit(0, 'boom'); hit(HK, 'pop'); hit(0, 'cafe', END);
 Q.forEach(q => { hit(q.a + .02, 'riffle'); q.s.forEach(a => hit(a - .06, 'thud')); hit(q.k - .06, 'swipe'); hit(q.r, 'pop'); hit(q.r - .3, 'hush', q.m - q.r + .3); hit(q.m, 'boom'); hit(q.m + .03, q.ok ? 'correct' : 'fail'); });
-hit(Q1.g, 'thud'); hit(Q1.g + .06, 'rewind', .8); hit(Q1.g + .9, 'boom'); hit(end(3), 'trombone'); hit(Q2.g, 'splash'); hit(Q2.g + .05, 'rain', Q2.z - Q2.g - .1); hit(w(7) - .08, 'ding'); hit(Q3.g, 'pop'); hit(Q3.g + .1, 'rattle', 1.0); hit(Q4.g, 'whoosh'); hit(Q4.g + .12, 'thud'); hit(Q4.g + .3, 'boom'); hit(end(13), 'trombone'); hit(END, 'bell'); hit(w(14, 2) - .06, 'boom'); hit(w(14, 3) - .1, 'pop'); hit(w(14, 9), 'ping');
+hit(Q1.g, 'thud'); hit(Q1.g + .06, 'rewind', .8); hit(Q1.g + .9, 'boom'); hit(end(3), 'trombone'); hit(Q2.g, 'splash'); hit(Q2.g + .05, 'rain', Q2.z - Q2.g - .1); hit(w(7) - .08, 'ding'); hit(Q3.g, 'pop'); hit(Q3.g + .1, 'rattle', 1.0); hit(Q4.g, 'whoosh'); hit(Q4.g + .12, 'thud'); hit(Q4.g + .3, 'boom'); hit(end(13), 'trombone'); hit(END, 'bell'); hit(w(14, 3) - .06, 'thud'); hit(w(14, 4) - .06, 'pop'); hit(w(14, 6) - .08, 'boom'); hit(w(14, 6), 'cash'); hit(w(14, 6) + .17, 'ping');
 export { cues_ as cues }; const cues_ = { ev: cues, S: [] };

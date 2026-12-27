@@ -3,7 +3,7 @@
  "beat": "folk",
  "tempo": 1.27,
  "maxgap": 0.12,
- "tail": 1.5,
+ "tail": 2.0,
  "takes": "work/imtihaan/el",
  "lines": [
   {
@@ -235,24 +235,20 @@
    "gap": 1.25
   },
   {
-   "src": "c",
-   "from": 27.8,
-   "to": 31.92,
+   "src": "e",
+   "from": 2.2,
+   "to": 5.36,
    "who": "chicha",
-   "cap": "~Paper do? Parson! Paanch minute bolta na jo dost, usku bhejo ye!",
+   "cap": "~AI ka agla imtihaan dekhna hai? Follow karo!",
    "at": [
-    27.87,
-    28.15,
-    28.64,
-    29.36,
-    29.63,
-    29.91,
-    30.19,
-    30.35,
-    30.51,
-    31.07,
-    31.31,
-    31.63
+    2.24,
+    2.64,
+    2.8,
+    3.08,
+    3.52,
+    3.84,
+    4.4,
+    4.8
    ],
    "gap": 0
   }
