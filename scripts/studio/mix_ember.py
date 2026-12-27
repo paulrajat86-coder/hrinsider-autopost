@@ -110,6 +110,7 @@ for bar in range(int(total // 2) + 1):
         if s in (0, 3, 6, 10, 13): add(bass(hz(root) / 4, .3), t, .5)
         if s in (0, 3, 6, 8, 11, 14): add(pluck(hz(root + tri[(s * 3 + bar) % 4]) * 2), t, .13)
 mu *= .5 + .5 * duck; mu = mu / np.abs(mu).max() * .8
+for a, b, g in spec.get("fx_dip", []): i, j, r = int(a * SR), int(b * SR), int(.04 * SR); fx[i:j] *= np.interp(np.arange(j - i), [0, r, j - i - r, j - i], [1, g, g, 1])   # quieter effects under a line: [from, to, level]
 sf.write(f"{W}/fx.wav", fx.astype(np.float32), SR); sf.write(f"{W}/mu.wav", mu.astype(np.float32), SR)
 f = ("[1:a]aresample=48000,loudnorm=I=-16:TP=-2,aresample=48000,asplit[v][k];[2:a]volume=.75[f];[3:a]volume=.4[m0];[m0][k]sidechaincompress=threshold=.03:ratio=4:release=220[m];"
      f"[v][f][m]amix=inputs=3:normalize=0,alimiter=limit=0.8:level=0,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000,afade=t=out:st={total-0.3:.2f}:d=0.3[a]")
