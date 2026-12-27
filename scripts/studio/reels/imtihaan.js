@@ -12,7 +12,7 @@ const END = 27.1, HK = 1.05, at = t => Q.find(q => t >= q.a && t < q.z);
 // ---- the exam desk ----
 const tagM = new THREE.MeshBasicMaterial({ map: K.canvasTex(600, 210, q => { q.fillStyle = PAPER; q.fillRect(0, 0, 600, 210); q.fillStyle = RED; q.fillRect(0, 0, 600, 66); put(q, 'ROLL NO. 1', 300, 34, 44, '#FFFFFF', 560); put(q, 'ChatGPT', 300, 136, 104, INK, 540, p => body(p, 800)); }) }), tag = mk(new THREE.PlaneGeometry(.235, .082), tagM, 0, .085, .092); bot.group.add(tag);
 const sheet = mk(new THREE.PlaneGeometry(.36, .26), std('#FFFDF6', { roughness: .9 }), TX - .42, TY + .012, TZ + .52, -PI / 2, 0, .2), pencil = grp(mk(cyl(.016, .016, .3, 6), std('#F2B632')), mk(new THREE.ConeGeometry(.016, .05, 6), std('#2A1A12'), 0, -.175, 0, PI), mk(cyl(.017, .017, .04, 10), std('#E4574A'), 0, .165, 0)); S.add(sheet, pencil);
-const stick = grp(mk(cyl(.016, .022, .95, 10), std('#A86B35'))); S.add(stick);
+const pen = grp(mk(cyl(.02, .02, .24, 14), std(RED, { roughness: .3 })), mk(cyl(.021, .021, .07, 14), std('#FFFDF6'), 0, .15, 0), mk(new THREE.ConeGeometry(.02, .05, 14), std('#2A2422'), 0, -.145, 0, PI)); S.add(pen);
 // ---- the friend who is "five minutes away": in the bathroom, hair full of soap ----
 const bath = (() => {
   const s = new THREE.Scene(); s.background = new THREE.Color('#0F4F5C'); const tile = K.canvasTex(1024, 1024, q => { q.fillStyle = '#D9F3F2'; q.fillRect(0, 0, 1024, 1024); for (let i = 0; i < 8; i++) for (let j = 0; j < 8; j++) { q.fillStyle = (i + j) % 2 ? '#62C3C9' : '#83D6D8'; q.fillRect(i * 128 + 5, j * 128 + 5, 118, 118); } });
@@ -44,7 +44,7 @@ function answer(t, q) {
 }
 const NOTE = 'ChatGPT ne sach mein yahi bola';
 // the honest small print: at the first right answer and again with the result
-const small = (t, a, z, Y) => stamp(t, a, z - a, () => { rr(-500, -98, 1000, 196, 30, 'rgba(255,251,240,.96)'); ['ChatGPT se sach mein poocha, 28 Dec 2026.', 'Ek line ka jawab maanga. Sawaal yahan chhote kiye.', 'Jawab badal sakta hai. Sahi jawab = mazaak.'].forEach((s, i) => put(x, s, 0, -56 + i * 57, 41, E.ink, 940, p => body(p, 700))); }, W / 2, Y, 0, 1.1);
+const small = (t, a, z, Y) => stamp(t, a, z - a, () => { rr(-500, -98, 1000, 196, 30, 'rgba(255,251,240,.96)'); ['ChatGPT se sach mein poocha, 28 Dec 2026.', 'Ek line ka jawab maanga, sawaal chhote kiye.', 'Jawab badal sakta hai. Sahi jawab = mazaak.'].forEach((s, i) => put(x, s, 0, -56 + i * 57, 39, E.ink, 970, p => body(p, 700))); }, W / 2, Y, 0, 1.1);
  const note = (t, a, b) => stamp(t, a, b - a, () => { rr(-370, -34, 740, 68, 34, 'rgba(255,251,240,.94)'); put(x, NOTE, 0, 1, 42, E.ink, 700, p => body(p, 700)); }, W / 2, 1010, 0, 1.2);
 // the wall calendar that tears itself back to the real "day before yesterday"
 const Y0 = 2026, Y1 = 1998;
@@ -69,12 +69,12 @@ function finale(t) {
 }
 const marks = t => Q.filter(q => q.ok && t >= q.m).length;
 function people(t) {
-  const q = at(t), typing = q && t >= q.r && t < q.m, bad = q && !q.ok && t >= q.m && t < q.g, scared = t >= Q3.g && t < Q3.z; bot(t, { on: 1, pop: 1.55, hop: typing || q?.ok && t >= q.m && t < q.g ? 1 : 0, bow: bad || t >= Q4.g && t < END ? 1 : 0, shrug: scared || bad ? 1 : 0, turn: .12 * Math.sin(t * 2.4) - .1 }); if (scared) bot.group.position.x = TX + .02 + .012 * Math.sin(t * 62); else bot.group.position.x = TX + .02;
+  const q = at(t), typing = q && t >= q.r && t < q.m, bad = q && !q.ok && t >= q.m && t < q.g, scared = t >= Q3.g && t < Q3.z; bot(t < Q1.a ? t + .3 : t, { on: 1, pop: 1.55, hop: typing || q?.ok && t >= q.m && t < q.g ? 1 : 0, bow: bad || t >= Q4.g && t < END ? 1 : 0, shrug: scared || bad ? 1 : 0, turn: .12 * Math.sin(t * 2.4) - .1 }); if (scared) bot.group.position.x = TX + .02 + .012 * Math.sin(t * 62); else bot.group.position.x = TX + .02;
   const j = typing ? 1 : .15; pencil.position.set(TX - .4 + .09 * Math.sin(t * 11) * j, TY + .2 + .02 * Math.sin(t * 23) * j, TZ + .52 + .04 * Math.cos(t * 7) * j); pencil.rotation.set(.35, 0, -.45);
 }
 const state = t => ({ rent: 1, clear: 1, hour: 10 + t / 60, look: 0, bill: 0 });
-// Chicha the examiner holds a stick: placed after the cafe has moved his arms
-const lift = t => { const q = at(t), k = q ? R.bump(t, q.m - .14, .34) : 0, c = cafe.people[0]; const p = V(-.34, 1.2 + .5 * k, .44); c.reach(0, p); c.updateMatrixWorld(true); stick.position.copy(p.clone().add(V(-.06, .3, .04)).applyMatrix4(c.matrixWorld)); stick.rotation.set(.1, 0, .18 - .9 * k); };
+// Chicha the examiner holds a red pen: placed after the cafe has moved his arms
+const lift = t => { const q = at(t), k = q ? R.bump(t, q.m - .14, .34) : 0, c = cafe.people[0]; const p = V(-.34, 1.2 + .5 * k, .44); c.reach(0, p); c.updateMatrixWorld(true); pen.position.copy(p.clone().add(V(.02, .07, .07)).applyMatrix4(c.matrixWorld)); pen.rotation.set(.35, 0, -.5 - .6 * k); };
 const base = direct({ cafe, shots, shakes: Q.map(q => [q.m, .07]).concat([[Q4.g + .85, .08]]), quiet: Q.map(q => q.r - .1).concat(Q.map(q => q.g)), hit, titles: [], state, people: t => { people(t); lift(t); }, over: t => { hook(t); const q = at(t); if (q) { if (t < q.g) { shade(1000, .75); answer(t, q); paper(t, q); note(t, q.r + .3, q.m + .55); } } calendar(t, Q1); if (t >= Q1.g && t < Q1.z) small(t, Q1.g, Q1.z, 1400); if (t >= Q2.g && t < Q2.z) { bathroom(t); } if (t >= Q3.g && t < Q3.z) { shade(760, .95); stamp(t, Q3.g, 9, () => { put(x, 'AMMI SE TOH', 0, -95, 116, E.white, 940); glowText('AI BHI DARTA!', 62, 150, '#5BE39A', 980); }, W / 2, 400, -.025, 2.4); } report(t); if (t >= Q4.g && t < END) small(t, Q4.g + .1, 99, 1320); }, finish: finale, LO: END, tags: {}, cover: null });
 function bathroom(t) { bath(t); x.drawImage(K.renderer.domElement, 0, 0); M.bloom(.12); shade(820, .85); stamp(t, Q2.g, 9, () => { put(x, 'DOST TOH ABHI', 0, -95, 110, E.white, 940); glowText('NAHA RAHA!', 65, 165, E.gold, 980); }, W / 2, 380, -.03, 2.4); if (t >= Q2.g + .85) stamp(t, Q2.g + .85, 9, () => { rr(-400, -62, 800, 124, 62, PAPER); put(x, '"Nikal gaya main!"', 0, 3, 74, INK, 730, p => body(p, 800)); }, W / 2, 1440, .02, 2); }
 export const draw = (t, cover) => base(cover ? 1.5 : t);
