@@ -1,0 +1,200 @@
+{
+ "out": "23 Dec 8 PM - What HR can see about you.mp4",
+ "beats": [
+  {
+   "say": "HR can see more about you than you think. Number three follows you to your next job.",
+   "scene": {
+    "type": "hook",
+    "bg": [
+     14,
+     14,
+     18
+    ],
+    "dark": true,
+    "l1": "HR CAN SEE",
+    "l2": "MORE THAN YOU THINK",
+    "c2": [
+     255,
+     210,
+     63
+    ],
+    "card": {
+     "kind": "doc",
+     "title": "Your employee record",
+     "rows": [
+      [
+       "Attendance log",
+       "Saved"
+      ],
+      [
+       "Past jobs (BGV)",
+       "Checked"
+      ],
+      [
+       "What you signed",
+       "On file"
+      ]
+     ],
+     "hi": 1,
+     "y": 720,
+     "scale": 1.3
+    },
+    "char": "w",
+    "char_x": 860
+   }
+  },
+  {
+   "say": "What follows you to your next job? A, B, or C?",
+   "gap": 1.4,
+   "scene": {
+    "type": "quiz",
+    "q": "WHAT FOLLOWS YOU?",
+    "timer": true,
+    "cap_y": 1560,
+    "opts": [
+     [
+      "A",
+      "Your lunch breaks"
+     ],
+     [
+      "B",
+      "Your job history"
+     ],
+     [
+      "C",
+      "Your desk photo"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "B. Your job history. Background checks verify your dates.",
+   "scene": {
+    "type": "quiz",
+    "q": "WHAT FOLLOWS YOU?",
+    "reveal": "B",
+    "stamp": "IT'S B",
+    "cap_y": 1560,
+    "opts": [
+     [
+      "A",
+      "Your lunch breaks"
+     ],
+     [
+      "B",
+      "Your job history"
+     ],
+     [
+      "C",
+      "Your desk photo"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "One. Your attendance. Swipe and login records are saved.",
+   "scene": {
+    "type": "card",
+    "title": "1. ATTENDANCE",
+    "sub": "records are saved",
+    "card": {
+     "kind": "pill",
+     "pill": [
+      "'I was on time'",
+      "Swipe log"
+     ],
+     "y": 600
+    },
+    "cap_y": 1500,
+    "char": "m"
+   }
+  },
+  {
+   "say": "Two. Your job history. If your CV dates don't match, the check flags it.",
+   "scene": {
+    "type": "card",
+    "title": "2. JOB HISTORY",
+    "sub": "dates get verified",
+    "card": {
+     "kind": "bubble",
+     "from": "BGV report",
+     "text": "Dates don't match the CV.",
+     "who": "w",
+     "y": 600
+    },
+    "cap_y": 1500,
+    "char": "m",
+    "bg": [
+     255,
+     210,
+     63
+    ],
+    "char_x": 860
+   }
+  },
+  {
+   "say": "But wait. Number three is the one people forget.",
+   "scene": {
+    "type": "rehook",
+    "word": "WAIT.",
+    "sub": "#3 is the one people forget",
+    "cap_y": 1100,
+    "char": "w"
+   }
+  },
+  {
+   "say": "Three. Everything you sign stays on file. Offer letter, bond, policies.",
+   "scene": {
+    "type": "card",
+    "title": "3. WHAT YOU SIGN",
+    "sub": "stays on file",
+    "card": {
+     "kind": "doc",
+     "title": "Signed by you",
+     "rows": [
+      [
+       "Offer letter",
+       "On file"
+      ],
+      [
+       "Service bond",
+       "On file"
+      ],
+      [
+       "Policy forms",
+       "On file"
+      ]
+     ],
+     "hi": 1,
+     "y": 560
+    },
+    "cap_y": 1500,
+    "char": "m"
+   }
+  },
+  {
+   "say": "So keep your CV dates exact, read before you sign, and keep copies.",
+   "scene": {
+    "type": "list",
+    "title": "DO THIS",
+    "items": [
+     "Keep CV dates exact",
+     "Read before you sign",
+     "Keep copies of everything"
+    ],
+    "cap_y": 1300
+   }
+  },
+  {
+   "say": "Which one surprised you? Comment one, two or three. Follow HR Insider.",
+   "scene": {
+    "type": "cta",
+    "l1": "WHICH SURPRISED YOU?",
+    "l2": "Comment 1, 2 or 3",
+    "word": "Number 3",
+    "reply": "Same",
+    "cap_y": 1480
+   }
+  }
+ ]
+}

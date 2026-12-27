@@ -1,0 +1,12 @@
+{"out": "Never say this in your appraisal.mp4", "speed": 1.12, "tail": 0.7, "lines": [
+ {"say": "Never say this in your appraisal. I worked really hard this year.", "cap": "~Never say this|~in your appraisal.|~I worked really|~hard this year.", "gap": 0.3},
+ {"say": "Hard work isn't proof. Results are.", "cap": "Hard work|isn't proof.|~Results are.", "gap": 0.3},
+ {"say": "So say what changed, with a number.", "cap": "So say|what changed,|with a number.", "gap": 0.3},
+ {"say": "Line two. That wasn't my fault.", "cap": "Line 2.|~That wasn't|~my fault.", "gap": 0.3},
+ {"say": "Say what you fixed instead.", "cap": "Say what|you fixed instead.", "gap": 0.3},
+ {"say": "But wait. Line three can hurt the most.", "cap": "~But wait.|Line 3 can|hurt the most.", "gap": 0.25},
+ {"say": "My friend got more.", "cap": "~My friend|~got more.", "gap": 0.3},
+ {"say": "Compare with market data. Not with people.", "cap": "Compare with|market data.|Not with people.", "gap": 0.3},
+ {"say": "Results. Fixes. Market data. That's your new script.", "cap": "~Results.|~Fixes.|~Market data.|That's your|new script.", "gap": 0.3},
+ {"say": "Which line have you said? Comment one, two or three. And follow HR Insider.", "cap": "Which line|have you said?|Comment|1, 2 or 3.|And follow|HR Insider."}
+]}

@@ -1,0 +1,186 @@
+{
+ "out": "26 Dec 7.30 PM - At 40 you are one row in a spreadsheet.mp4",
+ "beats": [
+  {
+   "say": "At forty, earning twenty six lakh? In a cost review, you're one row in a spreadsheet.",
+   "scene": {
+    "type": "hook",
+    "bg": [
+     14,
+     14,
+     18
+    ],
+    "dark": true,
+    "l1": "AT 40, ON ₹26 LAKH?",
+    "l2": "YOU'RE ONE ROW.",
+    "c2": [
+     235,
+     50,
+     62
+    ],
+    "card": {
+     "kind": "doc",
+     "title": "Cost review (example)",
+     "rows": [
+      [
+       "Employee, 40 yrs",
+       "₹26L"
+      ],
+      [
+       "Output this year",
+       "?"
+      ],
+      [
+       "Action",
+       "Review"
+      ]
+     ],
+     "hi": 0,
+     "y": 720,
+     "scale": 1.3
+    },
+    "char": "m"
+   }
+  },
+  {
+   "say": "What does the spreadsheet see? A or B?",
+   "gap": 1.4,
+   "scene": {
+    "type": "quiz",
+    "q": "WHAT DOES THE SHEET SEE?",
+    "timer": true,
+    "cap_y": 1560,
+    "opts": [
+     [
+      "A",
+      "Your loyalty"
+     ],
+     [
+      "B",
+      "Your cost vs output"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "B. Your cost, against your output. Not your loyalty.",
+   "scene": {
+    "type": "quiz",
+    "q": "WHAT DOES THE SHEET SEE?",
+    "reveal": "B",
+    "stamp": "IT'S B",
+    "cap_y": 1560,
+    "opts": [
+     [
+      "A",
+      "Your loyalty"
+     ],
+     [
+      "B",
+      "Your cost vs output"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Sign one. You're asked to document everything you do.",
+   "scene": {
+    "type": "card",
+    "title": "SIGN 1",
+    "sub": "document everything",
+    "card": {
+     "kind": "bubble",
+     "from": "Manager",
+     "text": "Can you write down your full process?",
+     "who": "w",
+     "y": 600
+    },
+    "cap_y": 1500,
+    "char": "m"
+   }
+  },
+  {
+   "say": "Sign two. A junior starts shadowing your work.",
+   "scene": {
+    "type": "card",
+    "title": "SIGN 2",
+    "sub": "someone shadows you",
+    "card": {
+     "kind": "pill",
+     "pill": [
+      "Your work",
+      "Junior shadowing"
+     ],
+     "y": 600
+    },
+    "cap_y": 1500,
+    "char": "m",
+    "bg": [
+     255,
+     210,
+     63
+    ],
+    "char_x": 860
+   }
+  },
+  {
+   "say": "But wait. Sign three is the quietest.",
+   "scene": {
+    "type": "rehook",
+    "word": "WAIT.",
+    "sub": "sign 3 is the quietest",
+    "cap_y": 1100,
+    "char": "w"
+   }
+  },
+  {
+   "say": "Sign three. Your raises shrink, while your work stays the same.",
+   "scene": {
+    "type": "card",
+    "title": "SIGN 3",
+    "sub": "smaller raises, same work",
+    "card": {
+     "kind": "pill",
+     "pill": [
+      "Same work",
+      "Smaller raise"
+     ],
+     "y": 600
+    },
+    "cap_y": 1500,
+    "char": "m",
+    "bg": [
+     27,
+     53,
+     214
+    ],
+    "dark": true,
+    "char_x": 820
+   }
+  },
+  {
+   "say": "So keep your skills current, show your impact in numbers, and keep your network warm.",
+   "scene": {
+    "type": "list",
+    "title": "STAY OFF THE LIST",
+    "items": [
+     "Keep your skills current",
+     "Show your impact in numbers",
+     "Keep your network warm"
+    ],
+    "cap_y": 1300
+   }
+  },
+  {
+   "say": "Seen these signs? Comment which one. Follow HR Insider.",
+   "scene": {
+    "type": "cta",
+    "l1": "SEEN THESE?",
+    "l2": "Comment 1, 2 or 3",
+    "word": "Sign 2",
+    "reply": "Same",
+    "cap_y": 1480
+   }
+  }
+ ]
+}

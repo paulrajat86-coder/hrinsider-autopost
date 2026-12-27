@@ -1,0 +1,135 @@
+{
+ "out": "Day 9 - 71 percent of employers hiring.mp4",
+ "beats": [
+  {
+   "say": "Seventy one percent of Indian employers plan to hire in January. Is your CV ready?",
+   "scene": {
+    "type": "hook",
+    "bg": [
+     255,
+     210,
+     63
+    ],
+    "l1": "71% OF EMPLOYERS",
+    "l2": "ARE HIRING.",
+    "card": {
+     "kind": "stat",
+     "value": "71%",
+     "label": "plan to add staff, Jan to Mar 2027",
+     "sub": "ManpowerGroup survey",
+     "y": 720,
+     "scale": 1.3
+    }
+   }
+  },
+  {
+   "say": "How does India's hiring outlook compare? A or B?",
+   "gap": 1.4,
+   "scene": {
+    "type": "quiz",
+    "q": "INDIA VS THE WORLD?",
+    "timer": true,
+    "cap_y": 1560,
+    "opts": [
+     [
+      "A",
+      "Below global average"
+     ],
+     [
+      "B",
+      "Highest of all countries"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "B. India's outlook is the highest of all countries surveyed.",
+   "scene": {
+    "type": "quiz",
+    "q": "INDIA VS THE WORLD?",
+    "reveal": "B",
+    "stamp": "IT'S B",
+    "cap_y": 1560,
+    "opts": [
+     [
+      "A",
+      "Below global average"
+     ],
+     [
+      "B",
+      "Highest of all countries"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "India's net hiring outlook is sixty two percent. The global average is thirty one.",
+   "scene": {
+    "type": "stat",
+    "title": "INDIA'S HIRING OUTLOOK",
+    "count": [
+     0,
+     62
+    ],
+    "fmt": "{}%",
+    "sub": "global average: 31%",
+    "cap_y": 1180,
+    "src": "ManpowerGroup · 3,000+ employers",
+    "char": "w"
+   }
+  },
+  {
+   "say": "Finance and insurance lead at seventy percent. IT and professional services, fifty seven.",
+   "scene": {
+    "type": "card",
+    "title": "WHO'S HIRING MOST",
+    "sub": "by sector",
+    "card": {
+     "kind": "compare",
+     "cards": [
+      "Finance and insurance",
+      "70%",
+      "IT and prof. services",
+      "57%"
+     ],
+     "y": 600
+    },
+    "cap_y": 1500
+   }
+  },
+  {
+   "say": "But wait. Hiring starts in January. Your CV has to be ready now.",
+   "scene": {
+    "type": "rehook",
+    "word": "WAIT.",
+    "sub": "get ready now",
+    "cap_y": 1100,
+    "char": "m"
+   }
+  },
+  {
+   "say": "Add this year's wins to your resume, refresh your LinkedIn headline, and line up two references.",
+   "scene": {
+    "type": "list",
+    "title": "BEFORE YOU APPLY",
+    "items": [
+     "Add 2026 wins to your CV",
+     "Refresh your LinkedIn headline",
+     "Line up two references"
+    ],
+    "cap_y": 1300
+   }
+  },
+  {
+   "say": "Planning a switch? Comment SWITCH. Follow HR Insider.",
+   "scene": {
+    "type": "cta",
+    "l1": "SWITCHING IN 2027?",
+    "l2": "Comment SWITCH",
+    "word": "SWITCH",
+    "reply": "Same plan",
+    "cap_y": 1480
+   }
+  }
+ ]
+}

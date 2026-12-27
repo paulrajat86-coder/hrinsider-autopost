@@ -1,0 +1,146 @@
+{
+ "out": "Day 10 - Belated ITR last date 31 Dec.mp4",
+ "beats": [
+  {
+   "say": "Missed your tax return? You have till December thirty first.",
+   "scene": {
+    "type": "hook",
+    "bg": [
+     255,
+     210,
+     63
+    ],
+    "l1": "MISSED YOUR ITR?",
+    "l2": "LAST DATE: 31 DEC",
+    "card": {
+     "kind": "calendar",
+     "cal": [
+      "31",
+      "DECEMBER",
+      "belated ITR"
+     ],
+     "y": 720
+    }
+   }
+  },
+  {
+   "say": "Income above five lakh. What's the late fee? A, B, or C?",
+   "gap": 1.4,
+   "scene": {
+    "type": "quiz",
+    "q": "LATE FEE ABOVE ₹5 LAKH?",
+    "timer": true,
+    "cap_y": 1560,
+    "opts": [
+     [
+      "A",
+      "₹1,000"
+     ],
+     [
+      "B",
+      "₹5,000"
+     ],
+     [
+      "C",
+      "No fee"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "B. Five thousand rupees. One thousand if income is up to five lakh.",
+   "scene": {
+    "type": "quiz",
+    "q": "LATE FEE ABOVE ₹5 LAKH?",
+    "reveal": "B",
+    "stamp": "IT'S B",
+    "cap_y": 1560,
+    "opts": [
+     [
+      "A",
+      "₹1,000"
+     ],
+     [
+      "B",
+      "₹5,000"
+     ],
+     [
+      "C",
+      "No fee"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Up to five lakh income, one thousand. Above that, five thousand.",
+   "scene": {
+    "type": "card",
+    "title": "THE LATE FEE",
+    "sub": "for a belated return",
+    "card": {
+     "kind": "compare",
+     "cards": [
+      "Income up to ₹5L",
+      "₹1,000",
+      "Above ₹5L",
+      "₹5,000"
+     ],
+     "y": 600
+    },
+    "cap_y": 1500
+   }
+  },
+  {
+   "say": "But wait. Filed with a mistake? Revise it by the thirty first too.",
+   "scene": {
+    "type": "rehook",
+    "word": "WAIT.",
+    "sub": "revise by 31 Dec too",
+    "cap_y": 1100,
+    "char": "m"
+   }
+  },
+  {
+   "say": "After that, a revised return carries a fee of up to five thousand rupees.",
+   "scene": {
+    "type": "card",
+    "title": "AFTER 31 DEC",
+    "sub": "revising costs more",
+    "card": {
+     "kind": "pill",
+     "pill": [
+      "From 1 Jan",
+      "Fee up to ₹5,000"
+     ],
+     "y": 600
+    },
+    "cap_y": 1500,
+    "char": "w"
+   }
+  },
+  {
+   "say": "Download your AIS, match the TDS with your Form sixteen, then file and e-verify.",
+   "scene": {
+    "type": "list",
+    "title": "DO THIS NOW",
+    "items": [
+     "Download AIS and Form 26AS",
+     "Match TDS with Form 16",
+     "File, then e-verify in 30 days"
+    ],
+    "cap_y": 1300
+   }
+  },
+  {
+   "say": "Tag a friend who hasn't filed yet. Follow HR Insider.",
+   "scene": {
+    "type": "cta",
+    "l1": "FILED YET?",
+    "l2": "Tag a friend who hasn't",
+    "word": "Filed!",
+    "reply": "Doing it today",
+    "cap_y": 1480
+   }
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "out": "Day 31 - Tax dates before March 31.mp4",
+ "beats": [
+  {
+   "say": "Three tax dates before March thirty first. Miss one and it costs you.",
+   "scene": {
+    "type": "hook",
+    "bg": [
+     14,
+     14,
+     18
+    ],
+    "dark": true,
+    "l1": "3 TAX DATES",
+    "l2": "BEFORE 31 MARCH",
+    "c2": [
+     255,
+     210,
+     63
+    ],
+    "card": {
+     "kind": "calendar",
+     "cal": [
+      "31",
+      "MARCH",
+      "last date"
+     ],
+     "y": 720
+    },
+    "char": "m"
+   }
+  },
+  {
+   "say": "When's the last advance tax instalment? A or B?",
+   "gap": 1.4,
+   "scene": {
+    "type": "quiz",
+    "q": "LAST ADVANCE TAX DATE?",
+    "timer": true,
+    "cap_y": 1560,
+    "opts": [
+     [
+      "A",
+      "15 March"
+     ],
+     [
+      "B",
+      "31 March"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "A. March fifteenth, if you owe ten thousand or more beyond TDS.",
+   "scene": {
+    "type": "quiz",
+    "q": "LAST ADVANCE TAX DATE?",
+    "reveal": "A",
+    "stamp": "IT'S A",
+    "cap_y": 1560,
+    "opts": [
+     [
+      "A",
+      "15 March"
+     ],
+     [
+      "B",
+      "31 March"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "One. March fifteenth. Advance tax, if you owe ten thousand or more beyond TDS.",
+   "scene": {
+    "type": "card",
+    "title": "1. 15 MARCH",
+    "sub": "advance tax",
+    "card": {
+     "kind": "calendar",
+     "cal": [
+      "15",
+      "MARCH",
+      "advance tax"
+     ],
+     "y": 600
+    },
+    "cap_y": 1500,
+    "char": "m"
+   }
+  },
+  {
+   "say": "Two. March thirty first. Last date to revise your return. A fee applies.",
+   "scene": {
+    "type": "card",
+    "title": "2. 31 MARCH",
+    "sub": "revised return",
+    "card": {
+     "kind": "pill",
+     "pill": [
+      "Revise ITR",
+      "Fee applies"
+     ],
+     "y": 600
+    },
+    "cap_y": 1500,
+    "char": "w",
+    "char_x": 860,
+    "bg": [
+     255,
+     210,
+     63
+    ]
+   }
+  },
+  {
+   "say": "But wait. Number three is for the old regime.",
+   "scene": {
+    "type": "rehook",
+    "word": "WAIT.",
+    "sub": "#3: old regime",
+    "cap_y": 1100,
+    "char": "m"
+   }
+  },
+  {
+   "say": "Three. Tax-saving investments must be made by March thirty first.",
+   "scene": {
+    "type": "card",
+    "title": "3. 31 MARCH",
+    "sub": "tax-saving investments",
+    "card": {
+     "kind": "pill",
+     "pill": [
+      "Invest by 31 Mar",
+      "Counts this year"
+     ],
+     "y": 600
+    },
+    "cap_y": 1500,
+    "char": "m"
+   }
+  },
+  {
+   "say": "Save this and set reminders. Follow HR Insider.",
+   "scene": {
+    "type": "cta",
+    "l1": "SET REMINDERS",
+    "l2": "save this now",
+    "word": "Saved",
+    "reply": "Reminder set",
+    "cap_y": 1480
+   }
+  }
+ ]
+}

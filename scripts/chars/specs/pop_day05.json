@@ -1,0 +1,176 @@
+{
+ "out": "Day 5 - Your in-hand may drop, legally.mp4",
+ "beats": [
+  {
+   "say": "Your in-hand salary may drop. And it's completely legal.",
+   "scene": {
+    "type": "hook",
+    "bg": [
+     255,
+     210,
+     63
+    ],
+    "l1": "YOUR IN-HAND SALARY",
+    "l2": "MAY DROP. LEGALLY.",
+    "card": {
+     "kind": "compare",
+     "cards": [
+      "PF + gratuity",
+      "Go up",
+      "Monthly in-hand",
+      "May dip"
+     ],
+     "y": 700
+    }
+   }
+  },
+  {
+   "say": "Guess why. A, B, or C?",
+   "gap": 1.4,
+   "scene": {
+    "type": "quiz",
+    "q": "GUESS WHY?",
+    "timer": true,
+    "cap_y": 1560,
+    "opts": [
+     [
+      "A",
+      "New tax slabs"
+     ],
+     [
+      "B",
+      "New labour codes"
+     ],
+     [
+      "C",
+      "Company cost cutting"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "B. The new labour codes changed how your salary is counted.",
+   "scene": {
+    "type": "quiz",
+    "q": "GUESS WHY?",
+    "reveal": "B",
+    "stamp": "IT'S B",
+    "cap_y": 1560,
+    "opts": [
+     [
+      "A",
+      "New tax slabs"
+     ],
+     [
+      "B",
+      "New labour codes"
+     ],
+     [
+      "C",
+      "Company cost cutting"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Allowances can't be more than fifty percent of your pay.",
+   "scene": {
+    "type": "stat",
+    "title": "ALLOWANCES CAPPED AT",
+    "count": [
+     0,
+     50
+    ],
+    "fmt": "{}%",
+    "sub": "of your total pay",
+    "src": "Code on Wages, 2019",
+    "cap_y": 1180
+   }
+  },
+  {
+   "say": "Anything above that counts as wages. So more goes into PF and gratuity.",
+   "scene": {
+    "type": "card",
+    "title": "THE EXCESS",
+    "sub": "counts as wages",
+    "card": {
+     "kind": "doc",
+     "title": "Salary structure (example)",
+     "rows": [
+      [
+       "Basic + DA",
+       "₹30,000"
+      ],
+      [
+       "Allowances",
+       "₹50,000"
+      ],
+      [
+       "Counted as wages",
+       "₹40,000"
+      ]
+     ],
+     "hi": 2,
+     "y": 560
+    },
+    "char": "m",
+    "cap_y": 1500
+   }
+  },
+  {
+   "say": "But wait. There's good news too.",
+   "scene": {
+    "type": "rehook",
+    "word": "WAIT.",
+    "sub": "there's good news too",
+    "cap_y": 1100,
+    "char": "m"
+   }
+  },
+  {
+   "say": "Fixed-term employees now get gratuity after just one year. Not five.",
+   "scene": {
+    "type": "stat",
+    "bg": [
+     14,
+     14,
+     18
+    ],
+    "title": "GRATUITY FOR FIXED-TERM",
+    "count": [
+     5,
+     1
+    ],
+    "fmt": "{} YEAR",
+    "sub": "of service, down from 5 years",
+    "src": "Code on Social Security, 2020",
+    "char": "w",
+    "cap_y": 1180
+   }
+  },
+  {
+   "say": "Check these three lines on your next payslip.",
+   "scene": {
+    "type": "list",
+    "title": "CHECK YOUR PAYSLIP",
+    "items": [
+     "Basic + DA share of pay",
+     "PF deduction",
+     "Net take-home"
+    ],
+    "cap_y": 1300
+   }
+  },
+  {
+   "say": "Did your in-hand change? Comment yes or no, and share this with a colleague. Follow HR Insider.",
+   "scene": {
+    "type": "cta",
+    "l1": "DID YOURS CHANGE?",
+    "l2": "Share with a colleague",
+    "word": "Yes, PF went up",
+    "reply": "Mine too",
+    "cap_y": 1480
+   }
+  }
+ ]
+}

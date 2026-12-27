@@ -1,0 +1,158 @@
+{
+ "out": "Day 27 - EPF interest 8.25 percent.mp4",
+ "beats": [
+  {
+   "say": "Your PF interest has been credited. Did you check it?",
+   "scene": {
+    "type": "hook",
+    "bg": [
+     27,
+     53,
+     214
+    ],
+    "dark": true,
+    "l1": "PF INTEREST IS IN.",
+    "l2": "DID YOU CHECK?",
+    "c2": [
+     255,
+     210,
+     63
+    ],
+    "card": {
+     "kind": "stat",
+     "value": "8.25%",
+     "label": "EPF interest, FY 2025-26",
+     "sub": "credited",
+     "y": 720,
+     "scale": 1.3
+    },
+    "char": "m"
+   }
+  },
+  {
+   "say": "Is eight point two five new? A or B?",
+   "gap": 1.4,
+   "scene": {
+    "type": "quiz",
+    "q": "SAME RATE FOR HOW LONG?",
+    "timer": true,
+    "cap_y": 1560,
+    "opts": [
+     [
+      "A",
+      "First year"
+     ],
+     [
+      "B",
+      "Third year running"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "B. Same rate, for the third year in a row.",
+   "scene": {
+    "type": "quiz",
+    "q": "SAME RATE FOR HOW LONG?",
+    "reveal": "B",
+    "stamp": "IT'S B",
+    "cap_y": 1560,
+    "opts": [
+     [
+      "A",
+      "First year"
+     ],
+     [
+      "B",
+      "Third year running"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Eight point two five percent, for twenty twenty five twenty six.",
+   "scene": {
+    "type": "stat",
+    "title": "EPF INTEREST",
+    "count": [
+     0,
+     8.25
+    ],
+    "fmt": "{}%",
+    "sub": "FY 2025-26, credited",
+    "cap_y": 1180,
+    "src": "EPFO",
+    "dec": 2,
+    "char": "w"
+   }
+  },
+  {
+   "say": "But wait. Missing deposits are common. Check yours.",
+   "scene": {
+    "type": "rehook",
+    "word": "WAIT.",
+    "sub": "check for missing months",
+    "cap_y": 1100,
+    "char": "m"
+   }
+  },
+  {
+   "say": "Log in to the EPFO passbook, check each employer's deposits, and match them with your payslips.",
+   "scene": {
+    "type": "list",
+    "title": "CHECK IN 2 MINUTES",
+    "items": [
+     "Log in to the EPFO passbook",
+     "Check each employer's deposits",
+     "Match with your payslips"
+    ],
+    "cap_y": 1300
+   }
+  },
+  {
+   "say": "Missing a month? Ask HR in writing. List the months.",
+   "scene": {
+    "type": "title",
+    "lines": [
+     [
+      "MISSING A MONTH?",
+      [
+       255,
+       255,
+       255
+      ]
+     ],
+     [
+      "ASK HR, IN WRITING.",
+      [
+       255,
+       210,
+       63
+      ]
+     ]
+    ],
+    "bg": [
+     14,
+     14,
+     18
+    ],
+    "y": 480,
+    "size": 120,
+    "char": "m",
+    "char_scale": 0.7,
+    "cap_y": 1000
+   }
+  },
+  {
+   "say": "Checked yours? Comment done. Follow HR Insider.",
+   "scene": {
+    "type": "cta",
+    "l1": "CHECKED?",
+    "l2": "Comment DONE",
+    "word": "DONE",
+    "reply": "All there",
+    "cap_y": 1480
+   }
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "out": "22 Dec 7.28 PM - Sign 1 you're being pushed out.mp4",
+ "beats": [
+  {
+   "say": "If your manager says this, you may be on your way out.",
+   "scene": {
+    "type": "hook",
+    "bg": [
+     27,
+     53,
+     214
+    ],
+    "dark": true,
+    "l1": "IF YOUR MANAGER SAYS",
+    "l2": "THIS, WATCH OUT",
+    "c2": [
+     255,
+     210,
+     63
+    ],
+    "card": {
+     "kind": "bubble",
+     "from": "Manager",
+     "text": "Let's take this project off your plate for now.",
+     "who": "w",
+     "y": 720
+    }
+   }
+  },
+  {
+   "say": "What does it really mean? A or B?",
+   "gap": 1.4,
+   "scene": {
+    "type": "quiz",
+    "q": "WHAT DOES IT MEAN?",
+    "timer": true,
+    "cap_y": 1560,
+    "opts": [
+     [
+      "A",
+      "They want you to rest"
+     ],
+     [
+      "B",
+      "They're moving you out"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Often B. Your best work is being moved away from you.",
+   "scene": {
+    "type": "quiz",
+    "q": "WHAT DOES IT MEAN?",
+    "reveal": "B",
+    "stamp": "IT'S B",
+    "cap_y": 1560,
+    "opts": [
+     [
+      "A",
+      "They want you to rest"
+     ],
+     [
+      "B",
+      "They're moving you out"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "First, your best projects go to someone else.",
+   "scene": {
+    "type": "card",
+    "title": "SIGN 1",
+    "sub": "your best work moves",
+    "card": {
+     "kind": "pill",
+     "pill": [
+      "Your project",
+      "Given away"
+     ],
+     "y": 600
+    },
+    "cap_y": 1500,
+    "char": "m"
+   }
+  },
+  {
+   "say": "Then the invites stop. You're not in the weekly review any more.",
+   "scene": {
+    "type": "card",
+    "title": "SIGN 2",
+    "sub": "meetings vanish",
+    "card": {
+     "kind": "pill",
+     "pill": [
+      "Weekly review",
+      "Not invited"
+     ],
+     "y": 600
+    },
+    "cap_y": 1500,
+    "char": "m",
+    "bg": [
+     255,
+     210,
+     63
+    ],
+    "char_x": 860
+   }
+  },
+  {
+   "say": "But wait. Don't panic. Get clarity first.",
+   "scene": {
+    "type": "rehook",
+    "word": "WAIT.",
+    "sub": "get clarity first",
+    "cap_y": 1100,
+    "char": "w"
+   }
+  },
+  {
+   "say": "Ask your manager directly, in writing. Save proof of your work. And update your resume quietly.",
+   "scene": {
+    "type": "list",
+    "title": "PROTECT YOURSELF",
+    "items": [
+     "Ask your manager, in writing",
+     "Save proof of your work",
+     "Update your resume quietly"
+    ],
+    "cap_y": 1300
+   }
+  },
+  {
+   "say": "Has this happened to you? Comment yes or no. Follow HR Insider.",
+   "scene": {
+    "type": "cta",
+    "l1": "SEEN THIS?",
+    "l2": "Comment yes or no",
+    "word": "Yes, last month",
+    "reply": "Same here",
+    "cap_y": 1480
+   }
+  }
+ ]
+}

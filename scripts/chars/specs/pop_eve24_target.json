@@ -1,0 +1,147 @@
+{
+ "out": "24 Dec 7.28 PM - The impossible target trap.mp4",
+ "beats": [
+  {
+   "say": "Target up forty percent, same team, same budget? It may be a trap.",
+   "scene": {
+    "type": "hook",
+    "bg": [
+     27,
+     53,
+     214
+    ],
+    "dark": true,
+    "l1": "TARGET UP 40%?",
+    "l2": "IT MAY BE A TRAP",
+    "c2": [
+     255,
+     210,
+     63
+    ],
+    "card": {
+     "kind": "bubble",
+     "from": "Manager",
+     "text": "Target is up 40% this year. Same team, same budget.",
+     "who": "w",
+     "y": 720
+    }
+   }
+  },
+  {
+   "say": "What's the trap? A or B?",
+   "gap": 1.4,
+   "scene": {
+    "type": "quiz",
+    "q": "WHAT'S THE TRAP?",
+    "timer": true,
+    "cap_y": 1560,
+    "opts": [
+     [
+      "A",
+      "A chance to shine"
+     ],
+     [
+      "B",
+      "A paper trail"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Often B. A target no one can hit creates a record of failure.",
+   "scene": {
+    "type": "quiz",
+    "q": "WHAT'S THE TRAP?",
+    "reveal": "B",
+    "stamp": "IT'S B",
+    "cap_y": 1560,
+    "opts": [
+     [
+      "A",
+      "A chance to shine"
+     ],
+     [
+      "B",
+      "A paper trail"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Red flag one. A big jump, with no extra people, money or tools.",
+   "scene": {
+    "type": "card",
+    "title": "RED FLAG 1",
+    "sub": "more target, same resources",
+    "card": {
+     "kind": "pill",
+     "pill": [
+      "+40% target",
+      "+0 resources"
+     ],
+     "y": 600
+    },
+    "cap_y": 1500,
+    "char": "m"
+   }
+  },
+  {
+   "say": "Red flag two. Goals no one can measure, like executive presence.",
+   "scene": {
+    "type": "card",
+    "title": "RED FLAG 2",
+    "sub": "goals you can't measure",
+    "card": {
+     "kind": "pill",
+     "pill": [
+      "'Executive presence'",
+      "Not measurable"
+     ],
+     "y": 600
+    },
+    "cap_y": 1500,
+    "char": "m",
+    "bg": [
+     255,
+     210,
+     63
+    ],
+    "char_x": 860
+   }
+  },
+  {
+   "say": "But wait. You can push back, politely.",
+   "scene": {
+    "type": "rehook",
+    "word": "WAIT.",
+    "sub": "you can push back",
+    "cap_y": 1100,
+    "char": "w"
+   }
+  },
+  {
+   "say": "Ask what resources come with it, get the target in writing, and agree how it will be measured.",
+   "scene": {
+    "type": "list",
+    "title": "PUSH BACK, POLITELY",
+    "items": [
+     "Ask what resources come with it",
+     "Get the target in writing",
+     "Agree how it'll be measured"
+    ],
+    "cap_y": 1300
+   }
+  },
+  {
+   "say": "Ever got a target like this? Comment yes. Follow HR Insider.",
+   "scene": {
+    "type": "cta",
+    "l1": "EVER GOT ONE?",
+    "l2": "Comment yes or no",
+    "word": "Yes, this year",
+    "reply": "Me too",
+    "cap_y": 1480
+   }
+  }
+ ]
+}

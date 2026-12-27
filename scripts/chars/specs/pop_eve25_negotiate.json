@@ -1,0 +1,173 @@
+{
+ "out": "25 Dec 7.30 PM - 3 salary negotiation mistakes.mp4",
+ "beats": [
+  {
+   "say": "Stop saying this in salary talks. It costs you money.",
+   "scene": {
+    "type": "hook",
+    "bg": [
+     14,
+     14,
+     18
+    ],
+    "dark": true,
+    "l1": "STOP SAYING THIS",
+    "l2": "IN SALARY TALKS",
+    "c2": [
+     255,
+     210,
+     63
+    ],
+    "card": {
+     "kind": "bubble",
+     "from": "You",
+     "text": "My expected CTC is 12 lakh.",
+     "who": "m",
+     "y": 720
+    },
+    "char": "w",
+    "char_x": 860
+   }
+  },
+  {
+   "say": "What's wrong with it? A, B, or C?",
+   "gap": 1.4,
+   "scene": {
+    "type": "quiz",
+    "q": "WHAT'S WRONG?",
+    "timer": true,
+    "cap_y": 1560,
+    "opts": [
+     [
+      "A",
+      "12 lakh is too low"
+     ],
+     [
+      "B",
+      "You said it first"
+     ],
+     [
+      "C",
+      "Should say in-hand"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "B. You said your number first. Now that's the ceiling.",
+   "scene": {
+    "type": "quiz",
+    "q": "WHAT'S WRONG?",
+    "reveal": "B",
+    "stamp": "IT'S B",
+    "cap_y": 1560,
+    "opts": [
+     [
+      "A",
+      "12 lakh is too low"
+     ],
+     [
+      "B",
+      "You said it first"
+     ],
+     [
+      "C",
+      "Should say in-hand"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Mistake one. Ask for their range first.",
+   "scene": {
+    "type": "card",
+    "title": "1. NUMBER FIRST",
+    "sub": "ask their range",
+    "card": {
+     "kind": "bubble",
+     "from": "You",
+     "text": "What's the budgeted range for this role?",
+     "who": "m",
+     "y": 600
+    },
+    "cap_y": 1500,
+    "char": "m"
+   }
+  },
+  {
+   "say": "Mistake two. Only looking at fixed pay. Check the variable, bonus and notice buyout too.",
+   "scene": {
+    "type": "card",
+    "title": "2. ONLY FIXED PAY",
+    "sub": "check the full offer",
+    "card": {
+     "kind": "doc",
+     "title": "The full offer",
+     "rows": [
+      [
+       "Fixed pay",
+       "Check"
+      ],
+      [
+       "Variable pay",
+       "Check"
+      ],
+      [
+       "Joining bonus",
+       "Check"
+      ]
+     ],
+     "hi": 1,
+     "y": 560
+    },
+    "cap_y": 1500,
+    "char": "m",
+    "bg": [
+     255,
+     210,
+     63
+    ],
+    "char_x": 860
+   }
+  },
+  {
+   "say": "But wait. Mistake three happens on the call.",
+   "scene": {
+    "type": "rehook",
+    "word": "WAIT.",
+    "sub": "#3 happens on the call",
+    "cap_y": 1100,
+    "char": "w"
+   }
+  },
+  {
+   "say": "Mistake three. Saying yes on the call. Ask for it in writing first.",
+   "scene": {
+    "type": "card",
+    "title": "3. YES ON THE CALL",
+    "sub": "get it in writing",
+    "card": {
+     "kind": "pill",
+     "pill": [
+      "'Yes, done!'",
+      "'Send it in writing'"
+     ],
+     "y": 600
+    },
+    "cap_y": 1500,
+    "char": "m"
+   }
+  },
+  {
+   "say": "Which mistake have you made? Comment one, two or three. Follow HR Insider.",
+   "scene": {
+    "type": "cta",
+    "l1": "WHICH ONE DID YOU MAKE?",
+    "l2": "Comment 1, 2 or 3",
+    "word": "Number 1",
+    "reply": "Same",
+    "cap_y": 1480
+   }
+  }
+ ]
+}

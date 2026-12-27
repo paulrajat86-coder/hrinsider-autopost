@@ -1,0 +1,126 @@
+{
+ "out": "Day 28 - EPF wage ceiling 25000.mp4",
+ "beats": [
+  {
+   "say": "Earning under twenty five thousand a month? PF may soon be mandatory for you.",
+   "scene": {
+    "type": "hook",
+    "bg": [
+     255,
+     210,
+     63
+    ],
+    "l1": "EARN UNDER ₹25K?",
+    "l2": "PF IS COMING.",
+    "card": {
+     "kind": "compare",
+     "cards": [
+      "EPF wage ceiling, old",
+      "₹15,000",
+      "New",
+      "₹25,000"
+     ],
+     "y": 720
+    }
+   }
+  },
+  {
+   "say": "How many more workers come under PF? A, B, or C?",
+   "gap": 1.4,
+   "scene": {
+    "type": "quiz",
+    "q": "HOW MANY MORE GET PF COVER?",
+    "timer": true,
+    "cap_y": 1560,
+    "opts": [
+     [
+      "A",
+      "5 lakh"
+     ],
+     [
+      "B",
+      "51 lakh"
+     ],
+     [
+      "C",
+      "5 crore"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "B. About fifty one lakh more workers.",
+   "scene": {
+    "type": "quiz",
+    "q": "HOW MANY MORE GET PF COVER?",
+    "reveal": "B",
+    "stamp": "IT'S B",
+    "cap_y": 1560,
+    "opts": [
+     [
+      "A",
+      "5 lakh"
+     ],
+     [
+      "B",
+      "51 lakh"
+     ],
+     [
+      "C",
+      "5 crore"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "About fifty one lakh more workers come under mandatory PF and pension cover.",
+   "scene": {
+    "type": "stat",
+    "title": "MORE WORKERS COVERED",
+    "count": [
+     0,
+     51
+    ],
+    "fmt": "{} LAKH",
+    "sub": "under PF and pension",
+    "cap_y": 1180,
+    "src": "Union Cabinet, Sept 2026",
+    "char": "w"
+   }
+  },
+  {
+   "say": "But wait. It applies once it's implemented.",
+   "scene": {
+    "type": "rehook",
+    "word": "WAIT.",
+    "sub": "once it's implemented",
+    "cap_y": 1100,
+    "char": "m"
+   }
+  },
+  {
+   "say": "Check PF on your next payslip, activate your UAN, and update your KYC and nominee.",
+   "scene": {
+    "type": "list",
+    "title": "WHAT TO DO",
+    "items": [
+     "Check PF on your payslip",
+     "Activate your UAN",
+     "Update KYC and nominee"
+    ],
+    "cap_y": 1300
+   }
+  },
+  {
+   "say": "Share this with someone it applies to. Follow HR Insider.",
+   "scene": {
+    "type": "cta",
+    "l1": "SHARE THIS",
+    "l2": "with someone it helps",
+    "word": "Shared",
+    "reply": "Sent to my team",
+    "cap_y": 1480
+   }
+  }
+ ]
+}

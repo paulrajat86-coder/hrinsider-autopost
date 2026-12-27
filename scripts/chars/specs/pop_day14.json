@@ -1,0 +1,167 @@
+{
+ "out": "Day 14 - Salary deductions 50 percent cap.mp4",
+ "beats": [
+  {
+   "say": "Big deductions from your salary? There's a legal limit. Fifty percent.",
+   "scene": {
+    "type": "hook",
+    "bg": [
+     255,
+     210,
+     63
+    ],
+    "l1": "BIG DEDUCTIONS?",
+    "l2": "50% IS THE LIMIT.",
+    "card": {
+     "kind": "doc",
+     "title": "Payslip deductions",
+     "rows": [
+      [
+       "Income tax",
+       "Allowed"
+      ],
+      [
+       "PF",
+       "Allowed"
+      ],
+      [
+       "Total",
+       "Max 50%"
+      ]
+     ],
+     "hi": 2,
+     "y": 720,
+     "scale": 1.3
+    }
+   }
+  },
+  {
+   "say": "What's the most that can be deducted in a month? A, B, or C?",
+   "gap": 1.4,
+   "scene": {
+    "type": "quiz",
+    "q": "MAX DEDUCTION IN A MONTH?",
+    "timer": true,
+    "cap_y": 1560,
+    "opts": [
+     [
+      "A",
+      "25% of wages"
+     ],
+     [
+      "B",
+      "50% of wages"
+     ],
+     [
+      "C",
+      "No limit"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "B. Fifty percent of your wages, under the Code on Wages.",
+   "scene": {
+    "type": "quiz",
+    "q": "MAX DEDUCTION IN A MONTH?",
+    "reveal": "B",
+    "stamp": "IT'S B",
+    "cap_y": 1560,
+    "opts": [
+     [
+      "A",
+      "25% of wages"
+     ],
+     [
+      "B",
+      "50% of wages"
+     ],
+     [
+      "C",
+      "No limit"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Total deductions in a wage period can't be more than half your wages.",
+   "scene": {
+    "type": "stat",
+    "title": "MAX DEDUCTIONS",
+    "count": [
+     0,
+     50
+    ],
+    "fmt": "{}%",
+    "sub": "of your wages, per pay period",
+    "cap_y": 1180,
+    "src": "Code on Wages, 2019 · Section 18(3)",
+    "char": "w"
+   }
+  },
+  {
+   "say": "And only deductions the law lists are allowed. Like tax, PF, absence, and loan recovery.",
+   "scene": {
+    "type": "card",
+    "title": "ONLY THESE",
+    "sub": "deductions the law lists",
+    "card": {
+     "kind": "doc",
+     "title": "Allowed deductions (some)",
+     "rows": [
+      [
+       "Income tax, PF",
+       "Yes"
+      ],
+      [
+       "Absence from duty",
+       "Yes"
+      ],
+      [
+       "Advances and loans",
+       "Yes"
+      ]
+     ],
+     "hi": 0,
+     "y": 560
+    },
+    "cap_y": 1500,
+    "char": "m"
+   }
+  },
+  {
+   "say": "But wait. See one that isn't on the list? Ask why.",
+   "scene": {
+    "type": "rehook",
+    "word": "WAIT.",
+    "sub": "ask why, in writing",
+    "cap_y": 1100,
+    "char": "m"
+   }
+  },
+  {
+   "say": "Every month, list each deduction, ask about anything unclear, and keep your payslips.",
+   "scene": {
+    "type": "list",
+    "title": "EVERY MONTH",
+    "items": [
+     "List each deduction",
+     "Ask about anything unclear",
+     "Keep your payslips"
+    ],
+    "cap_y": 1300
+   }
+  },
+  {
+   "say": "Save this, and check your next payslip. Follow HR Insider.",
+   "scene": {
+    "type": "cta",
+    "l1": "CHECK YOUR PAYSLIP",
+    "l2": "Save this for payday",
+    "word": "Checking now",
+    "reply": "Same",
+    "cap_y": 1480
+   }
+  }
+ ]
+}

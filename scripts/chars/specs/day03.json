@@ -1,0 +1,124 @@
+{
+ "out": "Day 3 - Investment proofs in January.mp4",
+ "beats": [
+  {
+   "say": "Every January, HR sends this message. And most people ignore it.",
+   "small": "every january, HR sends",
+   "big": "This message",
+   "scene": {
+    "type": "chat",
+    "from": "HR Payroll",
+    "from_who": "hr",
+    "text": "Reminder: submit your investment proofs this month."
+   }
+  },
+  {
+   "say": "Big mistake, if you're on the old tax regime.",
+   "small": "on the old tax regime?",
+   "big": "Big mistake",
+   "hl": true,
+   "scene": {
+    "type": "dark",
+    "danger": true
+   }
+  },
+  {
+   "say": "No proofs means the deductions you declared get dropped.",
+   "small": "no proofs, so your deductions get",
+   "big": "Dropped",
+   "scene": {
+    "type": "file",
+    "folder": "TAX DECLARATION",
+    "sticky": [
+     "NO",
+     "PROOF"
+    ]
+   }
+  },
+  {
+   "say": "And the extra tax comes out of your salary from January to March.",
+   "small": "the extra tax comes out of your",
+   "big": "Jan-Mar pay",
+   "scene": {
+    "type": "doc",
+    "title": "Payslip · February (example)",
+    "rows": [
+     [
+      "Gross salary",
+      "₹85,000"
+     ],
+     [
+      "Provident fund",
+      "₹1,800"
+     ],
+     [
+      "Income tax (TDS)",
+      "₹14,200"
+     ],
+     [
+      "Net pay",
+      "₹69,000"
+     ]
+    ],
+    "hi": 2
+   }
+  },
+  {
+   "say": "So keep these ready. Rent receipts for HRA, insurance premium receipts, PPF or ELSS statements, and your home loan interest certificate.",
+   "small": "so keep these",
+   "big": "Ready",
+   "scene": {
+    "type": "check",
+    "title": "Proofs HR asks for",
+    "items": [
+     "Rent receipts (HRA)",
+     "Insurance premium receipts",
+     "PPF / ELSS statements",
+     "Home loan interest certificate"
+    ]
+   }
+  },
+  {
+   "say": "On the new regime? Most of these deductions don't apply, so there's little to prove.",
+   "small": "on the new regime?",
+   "big": "Little to prove",
+   "scene": {
+    "type": "compare",
+    "cards": [
+     "Old regime",
+     "Proofs needed",
+     "New regime",
+     "Very few"
+    ]
+   }
+  },
+  {
+   "say": "Missed the deadline anyway? Claim the eligible deductions in your ITR, and get the extra tax back as a refund.",
+   "small": "missed it? claim it in your",
+   "big": "ITR",
+   "scene": {
+    "type": "phone",
+    "pill": [
+     "Missed proofs",
+     "Claim in ITR"
+    ],
+    "notif": [
+     "Income Tax Dept",
+     "Refund credited to your account",
+     "bank"
+    ]
+   }
+  },
+  {
+   "say": "Save this for January, and send it to a colleague on the old regime.",
+   "small": "for january,",
+   "big": "Save this",
+   "hl": true,
+   "scene": {
+    "type": "cta",
+    "word": "Saved for January",
+    "reply": "Sent to a colleague"
+   }
+  }
+ ]
+}

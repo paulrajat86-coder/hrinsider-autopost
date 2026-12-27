@@ -1,0 +1,155 @@
+{
+ "out": "Day 22 - ITR-U fix missed income.mp4",
+ "beats": [
+  {
+   "say": "Forgot to report some income? You can still fix it. For a price.",
+   "scene": {
+    "type": "hook",
+    "bg": [
+     255,
+     210,
+     63
+    ],
+    "l1": "MISSED SOME INCOME?",
+    "l2": "FIX IT WITH ITR-U.",
+    "card": {
+     "kind": "stat",
+     "value": "48 months",
+     "label": "to file an updated return",
+     "sub": "after the assessment year ends",
+     "y": 720,
+     "scale": 1.3
+    }
+   }
+  },
+  {
+   "say": "Can you use ITR-U to claim a refund? A or B?",
+   "gap": 1.4,
+   "scene": {
+    "type": "quiz",
+    "q": "CAN ITR-U GET YOU A REFUND?",
+    "timer": true,
+    "cap_y": 1560,
+    "opts": [
+     [
+      "A",
+      "Yes"
+     ],
+     [
+      "B",
+      "No"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "B. No. It's only for paying tax you missed.",
+   "scene": {
+    "type": "quiz",
+    "q": "CAN ITR-U GET YOU A REFUND?",
+    "reveal": "B",
+    "stamp": "IT'S B",
+    "cap_y": 1560,
+    "opts": [
+     [
+      "A",
+      "Yes"
+     ],
+     [
+      "B",
+      "No"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "The longer you wait, the more extra tax you pay.",
+   "scene": {
+    "type": "card",
+    "title": "THE EXTRA TAX",
+    "sub": "on top of the tax due",
+    "card": {
+     "kind": "doc",
+     "title": "Filed within",
+     "rows": [
+      [
+       "1 year",
+       "25%"
+      ],
+      [
+       "2 years",
+       "50%"
+      ],
+      [
+       "3 years",
+       "60%"
+      ],
+      [
+       "4 years",
+       "70%"
+      ]
+     ],
+     "hi": 0,
+     "y": 560
+    },
+    "cap_y": 1500,
+    "char": "m"
+   }
+  },
+  {
+   "say": "But wait. That's on top of the tax you owe.",
+   "scene": {
+    "type": "rehook",
+    "word": "WAIT.",
+    "sub": "on top of the tax",
+    "cap_y": 1100,
+    "char": "w"
+   }
+  },
+  {
+   "say": "So fix it early. Twenty five percent beats seventy.",
+   "scene": {
+    "type": "title",
+    "lines": [
+     [
+      "FIX IT EARLY.",
+      [
+       255,
+       255,
+       255
+      ]
+     ],
+     [
+      "25% BEATS 70%.",
+      [
+       255,
+       210,
+       63
+      ]
+     ]
+    ],
+    "bg": [
+     14,
+     14,
+     18
+    ],
+    "y": 480,
+    "size": 130,
+    "char": "m",
+    "char_scale": 0.7,
+    "cap_y": 1000
+   }
+  },
+  {
+   "say": "Save this and share it with a friend. Follow HR Insider.",
+   "scene": {
+    "type": "cta",
+    "l1": "SAVE THIS",
+    "l2": "share with a friend",
+    "word": "Saved",
+    "reply": "Didn't know",
+    "cap_y": 1480
+   }
+  }
+ ]
+}

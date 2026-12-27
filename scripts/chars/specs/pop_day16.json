@@ -1,0 +1,140 @@
+{
+ "out": "Day 16 - Salary must be paid by the 7th.mp4",
+ "beats": [
+  {
+   "say": "Salary late again? The law says the seventh is the deadline.",
+   "scene": {
+    "type": "hook",
+    "bg": [
+     255,
+     210,
+     63
+    ],
+    "l1": "SALARY LATE AGAIN?",
+    "l2": "7TH IS THE DEADLINE.",
+    "card": {
+     "kind": "calendar",
+     "cal": [
+      "7",
+      "EVERY MONTH",
+      "salary deadline"
+     ],
+     "y": 720
+    }
+   }
+  },
+  {
+   "say": "Who does it cover? A or B?",
+   "gap": 1.4,
+   "scene": {
+    "type": "quiz",
+    "q": "WHO DOES THE 7TH RULE COVER?",
+    "timer": true,
+    "cap_y": 1560,
+    "opts": [
+     [
+      "A",
+      "Only low earners"
+     ],
+     [
+      "B",
+      "All employees"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "B. All employees, whatever their salary.",
+   "scene": {
+    "type": "quiz",
+    "q": "WHO DOES THE 7TH RULE COVER?",
+    "reveal": "B",
+    "stamp": "IT'S B",
+    "cap_y": 1560,
+    "opts": [
+     [
+      "A",
+      "Only low earners"
+     ],
+     [
+      "B",
+      "All employees"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "The old law applied only up to a wage limit. Now it covers everyone.",
+   "scene": {
+    "type": "card",
+    "title": "NOW IT'S EVERYONE",
+    "sub": "no wage limit",
+    "card": {
+     "kind": "compare",
+     "cards": [
+      "Old law",
+      "Up to a limit",
+      "Code on Wages",
+      "Everyone"
+     ],
+     "y": 600
+    },
+    "cap_y": 1500
+   }
+  },
+  {
+   "say": "But wait. Leaving your job? It's even faster.",
+   "scene": {
+    "type": "rehook",
+    "word": "WAIT.",
+    "sub": "leaving? even faster",
+    "cap_y": 1100,
+    "char": "m"
+   }
+  },
+  {
+   "say": "When you leave, wages due must be paid in two working days.",
+   "scene": {
+    "type": "card",
+    "title": "WHEN YOU LEAVE",
+    "sub": "2 working days",
+    "card": {
+     "kind": "calendar",
+     "cal": [
+      "2",
+      "WORKING DAYS",
+      "final wages"
+     ],
+     "y": 600
+    },
+    "cap_y": 1500,
+    "char": "w",
+    "char_x": 860
+   }
+  },
+  {
+   "say": "If it's late, note the date, email HR politely, and keep your payslips and bank records.",
+   "scene": {
+    "type": "list",
+    "title": "IF IT'S LATE",
+    "items": [
+     "Note the date it arrived",
+     "Email HR, politely",
+     "Keep payslips + bank records"
+    ],
+    "cap_y": 1300
+   }
+  },
+  {
+   "say": "Does your salary arrive on time? Comment yes or no. Follow HR Insider.",
+   "scene": {
+    "type": "cta",
+    "l1": "ON TIME?",
+    "l2": "Comment yes or no",
+    "word": "Always the 10th",
+    "reply": "Same",
+    "cap_y": 1480
+   }
+  }
+ ]
+}

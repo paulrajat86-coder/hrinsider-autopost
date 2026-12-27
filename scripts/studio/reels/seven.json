@@ -1,0 +1,12 @@
+{"out": "Recruiters give your CV 7 seconds.mp4", "speed": 1.12, "tail": 0.7, "lines": [
+ {"say": "Your C V gets seven seconds.", "cap": "~Your CV gets|~7 seconds.", "gap": 0.2},
+ {"say": "Seven point four, to be exact. That's the Ladders eye tracking study.", "cap": "7.4,|to be exact.|That's the Ladders|eye tracking study.", "gap": 0.25},
+ {"say": "So where do the eyes go? An earlier study found six spots.", "cap": "So where|do the eyes go?|An earlier study|found 6 spots."},
+ {"say": "Your name. Your current job. The one before it.", "cap": "Your name.|Your current job.|The one|before it."},
+ {"say": "The dates on both. And your education.", "cap": "The dates|on both.|And your|education.", "gap": 0.3},
+ {"say": "What did badly? Clutter. Two columns. Long sentences.", "cap": "What did badly?|~Clutter.|~Two columns.|~Long sentences.", "gap": 0.25},
+ {"say": "What did well? Clear sections. Bold job titles. Short bullets.", "cap": "What did well?|~Clear sections.|~Bold job titles.|~Short bullets.", "gap": 0.3},
+ {"say": "Now test yours. Show it to a friend, for seven seconds.", "cap": "Now test yours.|Show it|to a friend,|for 7 seconds."},
+ {"say": "Then take it away. Ask what they remember.", "cap": "Then take it away.|Ask what|they remember.", "gap": 0.3},
+ {"say": "If it isn't your job title, fix the top half. Save this. And follow HR Insider.", "cap": "If it isn't|your job title,|fix the top half.|Save this.|And follow|HR Insider."}
+]}

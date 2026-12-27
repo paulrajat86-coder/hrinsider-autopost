@@ -1,0 +1,154 @@
+{
+ "out": "Day 25 - POSH Act rights.mp4",
+ "beats": [
+  {
+   "say": "Harassed at work? You have three months to complain. Here's what the law says.",
+   "scene": {
+    "type": "hook",
+    "bg": [
+     14,
+     14,
+     18
+    ],
+    "dark": true,
+    "l1": "HARASSED AT WORK?",
+    "l2": "3 MONTHS TO ACT.",
+    "c2": [
+     255,
+     210,
+     63
+    ],
+    "card": {
+     "kind": "calendar",
+     "cal": [
+      "3",
+      "MONTHS",
+      "to complain"
+     ],
+     "y": 720
+    },
+    "char": "w"
+   }
+  },
+  {
+   "say": "Which offices must have an Internal Committee? A or B?",
+   "gap": 1.4,
+   "scene": {
+    "type": "quiz",
+    "q": "WHICH OFFICES NEED A COMMITTEE?",
+    "timer": true,
+    "cap_y": 1560,
+    "opts": [
+     [
+      "A",
+      "100+ employees"
+     ],
+     [
+      "B",
+      "10+ employees"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "B. Any office or branch with ten or more employees.",
+   "scene": {
+    "type": "quiz",
+    "q": "WHICH OFFICES NEED A COMMITTEE?",
+    "reveal": "B",
+    "stamp": "IT'S B",
+    "cap_y": 1560,
+    "opts": [
+     [
+      "A",
+      "100+ employees"
+     ],
+     [
+      "B",
+      "10+ employees"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Led by a woman, with an external member.",
+   "scene": {
+    "type": "card",
+    "title": "INTERNAL COMMITTEE",
+    "sub": "10+ employees",
+    "card": {
+     "kind": "doc",
+     "title": "POSH Act, 2013",
+     "rows": [
+      [
+       "Committee",
+       "10+ staff"
+      ],
+      [
+       "Led by",
+       "A woman"
+      ],
+      [
+       "Includes",
+       "External member"
+      ]
+     ],
+     "hi": 0,
+     "y": 560
+    },
+    "cap_y": 1500,
+    "char": "w"
+   }
+  },
+  {
+   "say": "Complain in writing within three months. The inquiry must finish in ninety days.",
+   "scene": {
+    "type": "stat",
+    "title": "INQUIRY DONE IN",
+    "count": [
+     0,
+     90
+    ],
+    "fmt": "{} DAYS",
+    "sub": "after the complaint",
+    "cap_y": 1180,
+    "src": "POSH Act, 2013",
+    "char": "w"
+   }
+  },
+  {
+   "say": "But wait. Proof matters. Start keeping it now.",
+   "scene": {
+    "type": "rehook",
+    "word": "WAIT.",
+    "sub": "keep proof now",
+    "cap_y": 1100,
+    "char": "m"
+   }
+  },
+  {
+   "say": "Write down dates and details, save messages and emails, and complain in writing.",
+   "scene": {
+    "type": "list",
+    "title": "IF IT HAPPENS",
+    "items": [
+     "Write down dates + details",
+     "Save messages and emails",
+     "Complain in writing"
+    ],
+    "cap_y": 1300
+   }
+  },
+  {
+   "say": "Share this. Someone may need it. Follow HR Insider.",
+   "scene": {
+    "type": "cta",
+    "l1": "SHARE THIS",
+    "l2": "someone may need it",
+    "word": "Shared",
+    "reply": "Thank you",
+    "cap_y": 1480
+   }
+  }
+ ]
+}
