@@ -1,0 +1,11 @@
+{"out": "2027 salary hike by sector.mp4", "speed": 1.12, "tail": 0.7, "lines": [
+ {"say": "Your twenty twenty seven hike. Six point six percent, or ten? It depends on your sector.", "cap": "~Your 2027 hike.|~6.6% or|~10.1%?|It depends on|your sector.", "gap": 0.3},
+ {"say": "Aon asked over twelve hundred companies in India.", "cap": "Aon asked|over 1,200 companies|in India.", "gap": 0.3},
+ {"say": "The average planned hike? Nine point one percent.", "cap": "The average|planned hike?|~9.1 percent.", "gap": 0.3},
+ {"say": "NBFCs plan about ten. Tech services, just six point six.", "cap": "NBFCs plan|about 10%.|Tech services,|just 6.6%.", "gap": 0.3},
+ {"say": "But wait. Many budgets are set before your appraisal meeting.", "cap": "~But wait.|Many budgets are|set before your|appraisal meeting.", "gap": 0.3},
+ {"say": "So one. List your wins, with numbers.", "cap": "So one.|List your wins,|with numbers.", "gap": 0.25},
+ {"say": "Two. Check your market salary.", "cap": "Two.|Check your|market salary.", "gap": 0.25},
+ {"say": "Three. Talk to your manager early.", "cap": "Three.|Talk to your|manager early.", "gap": 0.3},
+ {"say": "What hike are you expecting? Comment your sector and your number. And follow HR Insider.", "cap": "What hike are|you expecting?|Comment your sector|and your number.|And follow|HR Insider."}
+]}
