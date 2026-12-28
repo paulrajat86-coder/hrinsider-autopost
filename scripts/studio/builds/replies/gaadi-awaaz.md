@@ -17,4 +17,6 @@ Real recordings from freesound.org (preview quality). The cause is what the reco
 | s6 | 170249, EnduringAutomotive, CC BY 3.0: worn idler pulley, heard through a stethoscope, noise reduced | Lagataar kir-kir ki awaaz aa rahi hai, belt ki pulley ya bearing mein gadbad lagti hai, lekin pakka nahi. / Mechanic se drive belt, tensioner, idler pulley aur alternator ki bearing check karwao. | right |
 | s7 | 494321, stib, CC0: disc brakes lightly dragging | Dhaatu ki khanak aur khat-khat se koi ghoomta hua part dheela ya ghisa lagta hai, lekin pakka nahi. / Mechanic se pulley, bearing aur belt tensioner mein dheelapan aur ghisavat check karwao. | wrong: brakes not named |
 
-Score: of the 6 sounds with a known problem, 3 right and 3 wrong. Both brake sounds were missed. Not tested: a normal phone recording, an Indian bike, the ChatGPT app.
+Corrected score after the audit, 28 Dec: only car recordings with a stated cause count, and an answer is right only if it names the faulty part. That leaves s6 (right), s1 (wrong) and s3 (wrong): **1 of 3**. Not scored: s4 (no cause stated), s5 and s7 (bicycles), s2 (motorcycle, condition not stated). The marks in the table above are the first, looser ones; don't use them.
+
+s6 was recorded with a mechanic's stethoscope and cleaned, so a phone won't sound like that. Not tested: a normal phone recording, an Indian bike, the ChatGPT app.
