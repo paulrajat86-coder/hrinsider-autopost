@@ -111,6 +111,12 @@ for bar in range(int(total // 2) + 1):
         if s in (0, 3, 6, 8, 11, 14): add(pluck(hz(root + tri[(s * 3 + bar) % 4]) * 2), t, .13)
 mu *= .5 + .5 * duck; mu = mu / np.abs(mu).max() * .8
 for a, b, g in spec.get("fx_dip", []): i, j, r = int(a * SR), int(b * SR), int(.04 * SR); fx[i:j] *= np.interp(np.arange(j - i), [0, r, j - i - r, j - i], [1, g, g, 1])   # quieter effects under a line: [from, to, level]
+said = json.load(open(f"{W}/times.json"))["lines"]
+for c in spec.get("clips", []):   # a real recording after a line: only trimmed and levelled, and nothing else sounds while it plays
+    x = np.frombuffer(subprocess.run(["ffmpeg", "-loglevel", "error", "-ss", str(c["from"]), "-t", str(c["dur"]), "-i", f"{HERE}/{c['file']}", "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"], capture_output=True, check=True).stdout, np.float32).astype(float)
+    x *= .16 / np.sqrt((x ** 2).mean()); x *= min(1, .8 / np.abs(x).max()); i, n = int((said[c["after"]]["b"] + c["wait"]) * SR), int(.02 * SR); x[:n] *= np.linspace(0, 1, n); x[-n:] *= np.linspace(1, 0, n)
+    for y in (fx, mu): y[i - 2400:i] *= np.linspace(1, 0, 2400); y[i:i + len(x)] = 0; y[i + len(x):i + len(x) + 2400] *= np.linspace(0, 1, 2400)
+    fx[i:i + len(x)] = x
 sf.write(f"{W}/fx.wav", fx.astype(np.float32), SR); sf.write(f"{W}/mu.wav", mu.astype(np.float32), SR)
 f = ("[1:a]aresample=48000,loudnorm=I=-16:TP=-2,aresample=48000,asplit[v][k];[2:a]volume=.75[f];[3:a]volume=.4[m0];[m0][k]sidechaincompress=threshold=.03:ratio=4:release=220[m];"
      f"[v][f][m]amix=inputs=3:normalize=0,alimiter=limit=0.8:level=0,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000,afade=t=out:st={total-0.3:.2f}:d=0.3[a]")
