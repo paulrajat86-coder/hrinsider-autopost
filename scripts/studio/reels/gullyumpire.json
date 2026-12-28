@@ -1,0 +1,222 @@
+{
+ "out": "AI bana gully cricket ka umpire.mp4",
+ "beat": "folk",
+ "tempo": 1.27,
+ "maxgap": 0.12,
+ "lead": 0.9,
+ "tail": 2.0,
+ "takes": "work/gullyumpire/el",
+ "lines": [
+  {
+   "src": "c",
+   "from": 0.05,
+   "to": 0.72,
+   "who": "chicha",
+   "cap": "~Ouuut!",
+   "at": [
+    0.162
+   ],
+   "gap": 0.3
+  },
+  {
+   "src": "s",
+   "from": 0.05,
+   "to": 1.88,
+   "who": "sameer",
+   "cap": "Out kaiku?|Bat mera hai!",
+   "at": [
+    0.159,
+    0.362,
+    1.042,
+    1.362,
+    1.642
+   ],
+   "gap": 0.12
+  },
+  {
+   "src": "c",
+   "from": 1.1,
+   "to": 3.04,
+   "who": "chicha",
+   "cap": "Bat tera hai,|rule nai!",
+   "at": [
+    1.202,
+    1.602,
+    1.922,
+    2.402,
+    2.722
+   ],
+   "gap": 0.4
+  },
+  {
+   "src": "c",
+   "from": 3.36,
+   "to": 6.84,
+   "who": "chicha",
+   "cap": "Ruko! AI ku|umpire banate.|Video-ich dikha dete!",
+   "at": [
+    3.43,
+    4.082,
+    4.402,
+    4.535,
+    4.882,
+    5.602,
+    6.029,
+    6.282
+   ],
+   "gap": 0.15
+  },
+  {
+   "src": "c",
+   "from": 6.9,
+   "to": 9.58,
+   "who": "chicha",
+   "cap": "Naya AI hai.|Video khud dekhta!",
+   "at": [
+    7.042,
+    7.442,
+    7.762,
+    8.322,
+    8.722,
+    8.922
+   ],
+   "gap": 1.0
+  },
+  {
+   "src": "s",
+   "from": 2.06,
+   "to": 5.55,
+   "who": "sameer",
+   "cap": "Dekho!|Bat line ke andar hai!|Jeet gaya main!",
+   "at": [
+    2.235,
+    2.882,
+    3.202,
+    3.442,
+    3.682,
+    4.002,
+    4.482,
+    4.762,
+    5.042
+   ],
+   "gap": 0.75
+  },
+  {
+   "src": "a",
+   "from": 0.05,
+   "to": 6.55,
+   "who": "ai",
+   "cap": "~OUT! Jab bails udi, tab bat crease ke andar tha, lekin hawa mein tha, zameen par nahi.",
+   "at": [
+    0.159,
+    0.962,
+    1.202,
+    1.522,
+    2.162,
+    2.402,
+    2.722,
+    3.042,
+    3.242,
+    3.602,
+    4.162,
+    4.562,
+    4.882,
+    5.042,
+    5.602,
+    5.922,
+    6.082
+   ],
+   "gap": 0.95
+  },
+  {
+   "src": "c",
+   "from": 9.63,
+   "to": 12.26,
+   "who": "chicha",
+   "cap": "Bat bhi hawa mein,|tum bhi hawa mein!",
+   "at": [
+    10.066,
+    10.322,
+    10.482,
+    10.762,
+    11.122,
+    11.362,
+    11.522,
+    11.842
+   ],
+   "gap": 0.7
+  },
+  {
+   "src": "c",
+   "from": 12.28,
+   "to": 16.12,
+   "who": "chicha",
+   "cap": "Hamare aath test video dikhaye,|aathon ka faisla sahi!",
+   "at": [
+    12.475,
+    13.042,
+    13.322,
+    13.602,
+    13.882,
+    14.642,
+    14.962,
+    15.122,
+    15.602
+   ],
+   "gap": 1.2
+  },
+  {
+   "src": "s",
+   "from": 5.62,
+   "to": 8.95,
+   "who": "sameer",
+   "cap": "Theek hai!|Bat mera, ball meri,|phone bhi mera!",
+   "at": [
+    5.685,
+    5.965,
+    6.485,
+    6.805,
+    7.365,
+    7.605,
+    8.165,
+    8.405,
+    8.565
+   ],
+   "gap": 0.15
+  },
+  {
+   "src": "c",
+   "from": 16.18,
+   "to": 18.78,
+   "who": "chicha",
+   "cap": "Arey miyan!|Umpire ku kaiku le jaare?!",
+   "at": [
+    16.251,
+    16.491,
+    17.131,
+    17.531,
+    17.691,
+    18.011,
+    18.171
+   ],
+   "gap": 0.35
+  },
+  {
+   "src": "c",
+   "from": 18.8,
+   "to": 21.6,
+   "who": "chicha",
+   "cap": "~Roz naya AI dikhaate hum. Follow karo!",
+   "at": [
+    18.975,
+    19.295,
+    19.695,
+    19.935,
+    20.415,
+    20.895,
+    21.135
+   ],
+   "gap": 0
+  }
+ ]
+}

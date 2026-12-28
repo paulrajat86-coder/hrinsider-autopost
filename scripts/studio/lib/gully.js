@@ -22,22 +22,26 @@ export function gully(cafe) {
   const wood = std('#F0D29A', { roughness: .5 }), stumps = [-.1, 0, .1].map(z => { const g = grp(mk(cyl(.019, .019, .71, 16), wood, 0, .355, 0)); g.position.set(STUMPS, 0, z); s.add(g); return g; }), bails = [-.05, .05].map(z => { const m = mk(cyl(.013, .013, .1, 10), std('#D8261C'), STUMPS, .722, z, PI / 2); s.add(m); return m; });
   const ball = mk(new THREE.SphereGeometry(.05, 24, 18), std('#C9E23C', { roughness: .8 })); s.add(ball);
   // the batter
-  const man = actor(cafe, { shirt: '#F0521F', hair: '#1A1210' }), lean = grp(man); s.add(lean); man.children.filter(o => o.isMesh && o.position.y < .3 && o.position.y > 0).forEach(o => { o.visible = false; });
-  const cloth = std('#33405E', { roughness: .9 }), shoe = std('#FFFFFF'), legs = [-1, 1].map(q => { const u = grp(mk(new THREE.CapsuleGeometry(.09, .26, 6, 14), cloth, 0, -.18, 0)), l = grp(mk(new THREE.CapsuleGeometry(.075, .26, 6, 14), cloth, 0, -.17, 0), mk(box(.15, .1, .28, .04), shoe, 0, -.36, .06)); l.position.y = -.34; u.add(l); u.position.set(q * .13, .76, 0); man.add(u); return [u, l]; });
-  const bat = grp(mk(box(.11, .58, .045, .018), std('#E9C48C', { roughness: .5 }), 0, .29, 0), mk(cyl(.017, .017, .3, 12), std('#2447FF'), 0, .73, 0)); s.add(bat);   // origin: the toe of the bat
+  const cloth = std('#33405E', { roughness: .9 }), shoe = std('#FFFFFF');
+  // a person whose legs can run
+  const runner = o => { const man = actor(cafe, o); man.children.filter(o => o.isMesh && o.position.y < .3 && o.position.y > 0).forEach(o => { o.visible = false; }); const legs = [-1, 1].map(q => { const u = grp(mk(new THREE.CapsuleGeometry(.09, .26, 6, 14), cloth, 0, -.18, 0)), l = grp(mk(new THREE.CapsuleGeometry(.075, .26, 6, 14), cloth, 0, -.17, 0), mk(box(.15, .1, .28, .04), shoe, 0, -.36, .06)); l.position.y = -.34; u.add(l); u.position.set(q * .13, .76, 0); man.add(u); return [u, l]; }); man.legs = f => legs.forEach(([u, l], i) => { [u.rotation.x, l.rotation.x] = f(i); }); return man; };
+  const man = runner({ shirt: '#F0521F', hair: '#1A1210' }), lean = grp(man); s.add(lean);
+  const makeBat = () => grp(mk(box(.11, .58, .045, .018), std('#E9C48C', { roughness: .5 }), 0, .29, 0), mk(cyl(.017, .017, .3, 12), std('#2447FF'), 0, .73, 0)), bat = makeBat(); s.add(bat);   // origin: the toe of the bat
   const state = (t, c) => {
     const past = t - c.line, d = past < 0 ? past * SPEED : 1.5 * (1 - Math.exp(-past * SPEED / 1.5)), tip = CREASE + d, up = c.air ? .3 * (1 - prog(t, c.land - .12, .12)) : 0; return { tip, up, d };
   };
-  return { scene: s, state, draw(t, c, cam) {
+  const G = { scene: s, state, man, lean, bat, makeBat, runner, fans, stumps, bails, ball, line, pose(t, c) {
     const { tip, up } = state(t, c), k = tip / .62;
     bat.position.set(tip, .012 + up, .02); bat.rotation.set(0, 0, 1.12); const hand = V(0, .8, 0).applyEuler(bat.rotation).add(bat.position);
     lean.position.set(hand.x - .52, -.1 + .03 * Math.abs(Math.sin(k * PI)), 0); lean.rotation.set(0, PI / 2, 0); man.rotation.x = .52; lean.updateMatrixWorld(true);
-    const p = man.worldToLocal(hand.clone()); man.reach(0, p.clone().add(V(-.02, 0, 0))); man.reach(1, p.clone().add(V(.02, .05, -.02))); legs.forEach(([u, l], i) => { const a = Math.sin(k * PI + i * PI); u.rotation.x = -.35 - .8 * a; l.rotation.x = .5 + .6 * Math.max(0, -a); }); man.say(t, t > c.wicket);
+    const p = man.worldToLocal(hand.clone()); man.reach(0, p.clone().add(V(-.02, 0, 0))); man.reach(1, p.clone().add(V(.02, .05, -.02))); man.legs(i => { const a = Math.sin(k * PI + i * PI); return [-.35 - .8 * a, .5 + .6 * Math.max(0, -a)]; }); man.say(t, t > c.wicket);
     const Y = c.miss ? .98 : .5, u = t - c.wicket, from = V(5.4, 1.5, .9), to = V(STUMPS + .06, Y, .04); if (u < 0 || c.miss) ball.position.copy(from).addScaledVector(to.clone().sub(from), 1 + u / .42).setY(lerp(from.y, to.y, clamp(1 + u / .42)) + (u > 0 ? -.8 * u : 0)); else ball.position.set(STUMPS + .06 + u * 1.1, Math.max(.05, .5 + .9 * u - 4.9 * u * u), .04 + .9 * u);
     const hit = !c.miss && u >= 0; stumps.forEach((g, i) => { g.rotation.z = hit ? (.5 - .12 * i) * (1 - Math.exp(-u * 9)) : 0; g.rotation.x = hit ? (i - 1) * .14 * (1 - Math.exp(-u * 9)) : 0; }); bails.forEach((m, i) => { m.position.set(STUMPS - (hit ? u * (.9 + .5 * i) : 0), hit ? Math.max(.02, .722 + (2.1 + .4 * i) * u - 4.9 * u * u) : .722, (i ? .05 : -.05) + (hit ? u * (i ? .7 : -.4) : 0)); m.rotation.set(PI / 2 + (hit ? u * 9 : 0), 0, hit ? u * 7 : 0); });
     fans.forEach((f, i) => { f.rotation.y = i ? -.5 : .35; f.say(t, t > c.wicket); const h = t > c.wicket ? .5 * prog(t, c.wicket, .2) : 0; f.reach(0, V(-.4, .82 + 2 * h, .12)); f.reach(1, V(.4, .82 + 2 * h, .12)); });
-    const C = cam || [[.0, 1.25, 8.9], [.0, .95, 0]]; K.camera.position.set(...C[0]); K.camera.up.set(0, 1, 0); K.camera.lookAt(...C[1]); K.renderer.render(s, K.camera); K.g2.globalAlpha = 1; K.g2.drawImage(K.renderer.domElement, 0, 0);
-  } };
+  },
+  // the umpire's camera. crop: [middle x, middle y, zoom] of the same picture, in its own pixels
+  shoot(cam, crop) { const C = cam || [[0, 1.25, 8.9], [0, .95, 0]]; K.camera.fov = 35; K.camera.updateProjectionMatrix(); K.camera.position.set(...C[0]); K.camera.up.set(0, 1, 0); if (crop) { const [X, Y, z] = crop; K.camera.setViewOffset(1080, 1920, X - 540 / z, Y - 960 / z, 1080 / z, 1920 / z); } else K.camera.clearViewOffset(); K.camera.lookAt(...C[1]); K.renderer.render(s, K.camera); },
+  draw(t, c, cam) { G.pose(t, c); G.shoot(cam); K.g2.globalAlpha = 1; K.g2.drawImage(K.renderer.domElement, 0, 0); } }; return G;
 }
 // the test set, 30 pictures a second. f(n): the event falls between two pictures, and picture n is the first to show it
 const f = n => (n - .5) / 30;
