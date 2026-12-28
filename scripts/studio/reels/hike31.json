@@ -1,0 +1,12 @@
+{"out": "9% hike vs 31% to switch.mp4", "speed": 1.12, "tail": 0.7, "lines": [
+ {"say": "Stay for nine percent? Or leave for thirty one?", "cap": "~Stay for 9%?|~Or leave for 31%?", "gap": 0.25},
+ {"say": "Marsh asked over sixteen hundred companies in India.", "cap": "Marsh asked|over 1,600 companies|in India."},
+ {"say": "The average hike they plan for twenty twenty seven? Nine percent.", "cap": "The average hike|they plan for 2027?|~9 percent.", "gap": 0.3},
+ {"say": "On twelve lakhs a year, that's nine thousand more a month. Before tax.", "cap": "On 12 lakhs a year,|that's 9,000 more|a month.|Before tax.", "gap": 0.25},
+ {"say": "Now ask the employees. foundit asked almost ten thousand.", "cap": "Now ask|the employees.|foundit asked|almost 10,000."},
+ {"say": "Nearly seven in ten plan to look for a new job.", "cap": "Nearly 7 in 10|plan to look|for a new job.", "gap": 0.25},
+ {"say": "And half of them all want thirty one percent or more to move.", "cap": "And half|of them all want|~31% or more|to move.", "gap": 0.3},
+ {"say": "Same twelve lakhs. That's thirty one thousand a month.", "cap": "Same 12 lakhs.|That's 31,000|a month.", "gap": 0.3},
+ {"say": "But money isn't the top reason to switch. Career growth is.", "cap": "But money isn't|the top reason|to switch.|Career growth is.", "gap": 0.3},
+ {"say": "So, what number would make you move? Comment it. And follow HR Insider.", "cap": "So, what number|would make|you move?|Comment it.|And follow|HR Insider."}
+]}

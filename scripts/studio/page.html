@@ -1,0 +1,9 @@
+<!doctype html><meta charset=utf8><style>
+body{margin:0;background:#000}canvas{display:block}</style>
+<canvas id=out></canvas>
+<script type="importmap">{"imports":{"three":"./lib/three.module.js"}}</script>
+<script type=module>
+for (const w of [100,112,125]) document.fonts.add(await new FontFace('Archivo '+w,`url(fonts/archivo-${w}.woff2)`,{weight:'100 900'}).load());
+const q=new URLSearchParams(location.search); window.T=await fetch('work/'+q.get('reel')+'/times.json').then(r=>r.ok?r.json():null);
+const m=await import('./reels/'+q.get('reel')+'.js'); window.draw=m.draw; window.CUES=m.cues; window.still=m.still; window.STILLS=m.stills; window.READY=true;
+</script>

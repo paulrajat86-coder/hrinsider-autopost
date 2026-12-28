@@ -1,0 +1,21 @@
+{"out": "Sign mat karo.mp4", "beat": "folk", "tempo": 1.1, "tail": 3.1, "takes": "work/kiraya/el", "lines": [
+ {"src": "z", "from": 0.026, "to": 5.71, "who": "you", "cap": "~Kiraye ka agreement|~bina padhe sign karte?|~Andar mehngi sharten|~chhupi rehti!|~Pehle AI ku dikhao.", "at": [0.071, 0.4, 0.52, 1.0, 1.28, 1.48, 1.72, 2.48, 2.84, 3.2, 3.52, 3.76, 4.48, 4.8, 5.04, 5.12], "gap": 0.25},
+ {"src": "s", "from": 0.115, "to": 3.23, "who": "maalik", "cap": "~Beta,|sign karo na.|~Formality hai!", "at": [0.16, 0.96, 1.28, 1.52, 2.08, 2.72], "gap": 0.3},
+ {"src": "c", "from": 0.251, "to": 3.43, "who": "chicha", "cap": "~Itti lambi|~formality?|Kaiku mazaakh karre?", "at": [0.296, 0.52, 0.88, 2.0, 2.4, 2.88], "gap": 0.35},
+ {"src": "f", "from": 0.177, "to": 3.31, "who": "faizan", "cap": "Padhne mein-ich|~gyarah mahine lagte!", "at": [0.222, 0.64, 1.84, 2.32, 2.64], "gap": 0.4},
+ {"src": "z1", "from": 7.475, "to": 8.83, "who": "you", "cap": "Gemini app kholo.", "at": [7.52, 8.0, 8.24], "gap": 0.2},
+ {"src": "y", "from": 4.499, "to": 7.71, "who": "you", "cap": "~Photo lo, AI ku do.|~Bhaari sharten nikaalega.", "at": [4.544, 4.8, 5.28, 5.52, 5.68, 6.24, 6.64, 6.96], "gap": 0.6},
+ {"src": "y", "from": 7.875, "to": 11.9, "who": "you", "cap": "~Ek:|~tum dus mahine|~nai jaa sakte.|~Woh pandrah din mein|~nikaalega!", "at": [7.92, 8.48, 8.8, 9.04, 9.36, 9.52, 9.68, 10.32, 10.52, 10.88, 11.04, 11.16], "gap": 0.3},
+ {"src": "s", "from": 3.459, "to": 4.87, "who": "maalik", "cap": "~Apna hi ghar|~samjho!", "at": [3.504, 3.76, 3.92, 4.16], "gap": 0.35},
+ {"src": "y2", "from": 0.195, "to": 4.17, "who": "you", "cap": "~Do:|~har chhe mahine|~kiraya dus percent|~zyada!", "at": [0.24, 0.96, 1.28, 1.6, 2.24, 2.8, 3.04, 3.52], "gap": 0.3},
+ {"src": "y", "from": 15.212, "to": 18.91, "who": "you", "cap": "~Teen:|~deewar saaf ho,|~phir bhi painting ke|~atthais hazaar!", "at": [15.257, 15.84, 16.24, 16.48, 16.88, 17.04, 17.24, 17.64, 17.84, 18.4], "gap": 0.3},
+ {"src": "c", "from": 3.635, "to": 6.55, "who": "chicha", "cap": "Itte mein toh logaan|~poora Charminar|~rang dete!", "at": [3.68, 4.08, 4.24, 4.4, 4.76, 5.12, 5.76, 5.92], "gap": 0.35},
+ {"src": "y", "from": 19.075, "to": 22.11, "who": "you", "cap": "~Chaar:|~maalik bina bataye|~andar aa sakta!", "at": [19.12, 19.92, 20.36, 20.64, 21.12, 21.44, 21.52], "gap": 0.5},
+ {"src": "s", "from": 5.075, "to": 6.67, "who": "maalik", "cap": "~Geyser|~check kar raha tha!", "at": [5.12, 5.52, 5.76, 5.92, 6.16], "gap": 0.45},
+ {"src": "y", "from": 22.275, "to": 24.35, "who": "you", "cap": "~AI ne pyaar wala|~message bhi|likh diya.", "at": [22.32, 22.56, 22.827, 23.12, 23.36, 23.68, 23.76, 23.96], "gap": 0.9},
+ {"src": "s", "from": 6.899, "to": 8.59, "who": "maalik", "cap": "~Theek hai beta,|~badal deta.", "at": [6.944, 7.16, 7.28, 7.867, 8.08], "gap": 0.4},
+ {"src": "f", "from": 3.635, "to": 5.55, "who": "faizan", "cap": "~Ab chain se|~soyunga!", "at": [3.68, 4.08, 4.64, 4.84], "gap": 0.5},
+ {"src": "s", "from": 8.755, "to": 11.23, "who": "maalik", "cap": "~Phone kiya tha beta,|~busy aa raha tha!", "at": [8.8, 9.08, 9.28, 9.44, 10.133, 10.48, 10.56, 10.8], "gap": 0.05},
+ {"src": "f", "from": 5.795, "to": 6.99, "who": "faizan", "cap": "~Aaaah!", "at": [5.84], "gap": 0.3},
+ {"src": "y", "from": 24.495, "to": 26.27, "who": "you", "cap": "Prompt hona?|KIRAYA likho!", "at": [24.54, 24.8, 25.333, 25.68], "gap": 0}
+]}

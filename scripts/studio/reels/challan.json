@@ -1,0 +1,13 @@
+{"out": "Asli ya dhoka challan.mp4", "beat": "folk", "tempo": 1.12, "tail": 2.9, "takes": "work/challan/el", "lines": [
+ {"src": "c", "from": 0.06, "to": 2.62, "who": "chicha", "cap": "~Miyan!|~Hazaar rupaye ka|~challan aaya!", "at": [0.16, 0.96, 1.36, 1.6, 1.76, 2.08], "gap": 0.2},
+ {"src": "n", "from": 0.02, "to": 2.12, "who": "you", "cap": "Chicha,|gaadi kaunsi hai|aapki?", "at": [0.07, 0.88, 1.16, 1.48, 1.6], "gap": 0.45},
+ {"src": "c", "from": 2.85, "to": 3.92, "who": "chicha", "cap": "...Cycle.", "at": [2.95], "gap": 0.75},
+ {"src": "n", "from": 2.22, "to": 4.22, "who": "you", "cap": "~Ruko!|~File kholna|~nakko!", "at": [2.31, 3.04, 3.36, 3.68], "gap": 0.3},
+ {"src": "n", "from": 4.44, "to": 7.5, "who": "you", "cap": "Screenshot lo,|AI se poocho:|~asli ya dhoka?", "at": [4.53, 5.04, 5.44, 5.68, 5.84, 6.48, 6.8, 6.96], "gap": 2.0},
+ {"src": "n", "from": 7.73, "to": 11.75, "who": "you", "cap": "~Anjaan number.|~APK file.|~Aur aaj hi bharo|~ki jaldi!", "at": [7.82, 8.24, 9.04, 9.46, 10.08, 10.4, 10.64, 10.76, 10.96, 11.2], "gap": 0.4},
+ {"src": "c", "from": 3.98, "to": 6.02, "who": "chicha", "cap": "Aur AI galat|nikla toh?", "at": [4.08, 4.56, 4.92, 5.2, 5.52], "gap": 0.3},
+ {"src": "n", "from": 11.97, "to": 16.4, "who": "you", "cap": "Isliye challan|~asli site pe|~khud check karo.|Message ke|link se nai!", "at": [12.06, 12.56, 13.04, 13.44, 13.72, 13.94, 14.16, 14.4, 15.01, 15.36, 15.48, 15.68, 15.92], "gap": 0.4},
+ {"src": "c", "from": 6.07, "to": 8.04, "who": "chicha", "cap": "Aur kisi ne|file khol di toh?", "at": [6.16, 6.32, 6.56, 6.8, 7.08, 7.28, 7.44], "gap": 0.35},
+ {"src": "n", "from": 16.47, "to": 19.56, "who": "you", "cap": "Bank ko|phone karo,|~aur 1930 pe|~call karo.", "at": [16.56, 16.85, 16.98, 17.24, 17.73, 17.92, 18.72, 18.84, 19.08], "gap": 0.6},
+ {"src": "c", "from": 8.07, "to": 9.92, "who": "chicha", "cap": "Cycle ka challan|toh nai na?", "at": [8.16, 8.56, 8.72, 9.04, 9.24, 9.44], "gap": 0.6},
+ {"src": "n", "from": 19.6, "to": 23.76, "who": "you", "cap": "Ye reel ghar ke|WhatsApp group mein bhejo!|Prompt ke liye|CHALLAN likho.", "at": [19.68, 19.92, 20.24, 20.4, 20.64, 21.04, 21.23, 21.36, 22.05, 22.4, 22.56, 22.84, 23.2], "gap": 0.15}]}

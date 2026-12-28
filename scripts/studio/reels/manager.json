@@ -1,0 +1,20 @@
+{"out": "AI manager ki team.mp4", "beat": "folk", "tempo": 1.1, "tail": 3.1, "takes": "work/manager/el", "lines": [
+ {"src": "z2", "from": 16.115, "to": 20.03, "who": "you", "cap": "~Dukaan band,|~phir bhi aadhi raat tak|~hisaab?|~Thak gaye na?", "at": [16.16, 16.72, 17.28, 17.52, 17.68, 18.0, 18.32, 18.453, 19.28, 19.44, 19.64], "gap": 0.3},
+ {"src": "n2", "from": 0.035, "to": 3.39, "who": "chicha", "cap": "Hisaab main karrun,|~aur mera saala sora!", "at": [0.08, 0.72, 0.96, 1.92, 2.08, 2.48, 2.96], "gap": 0.45},
+ {"src": "y", "from": 4.275, "to": 6.23, "who": "you", "cap": "~Ab AI ki|~team karegi!", "at": [4.32, 4.8, 5.12, 5.28, 5.48], "gap": 0.3},
+ {"src": "n2", "from": 3.715, "to": 6.13, "who": "chicha", "cap": "~Chaar logaan?|~Tankhwah kaato re!", "at": [3.76, 4.08, 5.0, 5.32, 5.6], "gap": 0.25},
+ {"src": "y", "from": 6.995, "to": 9.98, "who": "you", "cap": "Tankhwah hai hi nai.|~Claude Code hai!", "at": [7.04, 7.6, 7.76, 7.92, 8.68, 9.08, 9.28], "gap": 0.35},
+ {"src": "y", "from": 10.099, "to": 13.08, "who": "you", "cap": "Pehla bill padhta.|Doosra maal ginta.", "at": [10.144, 10.56, 10.8, 11.6, 12.24, 12.48], "gap": 0.2},
+ {"src": "y", "from": 13.299, "to": 17.65, "who": "you", "cap": "Teesra kal ka|order likhta.|~Chautha sab ki|~galti pakadta!", "at": [13.344, 14.0, 14.24, 14.36, 14.64, 15.44, 16.0, 16.22, 16.4, 16.72], "gap": 0.2},
+ {"src": "n2", "from": 6.195, "to": 8.49, "who": "chicha", "cap": "Chautha toh mere|master ke jaisa-ich hai!", "at": [6.24, 6.6, 6.747, 7.0, 7.4, 7.56, 8.0], "gap": 0.4},
+ {"src": "y", "from": 17.635, "to": 20.53, "who": "you", "cap": "Bill ke photo daalo,|aur bolo:|~chalu!", "at": [17.68, 17.92, 18.12, 18.4, 18.92, 19.12, 19.72], "gap": 1.0},
+ {"src": "a", "from": 0.035, "to": 2.38, "who": "ai", "cap": "~Ruko!|Ek bill ki do photo!", "at": [0.08, 1.04, 1.24, 1.44, 1.64, 1.84], "gap": 0.35},
+ {"src": "n2", "from": 8.568, "to": 10.51, "who": "chicha", "cap": "~Hau, iski|~tankhwah badhao!", "at": [8.613, 9.2, 9.52, 9.88], "gap": 0.2},
+ {"src": "y", "from": 20.515, "to": 22.29, "who": "you", "cap": "~Hai hi nai, Chicha!", "at": [20.56, 20.8, 20.96, 21.36], "gap": 0.2},
+ {"src": "y", "from": 22.275, "to": 25.33, "who": "you", "cap": "~Do baar ginte toh|~paanch sau nabbe|~ka farak!", "at": [22.32, 22.56, 22.8, 23.36, 23.653, 23.92, 24.16, 24.48, 24.64], "gap": 0.75},
+ {"src": "y", "from": 25.302, "to": 28.69, "who": "you", "cap": "~Kal ka order taiyaar.|Bhejega kaun?|~Hum!", "at": [25.347, 25.52, 25.68, 26.0, 26.76, 27.2, 27.92], "gap": 0.45},
+ {"src": "a", "from": 3.147, "to": 6.33, "who": "ai", "cap": "Chicha, ek bill|abhi baaki hai.", "at": [3.192, 4.08, 4.32, 4.8, 5.08, 5.4], "gap": 0.45},
+ {"src": "a", "from": 6.595, "to": 8.98, "who": "ai", "cap": "~Aap ki chai.|~Chaalees saal ki!", "at": [6.64, 6.78, 6.96, 7.76, 8.24, 8.48], "gap": 0.55},
+ {"src": "n2", "from": 10.582, "to": 13.31, "who": "chicha", "cap": "~Nikaalo re isku!|Pehle iski-ich|~tankhwah kaato!", "at": [10.627, 11.0, 11.093, 11.72, 11.973, 12.36, 12.693], "gap": 0.35},
+ {"src": "y", "from": 28.662, "to": 30.91, "who": "you", "cap": "Chaaron manager hona?|MANAGER likho!", "at": [28.707, 29.0, 29.36, 30.0, 30.4], "gap": 0}
+]}

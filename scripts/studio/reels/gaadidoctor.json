@@ -1,0 +1,20 @@
+{
+ "out": "AI bana gaadi ka doctor.mp4", "beat": "folk", "tempo": 1.27, "maxgap": 0.12, "lead": 0.12, "tail": 1.7,
+ "takes": "work/gaadidoctor/el",
+ "clips": [
+  {"file": "work/gaadidoctor/el/pulley.mp3", "from": 1.0, "dur": 3.0, "after": 2, "wait": 0.45},
+  {"file": "work/gaadidoctor/el/brake.mp3", "from": 0.62, "dur": 2.2, "after": 4, "wait": 0.45}
+ ],
+ "lines": [
+  {"src": "s", "from": 0.04, "to": 4.55, "who": "sameer", "cap": "Chicha!|Gaadi aisa karri:|kirr kirr kirr… TAK!", "at": [0.08, 0.97, 1.28, 1.63, 2.31, 2.87, 3.42, 4.15], "gap": 0.18},
+  {"src": "c", "from": 0.03, "to": 2.1, "who": "chicha", "cap": "Yeh gaadi hai|ya murga?!", "at": [0.08, 0.5, 1.0, 1.25, 1.45], "gap": 0.45},
+  {"src": "c", "from": 2.6, "to": 7.25, "who": "chicha", "cap": "Muh se nakko!|Asli awaaz record karo,|AI ku sunao!", "at": [2.65, 2.95, 3.25, 4.16, 4.66, 5.26, 5.65, 6.35, 6.66, 6.82], "gap": 3.65},
+  {"src": "a", "from": 0.08, "to": 7.35, "who": "ai", "cap": "~Lagataar kir-kir ki awaaz aa rahi hai. Belt ki pulley ya bearing mein gadbad lagti hai, lekin pakka nahi.", "at": [0.11, 1.08, 1.48, 1.62, 1.95, 2.05, 2.3, 3.11, 3.46, 3.6, 3.96, 4.28, 4.76, 4.92, 5.46, 5.58, 6.08, 6.75, 7.02], "gap": 1.05},
+  {"src": "s", "from": 4.86, "to": 6.95, "who": "sameer", "cap": "Arre waah!|Doctor saab!", "at": [4.92, 5.36, 5.92, 6.42], "gap": 2.85},
+  {"src": "a", "from": 7.86, "to": 14.5, "who": "ai", "cap": "~Kisi hinge ya joint mein lubrication ki kami lagti hai, lekin pakka nahi. Darwaazon ke hinges check karwao.", "at": [7.89, 8.12, 8.52, 8.74, 9.14, 9.34, 9.94, 10.1, 10.38, 10.72, 11.24, 11.88, 12.14, 12.96, 13.4, 13.52, 13.78, 14.04], "gap": 1.4},
+  {"src": "c", "from": 11.95, "to": 13.82, "who": "chicha", "cap": "Brake ku|darwaza bolra!", "at": [11.99, 12.5, 12.65, 13.32], "gap": 0.55},
+  {"src": "c", "from": 14.15, "to": 17.86, "who": "chicha", "cap": "Teen mein ek sahi!|Itte number mein toh|main bhi fail hua tha!", "at": [14.22, 14.5, 14.74, 14.98, 15.72, 16.04, 16.4, 16.58, 16.7, 16.94, 17.08, 17.44, 17.62], "gap": 3.5},
+  {"src": "c", "from": 18.2, "to": 20.7, "who": "chicha", "cap": "Kirr kirr kirr…|TAK!", "at": [18.25, 18.87, 19.43, 20.37], "gap": 0.2},
+  {"src": "g", "from": 18.8, "to": 21.6, "who": "chicha", "cap": "~Roz naya AI dikhaate hum. Follow karo!", "at": [18.975, 19.295, 19.695, 19.935, 20.415, 20.895, 21.135], "gap": 0}
+ ]
+}

@@ -1,0 +1,33 @@
+// The Claude Code screen, redrawn large, and the pieces that go with it. Reels that use it must say it is redrawn, and show only prompts and results from a real run (builds/).
+import * as K from './kit.js'; import * as R from './reel.js'; import * as M from './ember.js'; import * as U from './cafe2d.js'; import { mk, box, cyl, grp, std } from './props.js';
+const { THREE, W, g2: x, prog, outBack } = K, { E, put, big, body } = M, { rr, veil } = U, CLAY = '#D97757', SUN = '#FFC533';
+export const load = async src => { const i = new Image(); i.src = src; await i.decode(); return i; };
+const claude = await load('assets/claude-logo.svg');
+export const claudeMark = (X, Y, h) => x.drawImage(claude, X - h / 2, Y - h / 2, h, h);
+export const note = (s, y, a = 1) => { x.save(); x.globalAlpha *= a; x.font = body(36, 600); const l = x.measureText(s).width; rr(W / 2 - l / 2 - 26, y - 32, l + 52, 64, 32, 'rgba(8,8,14,.72)'); put(x, s, W / 2, y, 36, '#F3E3D6', 960, p => body(p, 600)); x.restore(); };
+function lay(text, px, cw, key) { x.font = body(px, 700); const L = [[]]; let X = 0, i = 0; for (const wd of text.split(' ')) { const l = x.measureText(wd).width; if (X + l > cw) { L.push([]); X = 0; } L.at(-1).push({ s: wd, X, l, i, key: key.find(([s]) => { const p = text.indexOf(s); return p >= 0 && p <= i && i < p + s.length; }) }); X += l + px * .24; i += wd.length + 1; } return L; }
+// title bar, the prompt typing itself, then what it reported. a, b: on and off. key: [[words, time]], log: [[line, time]]
+export function codeWindow(tag, text, a, b, dur, key = [], log = [], px = 52, dim = .45) {
+  const LH = Math.round(px * 1.36), L = lay(text, px, 850, key), h = 196 + L.length * LH + (log.length ? 34 + log.length * 74 : 0), Y0 = 225;
+  return Object.assign(t => {
+    const k = prog(t, a, .22), o = prog(t, b - .13, .13); if (k <= 0 || o >= 1) return; const y = Y0 - (1 - outBack(k, 1.1)) * 900, typed = text.length * prog(t, a + .12, dur);
+    veil(dim * k * (1 - o)); x.save(); x.globalAlpha = 1 - o; x.shadowColor = 'rgba(0,0,0,.6)'; x.shadowBlur = 60; rr(40, y, 1000, h, 40, '#1F1E1D'); x.shadowBlur = 0; x.strokeStyle = '#5A4A42'; x.lineWidth = 3; x.beginPath(); x.roundRect(40, y, 1000, h, 40); x.stroke(); claudeMark(116, y + 76, 84); put(x, 'Claude Code', 178, y + 78, 56, '#F5F0E8', 480, p => body(p, 800), 'left'); rr(760, y + 34, 240, 84, 42, E.ember); put(x, tag, 880, y + 76, 46, E.white, 200); x.fillStyle = '#3A3532'; x.fillRect(40, y + 146, 1000, 3);
+    x.textAlign = 'left'; x.textBaseline = 'middle'; const y1 = y + 206; x.font = body(px, 800); x.fillStyle = CLAY; x.fillText('>', 78, y1); let cx = 128, cy = y1;
+    L.forEach((ln, r) => ln.forEach(d => { if (d.i >= typed) return; const s = d.s.slice(0, Math.ceil(typed - d.i)), Y = y1 + r * LH, on = d.key ? prog(t, d.key[1], .12) : 0; if (on) { x.fillStyle = d.key[2] || SUN; x.fillRect(128 + d.X - 6, Y - px * .62, (d.l + px * .24 + 2) * on, px * 1.24); } x.font = body(px, 700); x.fillStyle = on > .5 ? E.ink : '#F5F0E8'; x.fillText(s, 128 + d.X, Y); cx = 128 + d.X + x.measureText(s).width; cy = Y; }));
+    if (typed < text.length || t % .5 < .28) rr(cx + 8, cy - px * .5, px * .42, px, 4, '#F5F0E8');
+    log.forEach(([s, at], i) => { const q = prog(t, at, .12); if (q <= 0) return; const Y = y1 + L.length * LH + 26 + i * 74; x.save(); x.globalAlpha *= q; x.fillStyle = '#5BD08A'; x.beginPath(); x.arc(92, Y, 13, 0, 7); x.fill(); put(x, s, 128, Y, 50, '#BFE9CF', 860, p => body(p, 700), 'left'); x.restore(); });
+    note('Screen dobara banayi hai, kaam asli hai', y + h + 46); x.restore();
+  }, { h });
+}
+// the big "CLAUDE CODE" card
+export function claudeCard(t, a, Y = 560) { const k = outBack(prog(t, a, .3), 1.5); if (k <= 0) return; x.save(); x.translate(W / 2, Y); x.scale(k, k); x.shadowColor = 'rgba(0,0,0,.5)'; x.shadowBlur = 60; rr(-490, -350, 980, 600, 70, E.bone); x.shadowBlur = 0; claudeMark(0, -165, 270); put(x, 'CLAUDE', 0, 45, 130, E.ink, 880); put(x, 'CODE', 0, 170, 130, CLAY, 880); x.restore(); }
+// credit row for the bill at the end
+export const byClaude = y => { claudeMark(-378, y, 66); put(x, 'Claude Code se bana (paid plan)', -330, y + 3, 44, '#6b5f58', 740, p => body(p, 700), 'left'); };
+export const tick = (X, Y, r, k = 1, bad = 0) => { if (k <= 0) return; x.save(); x.translate(X, Y); const z = outBack(k, 1.8); x.scale(z, z); x.fillStyle = bad ? '#E3261B' : '#2FA36B'; x.beginPath(); x.arc(0, 0, r, 0, 7); x.fill(); x.strokeStyle = E.white; x.lineWidth = r * .28; x.lineCap = x.lineJoin = 'round'; x.beginPath(); if (bad) { x.moveTo(-r * .36, -r * .36); x.lineTo(r * .36, r * .36); x.moveTo(r * .36, -r * .36); x.lineTo(-r * .36, r * .36); } else { x.moveTo(-r * .42, r * .02); x.lineTo(-r * .1, r * .36); x.lineTo(r * .46, -r * .32); } x.stroke(); x.restore(); };
+// a phone holding a screenshot. sy: scroll in screenshot pixels
+export function phoneShot(img, cx, y, wd, ht, { sy = 0, rot = 0, dark = 0, over } = {}) { x.save(); x.translate(cx, y + ht / 2); x.rotate(rot); x.shadowColor = 'rgba(0,0,0,.6)'; x.shadowBlur = 60; rr(-wd / 2 - 22, -ht / 2 - 22, wd + 44, ht + 44, 66, '#0E0D12'); x.shadowBlur = 0; x.beginPath(); x.roundRect(-wd / 2, -ht / 2, wd, ht, 46); x.clip(); const s = img.naturalWidth / wd; x.drawImage(img, 0, K.clamp(sy, 0, Math.max(0, img.naturalHeight - ht * s)), img.naturalWidth, ht * s, -wd / 2, -ht / 2, wd, ht); if (dark) { x.globalAlpha = dark; x.fillStyle = '#05050A'; x.fillRect(-wd / 2, -ht / 2, wd, ht); x.globalAlpha = 1; } over?.(-wd / 2, -ht / 2, wd / img.naturalWidth); x.restore(); }
+// a robot that stands on the floor in a tie, about 1.1 high. col: tie and cap
+export function clerk(cafe, col, S = .29) {
+  const g = new THREE.Group(), rb = R.robot(); rb.position.y = 1.87 * S; rb.scale.setScalar(S); g.add(rb); const tie = grp(mk(new THREE.ConeGeometry(.055, .26, 4), std(col, { roughness: .35 }), 0, 0, 0), mk(box(.075, .06, .05, .015), std(col, { roughness: .35 }), 0, .15, 0)); tie.position.set(0, .45 * S - .01, .56 * S); tie.scale.setScalar(S / .29); g.add(tie); cafe.scene.add(g);
+  return Object.assign((t, { on = 1, X = 0, Z = 1.6, ry = 0, rz = 0, rx = 0, y = 0, hop = 0, walk = 0, s = 1, sad = 0, wide = 0 }) => { g.visible = !!on; if (!on) return; g.scale.setScalar(s); g.position.set(X, y + .06 * hop * Math.abs(Math.sin(t * 8)) + .04 * walk * Math.abs(Math.sin(t * 11)), Z); g.rotation.set(rx, ry, rz + .07 * walk * Math.sin(t * 11)); const e = (t * .5 + X) % 1 < .05 ? .15 : 1; rb.userData.eyes.forEach(q => q.scale.set(1 + wide * .4, sad ? .45 : e * (1 + wide * .4), .4)); rb.userData.tip.material.color.set(t % .4 < .2 ? '#FF6B4A' : '#FFC91F'); }, { group: g, tie, robot: rb });
+}

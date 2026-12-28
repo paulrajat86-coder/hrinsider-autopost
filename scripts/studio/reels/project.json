@@ -1,0 +1,311 @@
+{
+ "out": "Kal project jama karna hai.mp4",
+ "beat": "folk",
+ "tempo": 1.2,
+ "tail": 2.3,
+ "takes": "work/project/el",
+ "lines": [
+  {
+   "src": "k",
+   "from": 0.047,
+   "to": 2.709,
+   "who": "bachcha",
+   "cap": "~Abba!|~Kal subah|~project|~jama karna hai!",
+   "at": [
+    0.092,
+    0.892,
+    1.132,
+    1.452,
+    1.852,
+    2.092,
+    2.412
+   ],
+   "gap": 0.1
+  },
+  {
+   "src": "b",
+   "from": 0.044,
+   "to": 2.039,
+   "who": "abba",
+   "cap": "~Kal?!|~Teacher|~kab bole the?",
+   "at": [
+    0.089,
+    0.969,
+    1.329,
+    1.476,
+    1.689
+   ],
+   "gap": 0.14
+  },
+  {
+   "src": "k",
+   "from": 3.007,
+   "to": 4.482,
+   "who": "bachcha",
+   "cap": "~Pandrah din|~pehle!",
+   "at": [
+    3.052,
+    3.532,
+    3.852
+   ],
+   "gap": 0.6
+  },
+  {
+   "src": "y",
+   "from": 0.195,
+   "to": 3.67,
+   "who": "you",
+   "cap": "~Raat ke das baje,|~dukaanaan band!|~Gemini kholo.",
+   "at": [
+    0.24,
+    0.48,
+    0.72,
+    0.96,
+    1.44,
+    2.0,
+    2.72,
+    3.16
+   ],
+   "gap": 0.2
+  },
+  {
+   "src": "y",
+   "from": 3.879,
+   "to": 8.914,
+   "who": "you",
+   "cap": "Ghar mein jo pada hai|wo likho:|~bottle,|~akhbaar,|~meetha soda,|~sirka.",
+   "at": [
+    3.924,
+    4.164,
+    4.404,
+    4.644,
+    4.964,
+    5.204,
+    5.364,
+    6.084,
+    6.724,
+    7.444,
+    7.844,
+    8.404
+   ],
+   "gap": 0.16
+  },
+  {
+   "src": "c",
+   "from": 0.041,
+   "to": 2.809,
+   "who": "chicha",
+   "cap": "~Arre!|~Meri sirke ki|~bottle kaun uthaya?!",
+   "at": [
+    0.086,
+    0.726,
+    1.086,
+    1.446,
+    1.566,
+    1.886,
+    2.086
+   ],
+   "gap": 0.35
+  },
+  {
+   "src": "y",
+   "from": 9.083,
+   "to": 13.798,
+   "who": "you",
+   "cap": "Aur bolo:|~volcano ka model,|~khaali isi se,|~ek ghante ka plan do.",
+   "at": [
+    9.128,
+    9.288,
+    10.008,
+    10.528,
+    10.648,
+    11.288,
+    11.608,
+    11.848,
+    12.408,
+    12.568,
+    12.888,
+    13.048,
+    13.288
+   ],
+   "gap": 0.3
+  },
+  {
+   "src": "a",
+   "from": 0.116,
+   "to": 4.471,
+   "who": "ai",
+   "cap": "~Ye lo|~volcano ka plan!|~Gatta bade kaatte,|~tape bachcha chipkaata.",
+   "at": [
+    0.161,
+    0.321,
+    0.441,
+    0.841,
+    0.988,
+    1.761,
+    2.161,
+    2.441,
+    3.201,
+    3.441,
+    3.761
+   ],
+   "gap": 0.14
+  },
+  {
+   "src": "c",
+   "from": 3.008,
+   "to": 6.043,
+   "who": "chicha",
+   "cap": "~Mera akhbaar?!|~Khabar aadhi-ch|~padha tha main!",
+   "at": [
+    3.053,
+    3.373,
+    4.413,
+    4.813,
+    5.213,
+    5.453,
+    5.613
+   ],
+   "gap": 0.35
+  },
+  {
+   "src": "a",
+   "from": 4.684,
+   "to": 7.21,
+   "who": "ai",
+   "cap": "~Teacher poochenge:|~ye phatta kaisa?",
+   "at": [
+    4.729,
+    5.089,
+    6.009,
+    6.209,
+    6.569
+   ],
+   "gap": 0.16
+  },
+  {
+   "src": "k",
+   "from": 4.999,
+   "to": 8.082,
+   "who": "bachcha",
+   "cap": "~Meetha soda|~aur sirka mile toh|~gas banti!",
+   "at": [
+    5.044,
+    5.372,
+    5.852,
+    6.092,
+    6.492,
+    6.812,
+    7.132,
+    7.452
+   ],
+   "gap": 0.85
+  },
+  {
+   "src": "c",
+   "from": 6.294,
+   "to": 8.889,
+   "who": "chicha",
+   "cap": "~Gas?!|~Arre mera cylinder|~toh nai le gaye na?!",
+   "at": [
+    6.339,
+    7.139,
+    7.299,
+    7.539,
+    7.939,
+    8.059,
+    8.179,
+    8.339,
+    8.499
+   ],
+   "gap": 0.4
+  },
+  {
+   "src": "y",
+   "from": 13.966,
+   "to": 16.65,
+   "who": "you",
+   "cap": "~Bachcha saath mein|~banaya,|~aur samjha bhi!",
+   "at": [
+    14.011,
+    14.411,
+    14.731,
+    14.891,
+    15.531,
+    15.771,
+    16.251
+   ],
+   "gap": 0.25
+  },
+  {
+   "src": "k",
+   "from": 8.255,
+   "to": 11.562,
+   "who": "bachcha",
+   "cap": "~Chicha!|~Agla project|~fridge ka hai!",
+   "at": [
+    8.3,
+    9.532,
+    9.852,
+    10.412,
+    10.772,
+    10.972
+   ],
+   "gap": 0.2
+  },
+  {
+   "src": "c",
+   "from": 9.101,
+   "to": 11.496,
+   "who": "chicha",
+   "cap": "~Nakko!|~Pehle mera sirka|~wapas do!",
+   "at": [
+    9.146,
+    9.946,
+    10.186,
+    10.426,
+    10.746,
+    11.066
+   ],
+   "gap": 0.55
+  },
+  {
+   "src": "z",
+   "from": 0.038,
+   "to": 2.313,
+   "who": "you",
+   "cap": "~Prompt ye raha,|~screenshot lelo!",
+   "at": [
+    0.083,
+    0.483,
+    0.643,
+    1.203,
+    1.723
+   ],
+   "gap": 0.3
+  },
+  {
+   "src": "c",
+   "from": 11.901,
+   "to": 16.33,
+   "who": "chicha",
+   "cap": "~Ye us Abba ku bhejo,|~jisku project|~raat ke das baje|~pata chalta!",
+   "at": [
+    11.946,
+    12.266,
+    12.466,
+    12.746,
+    12.906,
+    13.706,
+    14.079,
+    14.586,
+    14.866,
+    15.146,
+    15.386,
+    15.626,
+    15.866
+   ],
+   "gap": 0
+  }
+ ]
+}

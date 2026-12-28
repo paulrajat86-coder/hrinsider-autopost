@@ -1,0 +1,219 @@
+{
+ "out": "Chicha ka travel map.mp4",
+ "beat": "folk",
+ "tempo": 1.27,
+ "maxgap": 0.12,
+ "lead": 0.35,
+ "tail": 3.65,
+ "takes": "work/travelmap/el",
+ "lines": [
+  {
+   "src": "s",
+   "from": 0.18,
+   "to": 3.45,
+   "who": "sameer",
+   "cap": "Sab ka travel map|viral hora, Chicha!|Aap ka dikhao!",
+   "at": [
+    0.24,
+    0.48,
+    0.64,
+    1.04,
+    1.28,
+    1.653,
+    2.08,
+    2.72,
+    2.92,
+    3.013
+   ],
+   "gap": 0.12
+  },
+  {
+   "src": "c",
+   "from": 0.1,
+   "to": 1.2,
+   "who": "chicha",
+   "cap": "Yeich hai mera!",
+   "at": [
+    0.161,
+    0.561,
+    0.721
+   ],
+   "gap": 1.0
+  },
+  {
+   "src": "s",
+   "from": 3.74,
+   "to": 5.5,
+   "who": "sameer",
+   "cap": "Yeh map hai|ya carrom?!",
+   "at": [
+    3.844,
+    4.164,
+    4.484,
+    4.644,
+    4.884
+   ],
+   "gap": 0.9
+  },
+  {
+   "src": "c",
+   "from": 1.42,
+   "to": 7.72,
+   "who": "chicha",
+   "cap": "Phone ki Settings kholo.|Location,|Location services,|Timeline.|Export dabao,|file mil jaati.",
+   "at": [
+    1.512,
+    1.721,
+    1.881,
+    2.241,
+    2.881,
+    3.681,
+    4.161,
+    4.961,
+    5.841,
+    6.321,
+    6.881,
+    7.121,
+    7.281
+   ],
+   "gap": 0.6
+  },
+  {
+   "src": "c",
+   "from": 7.92,
+   "to": 12.2,
+   "who": "chicha",
+   "cap": "Wo file|Timeline Visualizer mein daalo.|Portrait chuno,|video ready!",
+   "at": [
+    8.004,
+    8.244,
+    8.644,
+    9.044,
+    9.604,
+    9.724,
+    10.284,
+    10.724,
+    11.284,
+    11.604
+   ],
+   "gap": 1.1
+  },
+  {
+   "src": "s",
+   "from": 5.66,
+   "to": 6.95,
+   "who": "sameer",
+   "cap": "Timeline khaali|hai toh?",
+   "at": [
+    5.761,
+    6.165,
+    6.485,
+    6.605
+   ],
+   "gap": 0.35
+  },
+  {
+   "src": "c",
+   "from": 12.28,
+   "to": 15.2,
+   "who": "chicha",
+   "cap": "AI ku sheher ke|naam do,|file wo bana deta!",
+   "at": [
+    12.393,
+    12.646,
+    12.886,
+    13.126,
+    13.286,
+    13.526,
+    14.006,
+    14.326,
+    14.486,
+    14.726
+   ],
+   "gap": 1.3
+  },
+  {
+   "src": "s",
+   "from": 7.06,
+   "to": 10.1,
+   "who": "sameer",
+   "cap": "Dubai, Paris, London?!|Kab gaye aap?!",
+   "at": [
+    7.207,
+    7.847,
+    8.487,
+    9.287,
+    9.527,
+    9.767
+   ],
+   "gap": 0.3
+  },
+  {
+   "src": "c",
+   "from": 15.35,
+   "to": 16.55,
+   "who": "chicha",
+   "cap": "Khwaab mein!",
+   "at": [
+    15.71,
+    16.007
+   ],
+   "gap": 0.9
+  },
+  {
+   "src": "s",
+   "from": 11.05,
+   "to": 13.6,
+   "who": "sameer",
+   "cap": "Begum ka message aaya:|Doodh kidhar hai?!",
+   "at": [
+    11.207,
+    11.607,
+    11.767,
+    12.087,
+    12.727,
+    12.967,
+    13.287
+   ],
+   "gap": 1.25
+  },
+  {
+   "src": "c",
+   "from": 16.68,
+   "to": 21.2,
+   "who": "chicha",
+   "cap": "Sacchi trip-ich daalo.|Aur ghar ka rasta|kisi ku nakko dikhao!",
+   "at": [
+    16.812,
+    17.372,
+    17.812,
+    18.492,
+    18.732,
+    18.972,
+    19.132,
+    19.612,
+    19.932,
+    20.172,
+    20.572
+   ],
+   "gap": 0.9
+  },
+  {
+   "src": "c",
+   "from": 21.36,
+   "to": 24.16,
+   "who": "chicha",
+   "cap": "~Roz naya AI dikhaate hum. Follow karo!",
+   "at": [
+    21.532,
+    21.852,
+    22.172,
+    22.492,
+    22.972,
+    23.532,
+    23.812
+   ],
+   "gap": 0
+  }
+ ]
+}
