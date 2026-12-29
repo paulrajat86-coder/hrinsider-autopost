@@ -5,9 +5,10 @@ Each line: src (take), from/to (seconds in the take), at (when each caption word
 import json, os, subprocess, sys
 import numpy as np, soundfile as sf
 HERE = os.path.dirname(os.path.abspath(__file__)); reel = sys.argv[1]; SR = 48000
-spec = json.load(open(f"{HERE}/reels/{reel}.json")); work = f"{HERE}/work/{reel}"; tempo = spec.get("tempo", 1); MAXGAP = .2
+spec = json.load(open(f"{HERE}/reels/{reel}.json")); work = f"{HERE}/work/{reel}"; tempo = spec.get("tempo", 1); MAXGAP = spec.get("maxgap", .2)
 def load(p, *af): return np.frombuffer(subprocess.run(["ffmpeg", "-loglevel", "error", "-i", p, *(["-af", ",".join(af)] if af else []), "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"], capture_output=True, check=True).stdout, np.float32)
-takes, out, over, lines, t = {}, [], [], [], 0.0
+LEAD = float(spec.get("lead", 0))   # seconds before the first line
+takes, out, over, lines, t = {}, [np.zeros(int(LEAD * SR), np.float32)], [], [], LEAD
 for ln in spec["lines"] + spec.get("over", []):
     s = ln["src"]; x = takes.setdefault(s, load(f"{HERE}/{spec['takes']}/{s}.mp3")); a0 = int(ln["from"] * SR); y = x[a0:int(ln["to"] * SR)].copy()
     f = 480; env = np.array([np.sqrt((y[i:i + f * 2] ** 2).mean()) for i in range(0, len(y), f)]); quiet = env < max(.006, env.max() * .02); keep = np.ones(len(env), bool); i = 0

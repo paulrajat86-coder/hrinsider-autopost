@@ -56,6 +56,17 @@ def cafe(d): x = load("office_office_ambience", max(d, 1), .1); return edge(np.r
 def hush(d): t = T(d); return edge(.05 * np.sin(2 * np.pi * 110 * t) + .012 * band(rng.standard_normal(len(t)), 2000, 7000), .1, .1)
 F |= {"whistle": whistle, "cup": lambda: clink() * .8, "cups": cups, "plunk": plunk, "glug": glug, "snap": snap, "ring": ring, "trombone": lambda: load("sting_wah_wah_sad_trombone", 1.8, .34)}
 G = {"fan": fan, "siren": siren, "cafe": cafe, "hush": hush, "keys": keys, "rain": rain, "pour": pour, "putt": putt, "rewind": rewind}
+# exam reel: a school bell, a robot that answers in beeps, a splash and rattling cups
+def bell(): t = T(1.3); return .2 * sum(a * np.sin(2 * np.pi * f * t) for f, a in [(1180, 1), (2360, .5), (3170, .35)]) * np.exp(-t * 2.2) * (.55 + .45 * np.sign(np.sin(2 * np.pi * 15 * t)))
+def babble(d):
+    t = T(d); n = max(1, int(d / .085)); f = np.repeat(rng.choice([330, 392, 440, 523, 587, 659], n + 1), int(.085 * SR) + 1)[: len(t)] * 1.25; e = np.sin(np.pi * ((t / .085) % 1)) ** .5
+    p = 2 * np.pi * np.cumsum(f * (1 + .12 * np.sin(2 * np.pi * (t / .085 % 1)))) / SR; return edge(.17 * e * np.tanh(1.6 * np.sin(p) + .5 * np.sin(2 * p)), .01, .04)
+def splash(): t = T(.7); return .5 * band(rng.standard_normal(len(t)), 500, 6500) * np.minimum(t / .02, 1) * np.exp(-t * 7)
+def rattle(d):
+    x = np.zeros(int(d * SR))
+    for a in np.arange(0, d - .4, .11): y = clink() * .35; i = int(a * SR); x[i:i + len(y)] += y[: len(x) - i]
+    return x
+F |= {"bell": bell, "splash": splash}; G |= {"babble": babble, "rattle": rattle}
 N = int((total + 2) * SR); fx = np.zeros(N); mem = {}
 for t, k, *d in (c for c in cues if c[1] != "still"):
     d = d[0] if d and d[0] else None; key = (k, d)
@@ -99,9 +110,18 @@ for bar in range(int(total // 2) + 1):
         if s in (0, 3, 6, 10, 13): add(bass(hz(root) / 4, .3), t, .5)
         if s in (0, 3, 6, 8, 11, 14): add(pluck(hz(root + tri[(s * 3 + bar) % 4]) * 2), t, .13)
 mu *= .5 + .5 * duck; mu = mu / np.abs(mu).max() * .8
+for a, b, g in spec.get("fx_dip", []): i, j, r = int(a * SR), int(b * SR), int(.04 * SR); fx[i:j] *= np.interp(np.arange(j - i), [0, r, j - i - r, j - i], [1, g, g, 1])   # quieter effects under a line: [from, to, level]
+said = json.load(open(f"{W}/times.json"))["lines"]
+for c in spec.get("clips", []):   # a real recording after a line: only trimmed and levelled, and nothing else sounds while it plays
+    x = np.frombuffer(subprocess.run(["ffmpeg", "-loglevel", "error", "-ss", str(c["from"]), "-t", str(c["dur"]), "-i", f"{HERE}/{c['file']}", "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"], capture_output=True, check=True).stdout, np.float32).astype(float)
+    x *= .16 / np.sqrt((x ** 2).mean()); x *= min(1, .8 / np.abs(x).max()); i, n = int((said[c["after"]]["b"] + c["wait"]) * SR), int(.02 * SR); x[:n] *= np.linspace(0, 1, n); x[-n:] *= np.linspace(1, 0, n)
+    for y in (fx, mu): y[i - 2400:i] *= np.linspace(1, 0, 2400); y[i:i + len(x)] = 0; y[i + len(x):i + len(x) + 2400] *= np.linspace(0, 1, 2400)
+    fx[i:i + len(x)] = x
 sf.write(f"{W}/fx.wav", fx.astype(np.float32), SR); sf.write(f"{W}/mu.wav", mu.astype(np.float32), SR)
 f = ("[1:a]aresample=48000,loudnorm=I=-16:TP=-2,aresample=48000,asplit[v][k];[2:a]volume=.75[f];[3:a]volume=.4[m0];[m0][k]sidechaincompress=threshold=.03:ratio=4:release=220[m];"
      f"[v][f][m]amix=inputs=3:normalize=0,alimiter=limit=0.8:level=0,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000,afade=t=out:st={total-0.3:.2f}:d=0.3[a]")
+if not spec["lines"]:   # nobody speaks: effects and music only
+    f = f"[1:a]anull[f];[2:a]volume=.42[m];[f][m]amix=inputs=2:normalize=0,alimiter=limit=0.8:level=0,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000,afade=t=out:st={total-0.3:.2f}:d=0.3[a]"
 out = f"{W}/{spec['out']}"
-subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{W}/video.mp4", "-i", f"{W}/vo.wav", "-i", f"{W}/fx.wav", "-i", f"{W}/mu.wav", "-filter_complex", f, "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-t", str(total), "-movflags", "+faststart", out], check=True)
+subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{W}/video.mp4", *(["-i", f"{W}/vo.wav"] if spec["lines"] else []), "-i", f"{W}/fx.wav", "-i", f"{W}/mu.wav", "-filter_complex", f, "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-t", str(total), "-movflags", "+faststart", out], check=True)
 print(out)
