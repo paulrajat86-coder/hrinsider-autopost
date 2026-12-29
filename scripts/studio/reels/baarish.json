@@ -2,7 +2,7 @@
  {"src": "c", "from": 0.12, "to": 4.25, "who": "chicha", "cap": "Video banana hai?|AI ku 'asli jaisa|banao' nakko bolo!", "at": [0.164, 0.407, 0.847, 1.447, 1.767, 2.047, 2.487, 2.807, 3.287, 3.687], "gap": 0.18},
  {"src": "v", "from": 0.04, "to": 2.8, "who": "venkat", "cap": "Chicha,|main woich bola.|Ye aaya!", "at": [0.085, 0.805, 1.045, 1.365, 2.005, 2.245], "gap": 0.12},
  {"src": "c", "from": 5.08, "to": 7.95, "who": "chicha", "cap": "Ye Charminar hai|ki chaar agarbattiyaan?", "at": [5.129, 5.449, 6.169, 6.329, 6.649, 6.889], "gap": 0.3},
- {"src": "c", "from": 8.02, "to": 11.1, "who": "chicha", "cap": "Claude kholo.|Saat shabd likho,|hallu hallu.", "at": [8.087, 8.333, 9.053, 9.373, 9.693, 10.253, 10.573], "gap": 0.2},
+ {"src": "c2", "from": 0.04, "to": 3.66, "who": "chicha", "cap": "Claude kholo.|Saath mein saat|cheezaan likho,|hallu hallu.", "at": [0.084, 0.404, 1.124, 1.444, 1.764, 2.084, 2.364, 2.884, 3.164], "gap": 0.2},
  {"src": "c", "from": 11.22, "to": 14.55, "who": "chicha", "cap": "PBR materials.|Patthar, patthar dikhna.", "at": [11.295, 11.938, 12.898, 13.645, 13.938], "gap": 0.22},
  {"src": "c", "from": 14.62, "to": 17.03, "who": "chicha", "cap": "Night lighting.|Din ku raat karo.", "at": [14.743, 15.023, 15.783, 16.023, 16.263, 16.583], "gap": 0.22},
  {"src": "v", "from": 2.92, "to": 3.9, "who": "venkat", "cap": "Reflections?", "at": [2.968], "gap": 0.08},

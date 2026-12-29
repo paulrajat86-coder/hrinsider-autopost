@@ -1,4 +1,4 @@
-// "Charminar baarish mein": opens on the finished rainy Charminar, then the poor one from "make it look realistic", then seven words, one by one, each changing the scene.
+// "Charminar baarish mein": opens on the finished rainy Charminar, then the poor one from "make it look realistic", then seven things to ask for, one by one, each changing the scene.
 // Every Charminar on screen is a real render of a page written by Claude Opus 5.5 from the prompts in builds/baarish/. For the steps, one finished page is shown with its parts switched on one after another.
 import * as K from '../lib/kit.js'; import * as R from '../lib/reel.js'; import * as M from '../lib/ember.js'; import * as U from '../lib/cafe2d.js'; import * as T from '../lib/steps.js'; import { direct, title, CC } from '../lib/scene.js'; import { std, mk, cyl, box, grp, V, steam } from '../lib/props.js'; import { iraniCafe } from '../chai/iranicafe.js';
 const { THREE, W, H, g2: x, clamp, lerp, prog, outBack } = K, { w, end } = R, { E, put, big, body, cafeMark } = M, { rr, stamp, pill } = U, { ease, MINT, CORAL } = T, PI = Math.PI;
@@ -9,7 +9,7 @@ await Promise.all(Object.entries(NF).flatMap(([n, k]) => { F[n] = []; return Arr
 const fr = (n, s) => F[n][clamp(Math.round(s * 30), 0, NF[n] - 1)];
 const full = (n, s, z = 1, cy = .5) => { const h = H / z, wd = W / z; x.drawImage(fr(n, s), (W - wd) / 2, (H - h) * cy, wd, h, 0, 0, W, H); };
 // ---- when things happen, from the spoken words ----
-const V1 = w(1) - .1, MB = w(1, 1) - .06, WK = w(1, 4) - .06, AG = w(2, 4) - .08, CL = w(3) - .14, SB = w(3, 2) - .1, S0 = w(4) - .16, SW = [S0, w(4, 1), w(5) + .22, w(6) + .2, w(8, 1) - .1, w(9) + .1, w(10) + .1, w(11) + .1], SP = end(11) + .06, V2 = w(12) - .08, AS = w(12, 3) - .06, HA = w(13) - .14, WP = w(13, 4) - .08, CM = w(14) - .12, SAY = w(14, 5), SENT = SAY + .5, LO = end(14) + .1;
+const V1 = w(1) - .1, MB = w(1, 1) - .06, WK = w(1, 4) - .06, AG = w(2, 4) - .08, CL = w(3) - .14, SB = w(3, 4) - .1, S0 = w(4) - .16, SW = [S0, w(4, 1), w(5) + .22, w(6) + .2, w(8, 1) - .1, w(9) + .1, w(10) + .1, w(11) + .1], SP = end(11) + .06, V2 = w(12) - .08, AS = w(12, 3) - .06, HA = w(13) - .14, WP = w(13, 4) - .08, CM = w(14) - .12, SAY = w(14, 5), SENT = SAY + .5, LO = end(14) + .1;
 const WORDS = [['PBR materials', 'Patthar, patthar dikhna', '#FFB27A'], ['Night lighting', 'Din ku raat karo', '#8FB4FF'], ['Reflections', 'Geeli sadak ka aaina', '#8FE3FF'], ['Particle system', 'Yeich tumhari baarish', '#A9C8FF'], ['Bloom', 'Battiyaan chamakna', '#FFD25A'], ['Fog', 'Door ka saaman dhundla', '#D5DCE8'], ['Cinematic camera', 'Ab picture banri', '#FF9A76']];
 // ---- props: Venkat's phone, and four agarbattis in a glass ----
 const scr = K.canvasTex(540, 960, q => q.drawImage(F.weak[20], 0, 0, 540, 960)), phone = grp(mk(box(.42, .74, .035, .03), std('#0E0D12', { roughness: .3 })), mk(new THREE.PlaneGeometry(.385, .69), new THREE.MeshBasicMaterial({ map: scr }), 0, 0, .019)); S.add(phone);
@@ -38,7 +38,7 @@ function bad(t) {
 }
 function slots(t) {   // the empty list: seven places to fill
   if (t < CL || t >= S0) return; U.veil(.5); if (t < SB) { const k = outBack(prog(t, CL + .02, .28), 1.5); x.save(); x.translate(W / 2, 830); x.scale(k, k); x.shadowColor = 'rgba(0,0,0,.5)'; x.shadowBlur = 60; rr(-400, -400, 800, 760, 90, E.bone); x.shadowBlur = 0; put(x, 'KHOLO', 0, -230, 80, '#6b5f58', 700); rr(-340, -140, 680, 270, 60, '#1F1E1D'); put(x, 'CLAUDE', 0, 0, 150, E.white, 600); put(x, 'AI app', 0, 230, 72, '#6b5f58', 700, p => body(p, 700)); x.restore(); return; }
-  title(t, SB, S0, 'BAS', '7 SHABD', E.gold, { p1: 130, p2: 190, dim: 0, from: 2.4 }); rr(90, 590, 900, 800, 50, 'rgba(255,253,246,.97)'); WORDS.forEach((q, i) => { const k = outBack(prog(t, SB + .14 + i * .13, .18), 1.7); if (k <= 0) return; x.save(); x.translate(150, 662 + i * 109); x.scale(k, k); x.fillStyle = E.ember; x.beginPath(); x.arc(30, 0, 38, 0, 7); x.fill(); put(x, String(i + 1), 30, 1, 46, E.white); rr(100, -36, 640, 72, 22, '#E9DFD2'); x.restore(); }); note('Claude ek file deta, browser mein kholo', 1650);
+  title(t, SB, S0, 'LIKHO YE', '7 CHEEZAAN', E.gold, { p1: 110, p2: 170, dim: 0, from: 2.4 }); rr(90, 590, 900, 800, 50, 'rgba(255,253,246,.97)'); WORDS.forEach((q, i) => { const k = outBack(prog(t, SB + .14 + i * .13, .18), 1.7); if (k <= 0) return; x.save(); x.translate(150, 662 + i * 109); x.scale(k, k); x.fillStyle = E.ember; x.beginPath(); x.arc(30, 0, 38, 0, 7); x.fill(); put(x, String(i + 1), 30, 1, 46, E.white); rr(100, -36, 640, 72, 22, '#E9DFD2'); x.restore(); }); note('Claude ek file deta, browser mein kholo', 1650);
 }
 function steps(t) {
   if (t < S0 || t >= SP) return; let i = SW.findLastIndex(a => t >= a), a = SW[i], z = 1 + .035 * Math.exp(-(t - a) * 6) * (i ? 1 : 0); const k = i ? ease(prog(t, a, .28)) : 1, X = W * k;
@@ -55,7 +55,7 @@ function steps(t) {
 function versus(t) {
   if (t < SP || t >= HA) return; const s = t - SP, k = ease(prog(t, SP, .3)), D = 760, L = H - D, z = 1 + .06 * ease(prog(t, AS, .25)); full('s7', t - SW[7]);
   x.drawImage(fr('weak', s + .6), 0, 170, W, D, 0, -D * (1 - k), W, D); x.drawImage(fr('split', s), (W - W / z) / 2, 270 + (L - L / z) / 2, W / z, L / z, 0, H - L * k, W, L); rr(0, D - 8, W, 16, 0, E.gold);
-  U.shade(260, .7); bottom(.4); stamp(t, SP + .2, 9, () => pill('"Make it look realistic"', 56, '#E3261B', E.white), W / 2, 670, 0, 1.6); stamp(t, SP + .55, 9, () => pill(t >= AS ? '7 SHABD: ASLI LAGRA!' : '7 SHABD WALA', 62, t >= AS ? MINT : E.gold, E.ink), W / 2, 850, 0, 1.8); note('Claude Opus 5.5 pe test kiya', 1650);
+  U.shade(260, .7); bottom(.4); stamp(t, SP + .2, 9, () => pill('"Make it look realistic"', 56, '#E3261B', E.white), W / 2, 670, 0, 1.6); stamp(t, SP + .55, 9, () => pill(t >= AS ? '7 CHEEZAAN: ASLI LAGRA!' : '7 CHEEZAAN WALA', 62, t >= AS ? MINT : E.gold, E.ink), W / 2, 850, 0, 1.8); note('Claude Opus 5.5 (paid plan) pe test kiya', 1650);
 }
 function finish(t) {
   if (t < CM) return; const s = t - CM; full('end', s, 1.08 - .06 * Math.min(1, s)); U.shade(760, .5); bottom(.5);
@@ -67,7 +67,7 @@ function finish(t) {
 }
 const over = t => { smoke(t); if (t >= AG && t < CL) title(t, AG, CL, 'CHARMINAR YA', 'AGARBATTI?!', E.gold, { p1: 112, p2: 140, rot: -.03, from: 2.6 }); if (t >= HA && t < CM) U.shade(960, .92); if (t >= HA && t < CM) title(t, t < WP - .55 ? HA : WP - .55, CM, t < WP - .55 ? 'HAU!' : 'AMMI KU', t < WP - .55 ? '' : 'WAPAS DO!', E.gold, { p2: t < WP - .55 ? 260 : 160, p1: 130, rot: .02 }); hook(t); bad(t); slots(t); steps(t); versus(t); };
 const inner = direct({ cafe, shots, hit, state, people, over, finish, LO, tags: TAGS, quiet: shots.map(s => s[0]), shakes: [[AG, .12], [WP, .05]] });
-export function draw(t, cover) { if (!cover && t >= .13) { if (t < V1 || t >= WK + .32 && t < AG || t >= S0 && t < HA || t >= CM) { x.globalAlpha = 1; over(t); finish(t); if (t < LO) U.handle(); U.talk(t, TAGS); return; } return inner(t); } x.globalAlpha = 1; x.drawImage(F.split[34], 0, 0, W, H); U.shade(1000, .62); bottom(.5); cafeMark(x, W / 2, 330, 170, { glowPx: 30 }); x.save(); x.translate(W / 2, 0); put(x, 'AI KU BAS BOLO', 0, 510, 100, E.white, 940); U.glowText('7 SHABD', 680, 230, E.gold, 960); x.restore(); stampless(); }
+export function draw(t, cover) { if (!cover && t >= .27) { if (t < V1 || t >= WK + .32 && t < AG || t >= S0 && t < HA || t >= CM) { x.globalAlpha = 1; over(t); finish(t); if (t < LO) U.handle(); U.talk(t, TAGS); return; } return inner(t); } x.globalAlpha = 1; x.drawImage(F.split[34], 0, 0, W, H); U.shade(1000, .62); bottom(.5); cafeMark(x, W / 2, 330, 170, { glowPx: 30 }); x.save(); x.translate(W / 2, 0); put(x, 'AI KU YE BOLO', 0, 510, 100, E.white, 940); U.glowText('7 CHEEZAAN', 670, 170, E.gold, 960); x.restore(); stampless(); }
 function stampless() { x.save(); x.translate(W / 2, 1480); pill('CHARMINAR BAARISH MEIN', 64, E.ember, E.white); x.restore(); }
 // ---- sounds ----
 hit(0, 'boom'); hit(0, 'rain', V1); hit(w(0, 3) - .1, 'pop'); hit(w(0, 8), 'scratch'); hit(V1, 'swipe'); hit(V1, 'cafe', WK - V1); hit(MB, 'pop'); hit(WK, 'whoosh'); hit(WK + .3, 'fail'); hit(AG, 'boom'); hit(AG + .1, 'trombone'); hit(CL, 'power'); hit(SB, 'pop'); for (let i = 0; i < 7; i++) hit(SB + .14 + i * .13, 'click');
