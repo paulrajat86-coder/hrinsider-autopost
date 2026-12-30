@@ -1,0 +1,13 @@
+{"out": "48 ghante.mp4", "beat": "folk", "tempo": 1.1, "tail": 3.1, "takes": "work/refund/el", "lines": [
+ {"src": "y2", "from": 0.102, "to": 4.07, "who": "you", "cap": "Cheez tooti hui aayi,|wapas bhi kar di,|~lekin paisa nahi aaya?", "at": [0.147, 0.48, 0.853, 1.08, 1.6, 1.96, 2.12, 2.24, 2.64, 3.04, 3.36, 3.6], "gap": 0.3},
+ {"src": "p", "from": 0.035, "to": 3.03, "who": "pooja", "cap": "~Company bolti:|~48 ghante!", "at": [0.08, 0.64, 1.44, 2.24], "gap": 0.3},
+ {"src": "c1", "from": 14.437, "to": 16.792, "who": "chicha", "cap": "~Chai bhi|~48 ghante mein aayegi!", "at": [14.482, 14.802, 14.962, 15.522, 15.762, 15.922], "gap": 0.45},
+ {"src": "y2", "from": 4.275, "to": 7.177, "who": "you", "cap": "~Gussa nahi,|~sabooth.|Gemini kholo.", "at": [4.32, 4.72, 5.36, 6.24, 6.64], "gap": 0.35},
+ {"src": "y2", "from": 7.305, "to": 12.057, "who": "you", "cap": "Teen cheez likho:|~kya mangaya,|~kis tareekh kya hua,|~kitna paisa.", "at": [7.35, 7.6, 7.84, 8.56, 8.72, 9.52, 9.76, 10.32, 10.56, 11.12, 11.44], "gap": 0.5},
+ {"src": "a1", "from": 16.515, "to": 22.11, "who": "ai", "cap": "Bill, tooti cheez ki photo,|wapsi ki raseed, aur unke|message ka screenshot rakho.", "at": [16.56, 17.28, 17.56, 17.813, 17.96, 18.56, 18.96, 19.12, 19.84, 20.12, 20.4, 20.72, 20.88, 21.36], "gap": 0.35},
+ {"src": "a1", "from": 22.115, "to": 29.75, "who": "ai", "cap": "~6, 10 aur 15 December:|~teen baar 48 ghante bola.|Mera poora|~2,499 wapas karo.", "at": [22.16, 22.8, 23.2, 23.4, 23.68, 24.64, 24.96, 25.2, 25.68, 25.96, 26.613, 26.96, 27.36, 28.72, 29.08], "gap": 0.35},
+ {"src": "y2", "from": 12.186, "to": 17.801, "who": "you", "cap": "Phir bhi nahi suna?|~1915 lagao,|consumer helpline.|Free ki shikayat.", "at": [12.231, 12.4, 12.52, 12.72, 13.44, 14.8, 15.36, 15.84, 16.64, 16.88, 16.96], "gap": 0.4},
+ {"src": "p", "from": 3.308, "to": 6.19, "who": "pooja", "cap": "Chicha, kal ki chai|~thandi thi.|Mera paisa?", "at": [3.353, 3.92, 4.08, 4.28, 4.56, 4.96, 5.44, 5.64], "gap": 0.4},
+ {"src": "c1", "from": 16.837, "to": 19.512, "who": "chicha", "cap": "~Hau,|~48 ghante mein!", "at": [16.882, 17.682, 18.562, 18.962], "gap": 1.0},
+ {"src": "y2", "from": 17.795, "to": 19.879, "who": "you", "cap": "Prompt hona?|REFUND likho!", "at": [17.84, 18.187, 18.8, 19.2], "gap": 0}
+]}

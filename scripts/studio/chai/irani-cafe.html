@@ -1,0 +1,132 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Irani cafe in 3 prompts</title>
+<style>body{margin:0;background:#3B1B34;overflow:hidden}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js"}}</script>
+<script type="module">
+import * as THREE from 'three';
+// A tiny Hyderabadi Irani cafe, written by Claude from the three prompts in prompts-irani.md. update(t, state, camera, renderer)
+// build 0..1: parts drop in. fan 0..1: the ceiling fan. colour, lights 0..1. chai 0..1: how full your cup is. night 0..1: sky.
+// dip: null or { y, broken, sink }: the biscuit. cups: empty cups on the table. hour: time on the wall clock. rent 0..1: Chicha at the table with the bill.
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), lerp = (a, b, k) => a + (b - a) * k, ease = k => k * k * (3 - 2 * k), PI = Math.PI;
+const back = k => 1 + 2.4 * (k - 1) ** 3 + 1.4 * (k - 1) ** 2, CLAY = new THREE.Color('#D8C3B2');
+
+function iraniCafe() {
+  const scene = new THREE.Scene(), day = new THREE.Color('#EFE3D8'), dusk = new THREE.Color('#3B1B34'), dark = new THREE.Color('#0A0D1C'), parts = [], paint = [], prints = [], lights = [], halos = [];
+  scene.background = day.clone();
+  const hemi = new THREE.HemisphereLight('#ffffff', '#c9a88f', 1.7), sun = new THREE.DirectionalLight('#fff4e6', 2.1);
+  sun.position.set(-4, 9, 8); sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048); sun.shadow.radius = 4; sun.shadow.normalBias = .03; sun.shadow.bias = -.0008;
+  Object.assign(sun.shadow.camera, { left: -5, right: 5, top: 6, bottom: -5, near: 1, far: 26 }); scene.add(hemi, sun);
+
+  // ---- helpers ----
+  const rounded = (w, h, d, r) => { r = Math.min(r, w / 2.05, h / 2.05); const s = new THREE.Shape(), x = w / 2 - r, y = h / 2 - r; s.absarc(x, y, r, 0, PI / 2); s.absarc(-x, y, r, PI / 2, PI); s.absarc(-x, -y, r, PI, PI * 1.5); s.absarc(x, -y, r, PI * 1.5, PI * 2); const b = Math.min(.03, d / 4), g = new THREE.ExtrudeGeometry(s, { depth: d - b * 2, bevelSize: b, bevelThickness: b, bevelOffset: -b, bevelSegments: 3, curveSegments: 8 }); g.translate(0, 0, -d / 2 + b); return g; };
+  const mat = (col, o = {}) => { const m = new THREE.MeshStandardMaterial({ color: CLAY, roughness: .6, ...o }); m.userData.to = new THREE.Color(col); paint.push(m); return m; };
+  const mesh = (geo, col, o) => { const m = new THREE.Mesh(geo, col.isMaterial ? col : mat(col, o)); m.castShadow = m.receiveShadow = true; return m; };
+  const box = (w, h, d, col, r = .06, o) => mesh(rounded(w, h, d, r), col, o), cyl = (a, b, h, col, o, n = 28) => mesh(new THREE.CylinderGeometry(a, b, h, n), col, o), ball = (r, col, o) => mesh(new THREE.SphereGeometry(r, 24, 18), col, o);
+  const lathe = (p, col, o) => mesh(new THREE.LatheGeometry(p.map(q => new THREE.Vector2(...q)), 40), col, o);
+  const at = (o, x, y, z, rx = 0, ry = 0, rz = 0) => { o.position.set(x, y, z); o.rotation.set(rx, ry, rz); return o; }, grp = (...o) => { const g = new THREE.Group(); g.add(...o); return g; };
+  const part = (o, x = 0, y = 0, z = 0) => { const g = grp(o); g.position.set(x, y, z); g.userData.home = y; scene.add(g); parts.push(g); return g; };
+  const tex = (w, h, draw) => { const c = document.createElement('canvas'); c.width = w; c.height = h; draw(c.getContext('2d'), w, h); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t; };
+  const print = (w, h, px, draw, lit) => { const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE[lit ? 'MeshBasicMaterial' : 'MeshStandardMaterial']({ map: tex(w * px, h * px, draw), transparent: true, opacity: 0, ...(lit ? {} : { roughness: .5 }) })); m.receiveShadow = !lit; prints.push(m); return m; };
+  const say = (x, s, X, Y, px, col, wt = 900) => { x.font = `${wt} ${px}px Unbounded, Arial Black, sans-serif`; x.fillStyle = col; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(s, X, Y); };
+  const soft = tex(128, 128, x => { const g = x.createRadialGradient(64, 64, 0, 64, 64, 64); g.addColorStop(0, 'rgba(255,255,255,1)'); g.addColorStop(.3, 'rgba(255,255,255,.35)'); g.addColorStop(1, 'rgba(255,255,255,0)'); x.fillStyle = g; x.fillRect(0, 0, 128, 128); });
+  const halo = (s, col, a = .7) => { const m = new THREE.Sprite(new THREE.SpriteMaterial({ map: soft, color: col, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, opacity: 0 })); m.scale.setScalar(s); halos.push([m, a]); return m; };
+  const lamp = (col, power, dist, x, y, z) => { const l = new THREE.PointLight(col, 0, dist, 1.6); l.userData.power = power; l.position.set(x, y, z); lights.push(l); scene.add(l); return l; };
+  const rod = (a, b, r = .055) => { const d = b.clone().sub(a); return [d.length(), a.clone().add(b).multiplyScalar(.5), new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0, 1, 0), d.normalize()), r]; };
+
+  // ---- prompt 1: the parts, in the order they drop ----
+  const FW = 4.9, FD = 4.1, tiles = print(FW - .1, FD - .1, 160, (x, w, h) => { const n = 12, s = w / n; for (let i = 0; i < n; i++) for (let j = 0; j < h / s; j++) { x.fillStyle = (i + j) % 2 ? '#F4E3C6' : '#A63A2A'; x.fillRect(i * s, j * s, s, s); x.fillStyle = (i + j) % 2 ? '#A63A2A' : '#F4E3C6'; x.beginPath(); x.arc(i * s + s / 2, j * s + s / 2, s * .13, 0, 7); x.fill(); } });
+  part(grp(at(box(FW, .34, FD, '#7A3B2C', .05), 0, -.17, 0), at(tiles, 0, .004, 0, -PI / 2)));
+  const stoneC = '#E3BE8C', arch = (w, h) => { const s = new THREE.Shape(); s.moveTo(-w / 2, 0); s.lineTo(-w / 2, h * .55); s.quadraticCurveTo(-w / 2, h * .85, 0, h); s.quadraticCurveTo(w / 2, h * .85, w / 2, h * .55); s.lineTo(w / 2, 0); return new THREE.ShapeGeometry(s, 12); };
+  const holes = mat('#6B3A2A'), minar = (x, z) => grp(at(cyl(.24, .28, 5.6, stoneC), x, 2.8, z), ...[2.5, 3.5, 4.4, 5.3].map(y => at(cyl(.37, .3, .14, '#F2D6A8'), x, y, z)), at(cyl(.2, .22, .55, stoneC), x, 5.85, z), at(lathe([[0, .62], [.03, .5], [.12, .4], [.24, .24], [.25, .12], [.18, 0], [0, 0]], '#F2D6A8'), x, 6.1, z), at(cyl(.012, .02, .3, '#D9A441', {}, 8), x, 6.85, z));
+  part(grp(at(box(3.0, 2.9, 1.6, stoneC, .04), 0, 1.45, 0), at(mesh(arch(1.5, 2.3), holes), 0, 0, .82), at(box(3.2, .16, 1.8, '#F2D6A8', .03), 0, 2.95, 0), at(box(2.7, .85, 1.4, stoneC, .03), 0, 3.42, 0), ...[-2, -1, 0, 1, 2].map(i => at(mesh(arch(.34, .56), holes), i * .5, 3.12, .72)), at(box(2.95, .13, 1.6, '#F2D6A8', .03), 0, 3.88, 0), ...[-3, -2, -1, 0, 1, 2, 3].map(i => at(cyl(.02, .1, .22, '#F2D6A8', {}, 10), i * .4, 4.04, .66)), minar(-1.6, .75), minar(1.6, .75), minar(-1.6, -.75), minar(1.6, -.75)), 0, -.3, -4.6);
+  part(grp(at(box(FW, 2.75, .16, '#F1DDB6', .03), 0, 1.37, 0), at(box(FW + .02, 1.05, .2, '#1F7F7C', .03), 0, .53, .01), at(box(FW + .1, .1, .26, '#6B3B22', .03), 0, 1.08, .02), at(box(FW + .1, .14, .3, '#6B3B22', .04), 0, 2.78, 0)), 0, 0, -1.95);
+  part(grp(at(box(1.75, .92, .7, '#7B3F22', .05), 0, .46, 0), at(box(1.9, .09, .84, '#E9E4DC', .03), 0, .96, 0), ...[-1, 0, 1].map(i => at(box(.46, .52, .04, '#C98A4B', .03), i * .54, .47, .355))), -1.42, 0, -.75);
+  const jar = (c, l) => grp(at(cyl(.15, .15, .34, c, { roughness: .25 }), 0, .17, 0), at(cyl(.13, .13, .07, l), 0, .375, 0)), brass = { roughness: .28, metalness: .45 };
+  part(grp(at(jar('#E8A04A', '#E8432E'), .3, 0, .08), at(jar('#F4D9A0', '#1F7F7C'), .66, 0, .08), at(lathe([[0, 0], [.17, 0], [.17, .05], [.1, .1], [.23, .2], [.25, .42], [.17, .6], [.07, .66], [.05, .74], [0, .76]], '#D9A441', brass), -.62, 0, 0), at(cyl(.02, .02, .16, '#D9A441', brass), -.62, .2, .28, PI / 2)), -1.42, 1.005, -.75);
+  const chair = () => grp(at(cyl(.25, .24, .06, '#6B3420'), 0, .5, 0), ...[[-1, -1], [1, -1], [-1, 1], [1, 1]].map(([a, b]) => at(cyl(.022, .026, .5, '#6B3420', {}, 10), a * .17, .25, b * .17)), at(mesh(new THREE.TorusGeometry(.23, .024, 10, 28, PI), '#6B3420'), 0, .86, -.22), ...[-1, 1].map(s => at(cyl(.024, .024, .38, '#6B3420', {}, 10), s * .23, .69, -.22)), at(cyl(.016, .016, .5, '#6B3420', {}, 8), 0, .78, -.22));
+  const TX = .5, TZ = .62, TY = .93, marble = print(1.56, 1.56, 300, (x, w) => { x.beginPath(); x.arc(w / 2, w / 2, w / 2, 0, 7); x.fillStyle = '#F6F3EE'; x.fill(); x.clip(); x.strokeStyle = 'rgba(120,120,135,.35)'; for (let i = 0; i < 9; i++) { x.lineWidth = 1.5 + i % 3; x.beginPath(); x.moveTo(i * 62 - 40, 0); x.bezierCurveTo(i * 70 + 60, 150, i * 40 - 60, 300, i * 66 + 40, w); x.stroke(); } });
+  part(grp(at(cyl(.8, .8, .07, '#E9E4DC', { roughness: .25 }, 56), 0, TY - .035, 0), at(marble, 0, TY + .003, 0, -PI / 2), at(cyl(.06, .08, .85, '#2A2422'), 0, .45, 0), at(cyl(.3, .38, .06, '#2A2422'), 0, .03, 0)), TX, 0, TZ);
+  part(grp(at(chair(), TX, 0, -.42), at(chair(), 1.72, 0, .55, 0, -PI / 2 + .25)));
+  part(grp(box(2.5, .56, .1, '#8E1F16', .06), at(print(2.4, .48, 400, (x, w, h) => { x.fillStyle = '#7A150E'; x.fillRect(0, 0, w, h); x.strokeStyle = '#FFD25A'; x.lineWidth = 8; x.strokeRect(14, 14, w - 28, h - 28); say(x, 'IRANI CAFE', w / 2, h / 2 + 6, 108, '#FFD25A'); }, 1), 0, 0, .053)), -.35, 2.34, -1.8);
+  const hands = [[.14, .035], [.2, .022]].map(([l, w]) => grp(at(new THREE.Mesh(new THREE.BoxGeometry(w, l, .01), new THREE.MeshBasicMaterial({ color: '#1A1210' })), 0, l / 2, 0))); hands[0].position.z = .062; hands[1].position.z = .07;
+  part(grp(at(cyl(.33, .33, .09, '#6B3B22', {}, 48), 0, 0, 0, PI / 2), at(new THREE.Mesh(new THREE.CircleGeometry(.28, 48), new THREE.MeshBasicMaterial({ map: tex(400, 400, x => { x.fillStyle = '#FFF8EA'; x.fillRect(0, 0, 400, 400); for (let i = 1; i < 13; i++) { const a = i * PI / 6; say(x, String(i), 200 + Math.sin(a) * 155, 200 - Math.cos(a) * 155, 42, '#1A1210', 800); } }) })), 0, 0, .05), ...hands), 1.72, 2.22, -1.83);
+  part(at(grp(box(.94, .62, .03, '#1C3A2E', .02), at(print(.9, .58, 500, (x, w, h) => { x.fillStyle = '#17352A'; x.fillRect(0, 0, w, h); say(x, 'UDHAAR', w / 2, h * .32, 74, '#FFF3D6'); say(x, 'KAL MILEGA', w / 2, h * .68, 52, '#FFD25A'); }), 0, 0, .02)), 0, 0, 0, 0, 0, -.03), -1.42, .5, -.36);
+  // people: a body, a head that can turn and talk, and arms that reach for a point
+  const people = [], V = (x, y, z) => new THREE.Vector3(x, y, z);
+  function person({ shirt, skin = '#C98C63', hair = '#1A1210', sit = 0, vest, tash, glasses, cap }) {
+    const g = new THREE.Group(), head = new THREE.Group(), mouth = at(mesh(new THREE.SphereGeometry(.05, 18, 12), '#4A1410'), 0, -.095, .185), eyes = [-1, 1].map(s => at(ball(.024, '#120d0b'), s * .08, .025, .195)); mouth.scale.set(1, .3, .4);
+    g.add(at(mesh(new THREE.CapsuleGeometry(.27, .5, 8, 24), shirt), 0, 1.05, 0)); if (vest) g.add(at(mesh(new THREE.CapsuleGeometry(.285, .3, 8, 24), vest), 0, .98, 0));
+    head.add(ball(.215, skin, { roughness: .7 }), at(mesh(new THREE.SphereGeometry(.23, 24, 14, 0, PI * 2, 0, 1.25), hair), 0, .03, -.025, -.28), mouth, ...eyes, ...[-1, 1].map(s => at(ball(.045, skin), s * .21, 0, 0)), ...[-1, 1].map(s => at(box(.085, .022, .02, hair, .01), s * .08, .085, .2, 0, 0, s * -.08))); head.position.y = 1.74;
+    if (!sit) for (const q of [-1, 1]) g.add(at(cyl(.09, .08, .56, '#4A3B36'), q * .13, .28, 0), at(box(.17, .1, .27, '#2A2422', .04), q * .13, .05, .05));
+    if (tash) head.add(...[-1, 1].map(s => at(box(.13, .055, .05, hair, .025), s * .055, -.05, .205, 0, 0, s * -.25))); if (glasses) head.add(...[-1, 1].map(s => at(mesh(new THREE.TorusGeometry(.058, .009, 8, 24), '#2A2422'), s * .08, .025, .215)), at(box(.05, .012, .012, '#2A2422', .004), 0, .03, .225));
+    if (cap) head.add(at(cyl(.18, .215, .1, cap), 0, .17, -.03, -.12));
+    const limb = [-1, 1].map(s => { const a = cyl(.058, .062, 1, shirt, {}, 14), h = ball(.078, skin, { roughness: .7 }); g.add(a, h); return { s, a, h }; }); g.add(head); g.userData = { head, mouth, eyes, limb, sit };
+    g.reach = (i, p) => { const { s, a, h } = limb[i], from = V(s * .27, 1.3, .03), [len, mid, q] = rod(from, p); a.scale.y = len; a.position.copy(mid); a.quaternion.copy(q); h.position.copy(p); }; g.reach(0, V(-.36, .82, .12)); g.reach(1, V(.36, .82, .12)); people.push(g); return g;
+  }
+  const chicha = person({ shirt: '#F3EBDD', vest: '#7A2430', hair: '#B9B4AE', tash: 1, glasses: 1 }), chichaP = part(chicha, -1.42, 0, -1.3);
+  const you = person({ shirt: '#F0521F', sit: 1 }), youP = part(you, TX, -.2, -.3);
+  const N = parts.length;
+  // the fan hangs from a beam that reaches out over the room
+  const blades = grp(...[0, 1, 2].map(i => { const g = grp(at(box(1.05, .16, .025, '#8A4B2A', .04), .68, 0, 0, PI / 2 - .18)); g.rotation.y = i * PI * 2 / 3; return g; }), cyl(.15, .17, .13, '#D9A441', brass)), swing = grp(at(cyl(.022, .022, .62, '#2A2422', {}, 10), 0, -.31, 0), at(blades, 0, -.66, 0)), fan = grp(at(box(.12, .12, 2.6, '#6B3B22', .03), 0, .04, -.95), at(swing, 0, 0, 0)); scene.add(fan);
+  const friend = person({ shirt: '#3E7BD6', hair: '#241812' }); scene.add(friend);
+
+  // ---- prompt 2: colour, lights, chai and the biscuit ----
+  const bulbM = new THREE.MeshBasicMaterial({ color: '#CDB9A8' }), bulbs = Array.from({ length: 11 }, (_, i) => { const x = (i - 5) * .47, g = grp(at(new THREE.Mesh(new THREE.SphereGeometry(.055, 14, 10), bulbM), 0, 0, 0), halo(.7, '#FF9A3D')); return at(g, x, 2.72 - .12 * Math.cos(x * 1.3), -1.62); }); scene.add(...bulbs);
+  lamp('#FFA048', 5.2, 7, .2, 2.35, .2); lamp('#FFB468', 4, 4.5, -1.4, 2.1, -.2); lamp('#FFB060', 26, 8, 0, 1.6, -2.75); const signH = halo(3.2, '#FF5A20', .3); at(signH, -.35, 2.34, -1.7); scene.add(signH);
+  const white = { roughness: .22 }, cupG = () => grp(lathe([[0, 0], [.09, 0], [.1, .02], [.155, .1], [.175, .22], [.165, .22], [.145, .1], [.09, .03], [0, .03]], '#FBF7F0', white), at(mesh(new THREE.TorusGeometry(.06, .016, 8, 20), '#FBF7F0', white), .19, .13, 0), at(lathe([[0, .0], [.13, .0], [.27, .045], [.265, .055], [.12, .015], [0, .015]], '#FBF7F0', white), 0, -.012, 0), at(mesh(new THREE.TorusGeometry(.171, .006, 6, 36), '#B4392B'), 0, .2, 0, PI / 2));
+  const CUP = V(TX - .26, TY + .03, TZ + .3), cup = at(cupG(), ...CUP.toArray()), cup2 = at(cupG(), TX + .3, TY + .03, TZ + .36), tea = () => { const m = cyl(.16, .1, 1, '#C07A3E', { roughness: .25 }, 36); m.scale.y = .01; return m; }, tea1 = tea(), tea2 = tea(); scene.add(cup, cup2, tea1, tea2);
+  const kettle = grp(lathe([[0, 0], [.25, 0], [.29, .05], [.27, .22], [.17, .36], [.1, .4], [0, .41]], '#C9D3DC', { roughness: .28, metalness: .35 }), at(cyl(.03, .055, .34, '#C9D3DC', { roughness: .28, metalness: .35 }), .33, .25, 0, 0, 0, -.8), at(mesh(new THREE.TorusGeometry(.2, .025, 10, 24, PI), '#222222'), 0, .38, 0)); scene.add(kettle);
+  const stream = new THREE.Mesh(new THREE.CylinderGeometry(.02, .013, 1, 10), new THREE.MeshStandardMaterial({ color: '#C27536', roughness: .3, emissive: '#5a2a08' })); scene.add(stream);
+  const cookie = tex(256, 256, x => { x.fillStyle = '#E0A050'; x.fillRect(0, 0, 256, 256); const g = x.createRadialGradient(128, 128, 30, 128, 128, 128); g.addColorStop(0, 'rgba(255,220,150,.7)'); g.addColorStop(.75, 'rgba(230,160,80,0)'); g.addColorStop(1, 'rgba(150,80,25,.8)'); x.fillStyle = g; x.fillRect(0, 0, 256, 256); x.fillStyle = 'rgba(140,75,25,.5)'; for (let i = 0; i < 26; i++) { x.beginPath(); x.arc(128 + Math.cos(i * 2.4) * i * 4.2, 128 + Math.sin(i * 2.4) * i * 4.2, 3, 0, 7); x.fill(); } });
+  const cm = new THREE.MeshStandardMaterial({ map: cookie, roughness: .8 }), ce = new THREE.MeshStandardMaterial({ color: '#C98A3E', roughness: .8 }), half = a => { const m = new THREE.Mesh(new THREE.CylinderGeometry(.15, .15, .045, 32, 1, false, a, PI), [ce, cm, cm]); m.rotation.x = PI / 2; m.castShadow = true; return grp(m); }, top = half(-PI / 2 + PI), low = half(-PI / 2), crumbs = Array.from({ length: 14 }, (_, i) => { const m = new THREE.Mesh(new THREE.BoxGeometry(.02, .02, .02), ce); m.userData = [i * 2.4, .5 + (i * 37 % 10) / 10]; scene.add(m); return m; }); scene.add(top, low);
+  const plate = grp(lathe([[0, 0], [.16, 0], [.26, .03], [.255, .04], [.15, .012], [0, .012]], '#AEB8C2', { roughness: .3, metalness: .35 }), ...[0, 1, 2].map(i => { const m = new THREE.Mesh(new THREE.CylinderGeometry(.13, .13, .04, 28), [ce, cm, cm]); m.castShadow = true; return at(m, (i - 1) * .05, .035 + i * .042, (i % 2) * .03, 0, i, 0); })); at(plate, TX + .05, TY + .01, TZ - .12); scene.add(plate);
+  let s = 7; const rnd = () => (s = (s * 1664525 + 1013904223) >>> 0) / 4294967296;
+  const puffs = Array.from({ length: 18 }, (_, i) => { const p = new THREE.Sprite(new THREE.SpriteMaterial({ map: soft, color: '#FFE3C4', transparent: true, depthWrite: false, opacity: 0 })); p.userData = [i % 3 ? 0 : 1, rnd(), rnd() * 6.28]; scene.add(p); return p; });
+
+  // ---- prompt 3: three hours later ----
+  const pile = Array.from({ length: 22 }, (_, i) => { const stack = i % 4, lvl = Math.floor(i / 4), a = [2.62, .42, 3.2, -.08][stack], r = [.6, .6, .58, .6][stack], g = cupG(); g.userData = [TX + Math.cos(a) * r, TY + .03 + lvl * .17, TZ - Math.sin(a) * r * .9, (rnd() - .5) * .16, rnd() * 6]; scene.add(g); return g; });
+  const billT = print(.42, 1.0, 500, (x, w, h) => { x.fillStyle = '#FFFDF6'; x.fillRect(0, 0, w, h); say(x, 'BILL', w / 2, 48, 52, '#B4392B'); x.fillStyle = '#1A1210'; x.fillRect(18, 88, w - 36, 4); say(x, '1 CHAI', w / 2, 140, 34, '#1A1210'); say(x, '+', w / 2, 196, 40, '#1A1210'); say(x, '3 GHANTE', w / 2, 250, 31, '#1A1210'); say(x, 'KA', w / 2, 300, 31, '#1A1210'); say(x, 'KIRAYA', w / 2, 366, 41, '#B4392B'); x.fillStyle = '#1A1210'; x.fillRect(18, 410, w - 36, 4); say(x, 'UDHAAR NAHI', w / 2, 448, 22, '#1A1210'); }), bill = grp(billT); billT.material.side = 2; prints.splice(prints.indexOf(billT), 1); billT.material.opacity = 1; scene.add(bill);
+  const fill = new THREE.PointLight('#FFE2C8', 0, 12, 1.2); fill.position.set(.4, 2.1, 4.2); scene.add(fill);
+  const spot = new THREE.SpotLight('#FFE9C8', 0, 12, .3, .7, 1); scene.add(spot, spot.target);
+
+  const col = new THREE.Color(), sitY = -.2;
+  function update(t, st, cam, gl) {
+    const { build = 1, fan: fk = 1, colour = 1, light = 1, chai = 1, pour = 0, dip = null, night = 0, cups = 0, hour = 5.1, rent = 0, bowed = 0, talk = {}, look = 0, friendX = null, dim = 0, chairSpot = 0, wave = 0, pouring = 1 } = st, n = ease(clamp(colour)), li = ease(clamp(light)), N3 = N + 3;
+    parts.forEach((p, i) => { const k = clamp((build * N3 - i) / 3); p.visible = k > 0; p.position.y = p.userData.home + (1 - back(k)) * 5; p.scale.set(1, 1 + .16 * Math.sin(k * PI) * (k > .6 ? -1 : 1), 1); });
+    const all = clamp(build * N3 - N - 1.2); for (const o of [cup, cup2, plate]) { o.visible = all > 0; o.scale.setScalar(Math.max(.01, back(all))); }
+    paint.forEach((m, i) => { m.color.copy(CLAY).lerp(m.userData.to, ease(clamp(colour * 2.2 - (i / paint.length) * 1.2))); }); prints.forEach(m => { m.material.opacity = n; }); hands.forEach(h => { h.visible = true; });
+    col.copy(dusk).lerp(dark, night); scene.background.copy(day).lerp(col, n).multiplyScalar(1 - dim * .8);
+    const D = 1 - dim * .86; hemi.intensity = lerp(1.7, lerp(.85, .55, night), n) * D; hemi.color.set('#ffffff').lerp(new THREE.Color('#c9a0b8').lerp(new THREE.Color('#7f95d8'), night), n); hemi.groundColor.set('#c9a88f').lerp(new THREE.Color('#3a1c26'), n); sun.intensity = lerp(2.1, lerp(1.15, .4, night), n) * D; sun.color.set('#fff4e6').lerp(new THREE.Color('#FFB27A').lerp(new THREE.Color('#8fa8ff'), night), n);
+    fill.intensity = 7 * li * (1 - dim); const flick = 1 + .03 * Math.sin(t * 23); lights.forEach(l => { l.intensity = l.userData.power * li * flick * D; }); halos.forEach(([h, a]) => { h.material.opacity = a * li * flick * D; h.visible = li > .01; }); bulbM.color.set('#CDB9A8').lerp(new THREE.Color('#FFF3CF'), li).multiplyScalar(D);
+    bulbs.forEach((b, i) => { b.visible = light > i * .08 && build >= 1; });
+    // clock and fan
+    hands[0].rotation.z = -hour / 12 * PI * 2; hands[1].rotation.z = -(hour % 1) * PI * 2;
+    fan.visible = fk > 0; fan.position.set(.55, 3.72 + (1 - back(clamp(fk))) * 4, .0); blades.rotation.y = t * 9 * clamp(fk * 2 - 1); swing.rotation.z = .13 * Math.sin(t * 7) * (1 + 1.5 * bump(fk)); swing.rotation.x = .07 * Math.sin(t * 5.3);
+    // people
+    const mouthOpen = (g, on) => { g.userData.mouth.scale.y = on ? .35 + .75 * Math.abs(Math.sin(t * 17) * Math.sin(t * 6.1 + 1)) : .22; g.userData.mouth.scale.x = on ? .9 : 1.15; }; people.forEach((g, i) => { const bl = (t * .37 + i * .31) % 1 < .035 ? .1 : 1; g.userData.eyes.forEach(e => { e.scale.y = bowed > .5 ? .12 : bl; }); });
+    mouthOpen(you, talk.you); mouthOpen(chicha, talk.chicha); mouthOpen(friend, talk.dost);
+    const yh = you.userData.head; yh.rotation.set(.55 * bowed + .05 * Math.sin(t * 2.2) + (dip ? .22 : 0), look + .06 * Math.sin(t * 1.3), talk.you ? .05 * Math.sin(t * 5) : 0);
+    you.reach(0, wave > 0 ? V(-.5, 1.5 + .06 * Math.sin(t * 14), .22 + .05 * Math.cos(t * 14)) : V(-.3, 1.17, .42)); you.reach(1, V(.33, 1.17, .42));
+    const ck = ease(clamp(rent)); chichaP.position.x = lerp(-1.42, -.62, ck); chichaP.position.z = lerp(-1.3, .72, ck); chicha.rotation.y = lerp(.15, .75, ck); chicha.position.y = rent > 0 && rent < 1 ? .07 * Math.abs(Math.sin(rent * PI * 4)) : 0; chicha.userData.head.rotation.set(.5 * bowed, talk.chicha ? .1 * Math.sin(t * 4) : 0, talk.chicha ? .07 * Math.sin(t * 6) : 0);
+    const show = st.bill ?? 0, side = rent > .5 ? 0 : 1, bh = V(side ? .52 : -.72, 1.95 + .03 * Math.sin(t * 9), .3), free = V(side ? -.36 : .36, talk.chicha ? 1.25 + .07 * Math.sin(t * 8) : 1.02, .4); chicha.reach(side, show > 0 ? bh : V(side ? .36 : -.36, 1.02, .4)); chicha.reach(1 - side, free); chichaP.updateMatrixWorld(true); bill.visible = show > 0; if (bill.visible) { bill.position.copy(bh.clone().add(V(side ? .1 : -.08, .04, .09)).applyMatrix4(chicha.matrixWorld)); bill.rotation.set(.04 * Math.sin(t * 6), chicha.rotation.y * .45, .05 * Math.sin(t * 5)); bill.scale.set(1, Math.max(.05, back(clamp(show))), 1); billT.position.y = -.5; }
+    friend.visible = friendX !== null; if (friendX !== null) { const walk = st.friendWalk ? 1 : 0; friend.position.set(friendX, .06 * Math.abs(Math.sin(t * 9)) * walk, 1.0); friend.rotation.set(0, walk ? -1.1 : -.45, .05 * Math.sin(t * 9) * walk); friend.reach(0, V(-.55, 1.62 + .07 * Math.sin(t * 12), .2)); }
+    // chai
+    for (const [m, c, q] of [[tea1, cup, chai], [tea2, cup2, chai]]) { m.visible = q > .02 && all > 0; const h = .15 * clamp(q); m.scale.set(.62 + .3 * clamp(q), Math.max(.01, h), .62 + .3 * clamp(q)); m.position.set(c.position.x, c.position.y + .035 + h / 2, c.position.z); }
+    kettle.visible = pour > 0; stream.visible = pour > .55 && pouring > 0; if (kettle.visible) { const k = ease(clamp(pour * 1.8)); kettle.position.set(CUP.x - .62, CUP.y + lerp(2.6, .72, k), CUP.z); kettle.rotation.z = -.62 * k; kettle.updateMatrixWorld(true); const sp = V(.455, .37, 0).applyMatrix4(kettle.matrixWorld), [len, mid, q] = rod(sp, V(CUP.x, CUP.y + .05 + .13 * chai, CUP.z)); stream.position.copy(mid); stream.scale.y = len; stream.quaternion.copy(q); }
+    puffs.forEach(p => { const [w, q, a] = p.userData, c = (t * .42 + q) % 1, o = w ? cup2 : cup; p.position.set(o.position.x + .07 * Math.sin(c * 5 + a), o.position.y + .22 + c * .8, o.position.z); p.material.opacity = .3 * clamp((chai - .4) * 2) * Math.sin(c * PI) * D * (1 - clamp(cups / 3)); p.scale.setScalar(.2 + c * .45); });
+    // biscuit: your hand dips it, the wet half lets go
+    top.visible = low.visible = !!dip; crumbs.forEach(c => { c.visible = false; }); if (dip) { const y = CUP.y + dip.y; top.position.set(CUP.x, y, CUP.z); top.rotation.z = .06 * Math.sin(t * 9); const f = dip.broken || 0; low.position.set(CUP.x + .02 * f, lerp(y, CUP.y + .27, clamp(f * 2)) - .3 * (dip.sink || 0), CUP.z); low.rotation.set(0, 0, top.rotation.z * (1 - f) + .5 * f + .15 * Math.sin(t * 6) * f); low.position.x -= .05 * f; low.scale.setScalar(1 - .45 * (dip.sink || 0)); low.visible = (dip.sink || 0) < .75; if (f > 0) crumbs.forEach(c => { const [a, v] = c.userData, q = f * .5; c.visible = f < 1; c.position.set(CUP.x + Math.cos(a) * v * q * .5, y - .05 + v * q * .8 - 2.2 * q * q, CUP.z + Math.sin(a) * v * q * .5); });
+      you.updateMatrixWorld(true); you.reach(0, you.worldToLocal(V(CUP.x, y + .17, CUP.z - .03))); }
+    pile.forEach((g, i) => { const k = clamp(cups - i), [x, y, z, r, a] = g.userData; g.visible = k > 0; g.position.set(x, y + (1 - back(k)) * 1.6, z); g.rotation.set(r, a, r * .6); });
+    spot.intensity = 60 * chairSpot + 34 * bowed; spot.position.set(chairSpot ? 1.72 : CUP.x, 6, chairSpot ? 1.4 : 1.6); spot.target.position.set(chairSpot ? 1.72 : CUP.x, .5, chairSpot ? .55 : CUP.z); spot.angle = chairSpot ? .16 : .22;
+    gl.render(scene, cam);
+  }
+  const bump = k => Math.sin(PI * clamp(k));
+  return { scene, update, N, CUP, table: [TX, TY, TZ], person, people };
+}
+
+// play the three prompts one after another, then keep the cafe running
+const gl = new THREE.WebGLRenderer({ antialias: true }), cam = new THREE.PerspectiveCamera(39.5, 1, .1, 120), cafe = iraniCafe(); document.body.append(gl.domElement);
+gl.shadowMap.enabled = true; gl.shadowMap.type = THREE.PCFSoftShadowMap; gl.toneMapping = THREE.NoToneMapping;
+const fit = () => { gl.setPixelRatio(Math.min(devicePixelRatio, 2)); gl.setSize(innerWidth, innerHeight); cam.aspect = innerWidth / innerHeight; cam.updateProjectionMatrix(); }; addEventListener('resize', fit); fit();
+gl.setAnimationLoop(ms => { const t = ms / 1000, a = .3 * Math.sin(t * .35), d = cam.aspect < .8 ? 7.4 / cam.aspect : 13, q = clamp((t - 11) / 4), late = t > 15; cam.position.set(Math.sin(a) * d, 4, Math.cos(a) * d); cam.lookAt(0, 2.5, -.5); cafe.update(t, { build: clamp(t / 4), fan: clamp((t - 4.4) / .4), colour: clamp((t - 6) / 1), light: clamp((t - 6.5) / .6), pour: t > 7.6 && t < 9.4 ? clamp((t - 7.6) / .4) * clamp((9.4 - t) / .2) : 0, pouring: t > 7.9 && t < 9.1 ? 1 : 0, chai: clamp((t - 8) / 1.1), hour: 5.08 + 3.09 * q, night: q, cups: 22 * q, rent: clamp((t - 15) / .6), bill: clamp((t - 15.6) / .3), talk: { chicha: late && t < 18 }, friendX: t > 18 ? Math.max(2, 4.4 - (t - 18) * 1.6) : null, friendWalk: t < 19.5 }, cam, gl); });
+</script></html>

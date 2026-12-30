@@ -1,0 +1,12 @@
+{"out": "Rejected for sounding like AI.mp4", "speed": 1.12, "tail": 0.7, "lines": [
+ {"say": "Rejected. For sounding like A.I.", "cap": "~Rejected.|~For sounding like AI.", "gap": 0.25},
+ {"say": "And you wrote every word yourself.", "cap": "And you wrote|every word yourself.", "gap": 0.25},
+ {"say": "Greenhouse asked employers in the U S. Nine in ten think they've turned away real people.", "cap": "Greenhouse asked|employers in the US.|~9 in 10|think they've|turned away|real people.", "gap": 0.25},
+ {"say": "Because the application looked fake, or A.I. made.", "cap": "Because|the application|looked fake,|or AI made.", "gap": 0.3},
+ {"say": "So what gives it away? Resume writers flag stock phrases the most.", "cap": "So what|gives it away?|Resume writers flag|~stock phrases|the most."},
+ {"say": "Results driven. Proven track record. Delete them.", "cap": "~Results driven.|~Proven track record.|~Delete them.", "gap": 0.3},
+ {"say": "Write what you actually did. With a number.", "cap": "Write what|you actually did.|With a number.", "gap": 0.25},
+ {"say": "Then read it out loud. If you'd never say it, rewrite it.", "cap": "Then read it|out loud.|If you'd never say it,|rewrite it.", "gap": 0.25},
+ {"say": "Let A.I. check your C V. Don't let it be your voice.", "cap": "Let AI|check your CV.|Don't let it|be your voice.", "gap": 0.3},
+ {"say": "Send this to a friend who's applying. And follow HR Insider.", "cap": "Send this|to a friend|who's applying.|And follow|HR Insider."}
+]}

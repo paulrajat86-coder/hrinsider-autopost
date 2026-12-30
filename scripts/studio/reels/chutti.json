@@ -1,0 +1,14 @@
+{"out": "Kiski chutti.mp4", "beat": "folk", "tempo": 1.1, "tail": 3.1, "takes": "work/chutti/el", "lines": [
+ {"src": "y3", "from": 26.755, "to": 30.279, "who": "you", "cap": "Dukaan mein paanch log,|aur har hafte|~chutti pe jhagda?", "at": [26.8, 27.173, 27.44, 27.76, 28.213, 28.48, 28.64, 29.04, 29.36, 29.52], "gap": 0.3},
+ {"src": "r", "from": 7.155, "to": 9.79, "who": "rahul", "cap": "Mangal ku|~meri nani beemar hai!", "at": [7.2, 7.6, 8.24, 8.56, 8.88, 9.28], "gap": 0.35},
+ {"src": "c2", "from": 4.675, "to": 7.737, "who": "chicha", "cap": "Teri nani|~har Mangal ku-ich|~beemar hoti kya?", "at": [4.72, 5.04, 5.68, 5.92, 6.32, 6.68, 7, 7.28], "gap": 0.5},
+ {"src": "y3", "from": 30.275, "to": 34.359, "who": "you", "cap": "Gemini kholo.|~Paanch naam likho,|aur din mein|~kitne log chahiye.", "at": [30.32, 30.8, 31.493, 31.76, 32, 32.56, 32.8, 32.96, 33.2, 33.48, 33.72], "gap": 0.35},
+ {"src": "y3", "from": 34.355, "to": 39.32, "who": "you", "cap": "Phir har ek ki|~majboori:|Rahul Mangal chutti,|Lakshmi aunty sirf subah.", "at": [34.4, 34.72, 34.88, 35.08, 35.2, 36.16, 36.56, 36.88, 37.6, 38, 38.44, 38.72], "gap": 0.45},
+ {"src": "a2", "from": 11.555, "to": 13.47, "who": "ai", "cap": "Lo, poore hafte|ka chart.", "at": [11.6, 12.133, 12.36, 12.64, 12.8], "gap": 0.35},
+ {"src": "p", "from": 6.435, "to": 9.31, "who": "pooja", "cap": "~Meri chhe shaam?|Main cafe mein|~sojaun kya?", "at": [6.48, 6.88, 7.28, 7.92, 8.08, 8.4, 8.52, 8.88], "gap": 0.4},
+ {"src": "y3", "from": 39.315, "to": 43.961, "who": "you", "cap": "~Pakda!|Ek line aur likho:|~kisi ko chaar se|~zyada shaam nahi.", "at": [39.36, 40.24, 40.4, 40.8, 41, 41.68, 41.92, 42.24, 42.56, 42.8, 43.12, 43.36], "gap": 0.4},
+ {"src": "a2", "from": 13.475, "to": 17.93, "who": "ai", "cap": "Ab Rahul chaar shaam,|Pooja chaar, Faizan chaar,|Srinu do.", "at": [13.52, 13.72, 14.08, 14.4, 14.92, 15.28, 15.84, 16.32, 16.88, 17.36], "gap": 0.4},
+ {"src": "p", "from": 9.635, "to": 11.87, "who": "pooja", "cap": "Aur Chicha ki duty|kidhar hai?", "at": [9.68, 10.32, 10.72, 10.827, 11.12, 11.44], "gap": 0.45},
+ {"src": "c2", "from": 7.875, "to": 11.47, "who": "chicha", "cap": "~Meri saat din chutti.|Meri bhi|~nani beemar hai!", "at": [7.92, 8.4, 8.72, 8.92, 9.84, 10.16, 10.28, 10.56, 10.96], "gap": 1.0},
+ {"src": "y3", "from": 43.955, "to": 46.03, "who": "you", "cap": "Prompt hona?|CHUTTI likho!", "at": [44, 44.293, 44.96, 45.32], "gap": 0}
+]}

@@ -1,0 +1,16 @@
+{"out": "Zero percent.mp4", "beat": "folk", "tempo": 1.1, "tail": 3.1, "takes": "work/emi/el", "lines": [
+ {"src": "y3", "from": 0.173, "to": 3.79, "who": "you", "cap": "~Zero percent|EMI bole, phir bhi|~zyada paisa kyun gaya?", "at": [0.218, 0.48, 0.92, 1.307, 2.04, 2.24, 2.48, 2.8, 3.12, 3.28], "gap": 0.3},
+ {"src": "s", "from": 8.808, "to": 10.55, "who": "venkat", "cap": "Chappal bhi|~EMI pe liya!", "at": [8.853, 9.12, 9.44, 9.88, 10.04], "gap": 0.3},
+ {"src": "c2", "from": 0.915, "to": 3.47, "who": "chicha", "cap": "Isliye|~ek-ich pair pe chalra tu!", "at": [0.96, 1.6, 2.12, 2.4, 2.56, 2.96], "gap": 0.45},
+ {"src": "y3", "from": 4.035, "to": 7.59, "who": "you", "cap": "Offer ke neeche|~chhoti likhai hoti.|Uski photo lo.", "at": [4.08, 4.4, 4.56, 5.04, 5.467, 5.84, 6.56, 6.88, 7.2], "gap": 0.35},
+ {"src": "y3", "from": 7.795, "to": 13.71, "who": "you", "cap": "Gemini mein daalo.|Likho: dono hisaab banao,|aaj poora paisa, aur EMI.", "at": [7.84, 8.267, 8.4, 9.12, 9.84, 10.16, 10.48, 11.2, 11.56, 11.84, 12.56, 12.96], "gap": 0.45},
+ {"src": "a2", "from": 0.195, "to": 3.39, "who": "ai", "cap": "Aaj poora paisa doge|toh 22,000 rupaye.", "at": [0.24, 0.48, 0.8, 1.12, 1.64, 2.12, 2.64], "gap": 0.3},
+ {"src": "a2", "from": 3.395, "to": 7.63, "who": "ai", "cap": "EMI pe loge toh|kul 24,543 rupaye.", "at": [3.44, 4.0, 4.16, 4.68, 4.8, 5.08, 6.88], "gap": 0.35},
+ {"src": "y3", "from": 13.715, "to": 20.59, "who": "you", "cap": "Is offer mein|~2,543 rupaye zyada!|~Discount gaya,|~fee lagi,|~GST laga.", "at": [13.76, 14, 14.32, 14.6, 16.08, 16.42, 17.4, 17.92, 18.56, 18.88, 19.52, 20], "gap": 0.35},
+ {"src": "a2", "from": 7.635, "to": 11.53, "who": "ai", "cap": "Is offer mein|ek kist chhooti toh|~590 rupaye alag.", "at": [7.68, 7.84, 8.16, 8.48, 8.72, 9.04, 9.72, 9.92, 10.56, 10.88], "gap": 0.35},
+ {"src": "y3", "from": 20.675, "to": 24.681, "who": "you", "cap": "~EMI buri nahi.|Pehle hisaab dekho,|phir faisla karo.", "at": [20.72, 21.2, 21.44, 22.16, 22.48, 22.88, 23.52, 23.76, 24.08], "gap": 0.4},
+ {"src": "s", "from": 10.789, "to": 12.137, "who": "venkat", "cap": "Chicha,|chai kitne ki?", "at": [10.834, 11.28, 11.48, 11.8], "gap": 0.25},
+ {"src": "c2", "from": 3.715, "to": 4.47, "who": "chicha", "cap": "Bees rupaye.", "at": [3.76, 4], "gap": 0.3},
+ {"src": "s", "from": 12.275, "to": 13.95, "who": "venkat", "cap": "Chhe mahine ki|~EMI kar do!", "at": [12.32, 12.56, 12.88, 13.04, 13.4, 13.52], "gap": 1.3},
+ {"src": "y3", "from": 24.675, "to": 26.757, "who": "you", "cap": "Prompt hona?|EMI likho!", "at": [24.72, 25.013, 25.68, 26.08], "gap": 0}
+]}

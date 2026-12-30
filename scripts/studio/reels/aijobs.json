@@ -1,0 +1,12 @@
+{"out": "AI jobs up, campus jobs down.mp4", "speed": 1.12, "tail": 0.7, "lines": [
+ {"say": "A.I. jobs, up. Campus I.T. jobs, down.", "cap": "~AI jobs,|~up.|~Campus IT jobs,|~down.", "gap": 0.25},
+ {"say": "Same country. Same year.", "cap": "Same country.|Same year.", "gap": 0.2},
+ {"say": "Naukri's report says A.I. and machine learning hiring grew twenty nine percent in twenty twenty six.", "cap": "Naukri's report says|AI and machine|learning hiring|grew 29%|in 2026.", "gap": 0.25},
+ {"say": "All white collar hiring? Five percent. I.T. overall? Flat.", "cap": "All white collar|hiring?|~5%.|IT overall?|~Flat.", "gap": 0.3},
+ {"say": "Now the campuses. Reuters spoke to placement teams at six universities.", "cap": "Now|the campuses.|Reuters spoke to|placement teams|at 6 universities."},
+ {"say": "Chennai, Pune, Jaipur. Campus I.T. hiring fell ten to twenty percent.", "cap": "~Chennai,|~Pune,|~Jaipur.|Campus IT hiring|fell 10 to 20%.", "gap": 0.3},
+ {"say": "But here's the twist. Jobs for people with zero to three years' experience grew eight percent.", "cap": "But here's|the twist.|Jobs for people|with 0 to 3 years'|experience|grew 8%.", "gap": 0.3},
+ {"say": "So don't wait for campus day. Apply outside it too.", "cap": "So don't wait|for campus day.|Apply outside|it too.", "gap": 0.2},
+ {"say": "And build one real A.I. project you can show.", "cap": "And build|one real AI project|you can show.", "gap": 0.3},
+ {"say": "Send this to a final year student. And follow HR Insider.", "cap": "Send this|to a final|year student.|And follow|HR Insider."}
+]}
