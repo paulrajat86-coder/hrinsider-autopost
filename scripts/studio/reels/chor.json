@@ -1,0 +1,19 @@
+{"out": "AI chor ke paas.mp4", "beat": "folk", "tempo": 1.15, "tail": 3.0, "takes": "work/chor/el", "lines": [
+ {"src": "f", "from": 0.05, "to": 4.95, "who": "faizan", "cap": "~Chicha!|Suna hai poori duniya mein|~cyber attack hora!|~AI chor ke paas aagaya!", "at": [0.091, 0.811, 1.091, 1.331, 1.651, 2.011, 2.251, 2.571, 2.851, 3.531, 3.931, 4.171, 4.371, 4.571], "gap": 0.12},
+ {"src": "c", "from": 0.04, "to": 4.5, "who": "chicha", "cap": "Chor ke paas AI aagaya?|Mere paas toh|~Srinu ka bill bhi|~nai aaya!", "at": [0.084, 0.404, 0.524, 0.804, 1.204, 2.004, 2.364, 2.604, 2.804, 3.124, 3.364, 3.524, 3.684, 3.924], "gap": 0.35},
+ {"src": "y", "from": 0.19, "to": 4.2, "who": "you", "cap": "~Sacchi khabar hai!|~December mein|~chaar continent pe|~hamle hue!", "at": [0.24, 0.56, 0.88, 1.52, 2.08, 2.4, 2.72, 3.24, 3.44, 3.76], "gap": 1.0},
+ {"src": "t", "from": 0.85, "to": 5.7, "who": "chor", "cap": "Main toh khaali|chai peetun!|~Kaam mera AI karta!", "at": [1.44, 1.76, 2.0, 2.48, 2.88, 3.84, 4.24, 4.72, 5.12], "gap": 0.3},
+ {"src": "y", "from": 4.52, "to": 12.08, "who": "you", "cap": "Ek hacker khaali|~166 message likha.|AI din-raat|~1 lakh 20 hazaar se zyada|~kaam kar diya!", "at": [4.565, 4.805, 5.285, 5.765, 6.805, 7.125, 7.925, 8.405, 9.285, 9.525, 9.925, 10.245, 10.605, 10.825, 11.165, 11.365, 11.525], "gap": 0.45},
+ {"src": "c", "from": 4.68, "to": 7.5, "who": "chicha", "cap": "Itta kaam?!|~Isku mere bartan pe lagao!", "at": [4.726, 5.206, 5.926, 6.206, 6.526, 6.886, 6.966], "gap": 0.6},
+ {"src": "y", "from": 12.17, "to": 16.35, "who": "you", "cap": "Aur tumhara phone bolra:|~update karo!|Tum bolre:|~baad mein!", "at": [12.221, 12.368, 12.808, 13.088, 13.795, 14.168, 14.701, 14.888, 15.608, 15.848], "gap": 0.35},
+ {"src": "c", "from": 7.8, "to": 10.15, "who": "chicha", "cap": "~Main toh teen mahine se|~ye-ich bolra!", "at": [7.846, 8.086, 8.406, 8.646, 8.966, 9.126, 9.486], "gap": 0.55},
+ {"src": "y", "from": 16.45, "to": 21.12, "who": "you", "cap": "Purane software mein|~sooraakh reh jaate.|Update kaafi saare|~band karta!", "at": [16.495, 16.935, 17.415, 17.695, 18.095, 18.255, 19.002, 19.615, 20.015, 20.335, 20.535], "gap": 0.45},
+ {"src": "y", "from": 21.33, "to": 26.6, "who": "you", "cap": "~Gemini kholo.|Likho:|~mera phone checkup karao,|~ek baar mein ek-ich kaam batao.", "at": [21.376, 21.776, 22.389, 23.056, 23.376, 23.616, 23.976, 24.656, 24.816, 25.056, 25.456, 25.776, 26.016], "gap": 0.4},
+ {"src": "a", "from": 0.04, "to": 2.9, "who": "ai", "cap": "~Pehle Settings kholo.|~Ho gaya toh bolo.", "at": [0.086, 0.566, 0.966, 1.686, 1.846, 2.246, 2.406], "gap": 0.25},
+ {"src": "c", "from": 10.28, "to": 12.8, "who": "chicha", "cap": "Kholun?|Ruko,|~pech-kas lekar aatun!", "at": [10.329, 11.022, 11.529, 11.929, 12.249], "gap": 0.12},
+ {"src": "a", "from": 3.2, "to": 5.6, "who": "ai", "cap": "~Nakko Chicha!|~Gear ka nishaan dabao!", "at": [3.255, 3.447, 4.247, 4.487, 4.607, 4.967], "gap": 0.45},
+ {"src": "y", "from": 26.75, "to": 30.85, "who": "you", "cap": "~Phone update karo,|~app update karo,|~faltu app hatao.|~Bas!", "at": [26.793, 26.98, 27.34, 27.94, 28.1, 28.46, 28.98, 29.38, 29.62, 30.26], "gap": 0.55},
+ {"src": "s", "from": 2.13, "to": 5.04, "who": "srinu", "cap": "Chicha, bill?|~Baad mein detun!", "at": [2.2, 3.2, 3.88, 4.46, 4.6], "gap": 0.15},
+ {"src": "c", "from": 12.9, "to": 15.6, "who": "chicha", "cap": "Bill mein|~baad mein nakko!|~Abhi ke abhi!", "at": [12.95, 13.217, 13.497, 13.777, 13.937, 14.657, 14.977, 15.097], "gap": 0.6},
+ {"src": "y", "from": 31.09, "to": 34.8, "who": "you", "cap": "~Ye us dost ku bhejo,|jo teen mahine se|~\"baad mein\" bolra!", "at": [31.14, 31.38, 31.62, 31.86, 32.02, 32.58, 32.86, 33.14, 33.46, 33.82, 34.1, 34.26], "gap": 0}
+]}
