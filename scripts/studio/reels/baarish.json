@@ -1,0 +1,16 @@
+{"out": "Charminar baarish mein.mp4", "beat": "folk", "tempo": 1.27, "maxgap": 0.12, "tail": 2.2, "takes": "work/baarish/el", "lines": [
+ {"src": "c", "from": 0.12, "to": 4.25, "who": "chicha", "cap": "Video banana hai?|AI ku 'asli jaisa|banao' nakko bolo!", "at": [0.164, 0.407, 0.847, 1.447, 1.767, 2.047, 2.487, 2.807, 3.287, 3.687], "gap": 0.18},
+ {"src": "v", "from": 0.04, "to": 2.8, "who": "venkat", "cap": "Chicha,|main woich bola.|Ye aaya!", "at": [0.085, 0.805, 1.045, 1.365, 2.005, 2.245], "gap": 0.12},
+ {"src": "c", "from": 5.08, "to": 7.95, "who": "chicha", "cap": "Ye Charminar hai|ki chaar agarbattiyaan?", "at": [5.129, 5.449, 6.169, 6.329, 6.649, 6.889], "gap": 0.3},
+ {"src": "c2", "from": 0.04, "to": 3.66, "who": "chicha", "cap": "Claude kholo.|Saath mein saat|cheezaan likho,|hallu hallu.", "at": [0.084, 0.404, 1.124, 1.444, 1.764, 2.084, 2.364, 2.884, 3.164], "gap": 0.2},
+ {"src": "c", "from": 11.22, "to": 14.55, "who": "chicha", "cap": "PBR materials.|Patthar, patthar dikhna.", "at": [11.295, 11.938, 12.898, 13.645, 13.938], "gap": 0.22},
+ {"src": "c", "from": 14.62, "to": 17.03, "who": "chicha", "cap": "Night lighting.|Din ku raat karo.", "at": [14.743, 15.023, 15.783, 16.023, 16.263, 16.583], "gap": 0.22},
+ {"src": "v", "from": 2.92, "to": 3.9, "who": "venkat", "cap": "Reflections?", "at": [2.968], "gap": 0.08},
+ {"src": "c", "from": 17.1, "to": 19.96, "who": "chicha", "cap": "Geeli sadak mein|Charminar do do dikhta.", "at": [17.28, 17.627, 17.947, 18.187, 18.947, 19.147, 19.307], "gap": 0.22},
+ {"src": "c", "from": 19.97, "to": 22.86, "who": "chicha", "cap": "Particle system.|Yeich tumhari baarish!", "at": [20.031, 20.511, 21.311, 21.711, 22.111], "gap": 0.22},
+ {"src": "c", "from": 22.88, "to": 24.98, "who": "chicha", "cap": "Bloom.|Battiyaan chamakna.", "at": [22.953, 23.713, 24.193], "gap": 0.22},
+ {"src": "c", "from": 25.0, "to": 27.53, "who": "chicha", "cap": "Fog.|Door ka saaman dhundla.", "at": [25.108, 25.796, 26.116, 26.276, 26.756], "gap": 0.22},
+ {"src": "c", "from": 27.6, "to": 30.23, "who": "chicha", "cap": "Cinematic camera.|Ab picture banri!", "at": [27.709, 28.276, 28.916, 29.116, 29.516], "gap": 0.9},
+ {"src": "v", "from": 3.94, "to": 6.03, "who": "venkat", "cap": "Chicha, ye toh|asli lagra!", "at": [4.01, 4.73, 4.89, 5.13, 5.45], "gap": 0.12},
+ {"src": "c", "from": 30.3, "to": 33.27, "who": "chicha", "cap": "Hau!|Agarbattiyaan Ammi ku|wapas de do.", "at": [30.9, 31.077, 31.797, 32.037, 32.197, 32.597, 32.757], "gap": 0.3},
+ {"src": "c", "from": 33.36, "to": 36.04, "who": "chicha", "cap": "Poora prompt hona?|Comment karo, baarish!", "at": [33.451, 33.558, 33.878, 34.545, 34.838, 35.318], "gap": 0.2}]}
